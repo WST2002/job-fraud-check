@@ -1,0 +1,113 @@
+id,label,predicted,fraud_probability,answer
+probe-1,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting explicitly states that the company does not charge any fee at any stage of hiring.
+- It directs applicants to register on the official careers portal rather than asking for personal data via email or chat.
+- The selection process is described as a standard competitive exam followed by technical and HR interviews.
+- The salary and role details align with standard campus hiring practices for major Indian IT companies."
+probe-2,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹1,500 for ""verification,"" which is a definitive sign of a scam.
+- It promises ""direct joining"" without any interview process, a common tactic used to bypass scrutiny.
+- The application email uses a generic Gmail address instead of an official company domain.
+- The offer includes a high salary for a back office role while requiring immediate financial transaction."
+probe-3,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The application process directs candidates to the official company careers site rather than a personal email or messaging app.
+- The salary and internship duration are clearly defined and realistic for an entry-level role.
+- The job duties and requirements are specific to the operations team and match the expected skills of final year students.
+- The selection process includes standard steps like an online assessment and interviews before hiring."
+probe-4,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting requires an upfront payment of ₹300 to activate the task account.
+- It promises high daily earnings of ₹2,000 to ₹8,000 for only 20 to 30 minutes of work.
+- The application process directs candidates to message a team leader on Telegram rather than using official channels.
+- The job description describes simple order tasks with payment after each task, which is a common scam tactic."
+probe-5,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary figure of ₹48,480 aligns with standard bank probationary pay scales in India.
+- The selection process explicitly mentions a preliminary exam, main exam, and interview as per a published notification.
+- The application instruction mandates an online application fee only through the official bank portal.
+- The job description details a realistic two-year probation period with specific branch postings."
+probe-6,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting requests sensitive personal documents like Aadhaar, PAN, and OTP via WhatsApp before any formal interview.
+- It claims there is no exam or interview for a government-approved role, which is a common scam tactic.
+- The joining kit charge of ₹850 and the requirement to share bank details via chat are typical indicators of a recruitment fraud.
+- The salary of ₹32,000 for a 10th-pass candidate working from home is unrealistically high for a data entry role."
+probe-7,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary of ₹8,000 is a realistic market rate for an intern role in Indore.
+- The job duties are specific and match the frontend developer title, such as building reusable components.
+- The application process requests a resume and project link rather than sensitive personal data.
+- The company description provides clear details about the product and team size."
+probe-8,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹1,299 to secure a seat, whereas legitimate internships typically do not require candidate fees.
+- The description claims no prior knowledge is needed for complex web development tasks, which is unrealistic.
+- The offer of a certificate and letter of recommendation contingent upon payment is a common tactic used in employment scams.
+- The urgency created by stating ""Only 20 seats left"" pressures applicants to act quickly without due diligence."
+probe-9,Fraudulent,Fraudulent,0.9999,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting requests a full length photo to be sent with the application, which is a common phishing tactic.
+- It offers an immediate joining with no interview process, pressuring candidates to act fast.
+- The interview is conducted at a hotel with details shared only on call, avoiding official company verification.
+- The role requires being under 25 and good looking, focusing on appearance rather than actual job duties."
+probe-10,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of ₹18 to ₹24 LPA is realistic for an entry-level machine learning role in Hyderabad.
+- The job description lists specific technical requirements like Python, PyTorch, and SQL that match the role.
+- The application process includes standard steps like a recruiter call and technical rounds rather than immediate hiring.
+- The company description clearly explains its specific product focus in logistics technology."
+probe-11,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹2,500 for a ""software ID,"" which is a primary indicator of a scam.
+- It requests payment via WhatsApp before any work is performed, violating standard professional hiring protocols.
+- The salary range of ₹15,000 to ₹45,000 is unrealistically high for basic typing work requiring only basic skills.
+- The job description claims ""100% genuine work"" with ""weekly payment guaranteed,"" a common tactic used to create false expectations."
+probe-12,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting specifies a realistic stipend amount (₹20,000) typical for teaching roles in India.
+- It outlines a clear, structured hiring process involving a website application, demo classes, and interviews.
+- The job duties and requirements are specific to the target age group and language skills.
+- The company description provides a clear non-profit context and location."
+probe-13,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront deposit of ₹25,000 for visa processing and medical charges.
+- It claims to offer a free visa and flight within 15 days, which is an unrealistic guarantee.
+- The application process requires sending sensitive passport copies via WhatsApp instead of an official portal.
+- The ad uses high-pressure language like ""500 urgent openings"" to rush candidates into paying."
+probe-14,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting explicitly states ""we never ask candidates for money, deposits or fees at any stage,"" which is a key indicator of a genuine job.
+- The salary range of ₹2.8 to ₹3.4 LPA is realistic for an entry-level customer support role in this region.
+- The job duties and requirements are specific and match the role, such as answering calls about bookings and needing Hindi and English skills.
+- The application method involves a physical walk-in to an office or a careers page, avoiding the risk of applying through unofficial personal channels."
+probe-15,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹12,000 for a ""file charge,"" which is a primary indicator of a scam.
+- It claims direct appointment without a written exam through a special quota, contradicting standard government recruitment procedures.
+- The instruction to pay the agent in two parts is a common tactic used by fraudulent recruiters to delay payment or steal funds.
+- The requirement to call a phone number for account details instead of using official government channels suggests an unauthorized intermediary is involved."
+probe-16,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary of ₹13,500 is a realistic market rate for an entry-level mechanical apprenticeship in Pune.
+- The job duties are specific and align with standard industry practices for CNC machining and quality checks.
+- The requirement to be registered on the national apprenticeship portal is a verifiable and standard compliance step.
+- The application method involves both an official digital portal and a physical plant office, which reduces the risk of document theft."

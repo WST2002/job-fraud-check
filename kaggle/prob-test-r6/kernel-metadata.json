@@ -1,0 +1,1 @@
+{"id": "wageeshatripathi/job-fraud-prob-test-r6", "title": "job-fraud-prob-test-r6", "code_file": "eval.py", "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": ["wageeshatripathi/job-fraud-check-eval", "wageeshatripathi/job-fraud-adapter-r6"], "competition_sources": [], "kernel_sources": []}
