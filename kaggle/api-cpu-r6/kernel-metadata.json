@@ -1,0 +1,1 @@
+{"id": "wageeshatripathi/job-fraud-api-cpu-r6", "title": "job-fraud-api-cpu-r6", "code_file": "run.py", "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true, "dataset_sources": ["wageeshatripathi/job-fraud-adapter-r6", "wageeshatripathi/job-fraud-check-probes"], "competition_sources": [], "kernel_sources": []}

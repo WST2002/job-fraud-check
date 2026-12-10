@@ -19,6 +19,9 @@ INSTRUCTION = (
 )
 FIELD = re.compile(r"^(Title|Location|Description|Requirements|How to apply|About the company)\s*:", re.M)
 MAX_POSTING_CHARS = 6000
+# risk score (probability that the verdict is Fraudulent) at which a posting is flagged for review or blocked
+FLAG_FROM = float(os.environ.get("FLAG_FROM", "0.5"))
+BLOCK_FROM = float(os.environ.get("BLOCK_FROM", "0.8"))
 
 tokenizer = AutoTokenizer.from_pretrained(ADAPTER)
 on_gpu = torch.cuda.is_available()
@@ -65,10 +68,8 @@ def check(text):
     pair = output.scores[0][0, [FRAUD_TOKEN, LEGIT_TOKEN]].float()
     probability = torch.softmax(pair, dim=-1)[0].item()
     answer = "Verdict:" + tokenizer.decode(output.sequences[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True)
-    fraudulent = re.search(r"Verdict:\s*Fraudulent", answer) is not None
-    risk = re.search(r"Risk:\s*(High|Medium|Low)", answer)
-    level = risk.group(1).lower() if risk else ("high" if probability >= 0.8 else "medium" if probability >= 0.5 else "low")
-    verdict = "allow" if not fraudulent else "block" if level == "high" else "flag"
+    level = "high" if probability >= BLOCK_FROM else "medium" if probability >= FLAG_FROM else "low"
+    verdict = {"high": "block", "medium": "flag", "low": "allow"}[level]
     reasons = []
     for line in answer.split("Reasons:")[-1].splitlines():
         detail = line.strip().lstrip("-• ").strip()
