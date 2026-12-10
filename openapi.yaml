@@ -1,0 +1,107 @@
+openapi: 3.1.0
+info:
+  title: Job Fraud Check
+  version: 0.1.0
+  description: Frozen contract. Every response is the envelope {success, data, error}.
+servers:
+  - url: http://localhost:8787
+components:
+  schemas:
+    Envelope:
+      type: object
+      required: [success, data, error]
+      properties:
+        success: {type: boolean}
+        data: {}
+        error: {type: [string, "null"]}
+    AnalyzeRequest:
+      type: object
+      required: [text]
+      properties:
+        text:
+          type: string
+          minLength: 1
+          maxLength: 20000
+    Span:
+      type: object
+      required: [start, end]
+      properties:
+        start: {type: integer, minimum: 0}
+        end: {type: integer, minimum: 0}
+    Reason:
+      type: object
+      required: [code, label, detail]
+      properties:
+        code: {type: string}
+        label: {type: string}
+        detail: {type: string}
+        severity: {type: string, enum: [low, medium, high]}
+        source: {type: string, enum: [model, rule, policy]}
+        spans:
+          type: array
+          items: {$ref: "#/components/schemas/Span"}
+    AnalyzeData:
+      type: object
+      required: [verdict, risk, reasons]
+      properties:
+        verdict: {type: string, enum: [allow, flag, block]}
+        risk:
+          type: object
+          required: [score, level]
+          properties:
+            score: {type: integer, minimum: 0, maximum: 100}
+            level: {type: string, enum: [low, medium, high]}
+        reasons:
+          type: array
+          items: {$ref: "#/components/schemas/Reason"}
+        telemetry:
+          type: object
+          additionalProperties: true
+  responses:
+    ValidationError:
+      description: invalid request body (missing field, wrong type, empty or too-long input)
+      content:
+        application/json:
+          schema: {$ref: "#/components/schemas/Envelope"}
+          example: {success: false, data: null, error: "invalid request: text: String should have at least 1 character"}
+    RateLimited:
+      description: too many requests from this client (per-IP limit, env RATE_LIMIT, default 20/minute)
+      content:
+        application/json:
+          schema: {$ref: "#/components/schemas/Envelope"}
+          example: {success: false, data: null, error: "rate limit exceeded: 20 per 1 minute"}
+paths:
+  /health:
+    get:
+      responses:
+        "200":
+          description: up
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Envelope"}
+              example: {success: true, data: {status: up}, error: null}
+  /samples:
+    get:
+      responses:
+        "200":
+          description: seed cases
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Envelope"}
+  /analyze:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/AnalyzeRequest"}
+      responses:
+        "200":
+          description: analysis result
+          content:
+            application/json:
+              schema: {$ref: "#/components/schemas/Envelope"}
+        "422":
+          $ref: "#/components/schemas/Envelope"
+        "429":
+          $ref: "#/components/schemas/Envelope"
