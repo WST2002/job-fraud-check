@@ -1,7 +1,7 @@
 """Adaptive Data run: turns label-only rows into the answer format (verdict, risk, reasons grounded in the posting).
 
 Usage: python scripts/adapt.py estimate|run|download <name> [rows]
-<name> picks the state file data/state_<name>.json; [rows] limits the upload to a balanced sample (pilot).
+<name> picks the state file data/state_<name>.json and the seed data/seed/train_seed_<name>.csv when it exists; [rows] limits the upload to a balanced sample (pilot).
 """
 import json
 import os
@@ -35,7 +35,8 @@ def dataset_id(name, rows):
     state = ROOT / "data" / f"state_{name}.json"
     if state.exists():
         return json.loads(state.read_text())["dataset_id"]
-    seed = pd.read_csv(ROOT / "data" / "seed" / "train_seed.csv")
+    named = ROOT / "data" / "seed" / f"train_seed_{name}.csv"
+    seed = pd.read_csv(named if named.exists() else ROOT / "data" / "seed" / "train_seed.csv")
     if rows:
         seed = pd.concat([part.head(rows // 2) for _, part in seed.groupby("label")])
     path = ROOT / "data" / "seed" / f"upload_{name}.csv"

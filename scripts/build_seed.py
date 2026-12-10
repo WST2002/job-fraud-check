@@ -14,7 +14,7 @@ INSTRUCTION = ("You check job and internship postings for fraud. Read the postin
 FIELDS = [("title", "Title", 150), ("location", "Location", 80), ("salary_range", "Salary", 60), ("employment_type", "Employment type", 40),
           ("required_experience", "Experience", 40), ("required_education", "Education", 60), ("industry", "Industry", 60),
           ("company_profile", "About the company", 500), ("description", "Description", 1400), ("requirements", "Requirements", 600), ("benefits", "Benefits", 300)]
-TEST_PER_CLASS, TRAIN_REAL = 150, 1100
+TEST_PER_CLASS, TRAIN_REAL, MORE_REAL = 150, 1100, 2500
 
 
 def clean(text):
@@ -34,6 +34,11 @@ def posting(row):
     return "\n".join(lines)
 
 
+def text_keys(prompt):
+    body = re.sub(r"\W+", "", prompt.split("Posting:\n")[-1].split("Description:")[-1].lower())
+    return {body[:120], body[200:320]} - {""}
+
+
 def main():
     df = pd.read_csv(ROOT / "data" / "raw" / "fake_job_postings.csv")
     df = df[df["description"].notna() & (df["description"].str.len() >= 200)]
@@ -42,14 +47,20 @@ def main():
     fake, real = df[df["fraudulent"] == 1], df[df["fraudulent"] == 0]
     print("after cleaning: fake", len(fake), "real", len(real))
     parts = {"test": pd.concat([fake[:TEST_PER_CLASS], real[:TEST_PER_CLASS]]),
-             "train_seed": pd.concat([fake[TEST_PER_CLASS:], real[TEST_PER_CLASS:TEST_PER_CLASS + TRAIN_REAL]])}
+             "train_seed": pd.concat([fake[TEST_PER_CLASS:], real[TEST_PER_CLASS:TEST_PER_CLASS + TRAIN_REAL]]),
+             "train_seed_more": real[TEST_PER_CLASS + TRAIN_REAL:TEST_PER_CLASS + TRAIN_REAL + MORE_REAL]}
     out = ROOT / "data" / "seed"
     out.mkdir(parents=True, exist_ok=True)
+    test_text = set()
     for name, part in parts.items():
         part = part.sample(frac=1, random_state=7)
         label = part["fraudulent"].map({1: "Fraudulent", 0: "Legitimate"})
         table = pd.DataFrame({"id": "job-" + part["job_id"].astype(str), "prompt": INSTRUCTION + part.apply(posting, axis=1),
                               "completion": "Verdict: " + label, "label": label})
+        if name == "test":
+            test_text = set().union(*table["prompt"].map(text_keys))
+        if name == "train_seed_more":  # extra genuine postings must not repeat any held-out description
+            table = table[~table["prompt"].map(lambda p: bool(text_keys(p) & test_text))]
         table.to_csv(out / f"{name}.csv", index=False)
         print(name, len(table), table["label"].value_counts().to_dict(), "| prompt chars mean", int(table["prompt"].str.len().mean()), "max", table["prompt"].str.len().max())
 

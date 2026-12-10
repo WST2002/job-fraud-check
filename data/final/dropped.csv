@@ -148,3 +148,231 @@ Reasons:
 - The employment type is listed as Full-time while the description describes per diem shifts.
 - Weekly pay rates are vague and stated only as something to be discussed by a recruiter.
 - There is pressure to act fast with phrases like eager to fill positions immediately and apply ASAP.",bad format
+job-6054,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Accountant
+Location: US, TX, Austin
+Employment type: Full-time
+Experience: Associate
+Education: Bachelor's Degree
+Industry: Accounting
+About the company: Why CSD?CSD is not only a great place to work, but also to learn, grow and give back to the community. Our organization is made up of talented, motivated people from diverse cultural, educational and professional backgrounds. We believe in teamwork, shared ideas, and creating solutions together while respecting individuality and innovation. We seek out people who want to see their ideas put into action, are committed to making a difference and who believe that more is possible! Who We AreHere, y...
+Description: The accountant will complete various accounting functions on an accurate and timely basis within the framework of the objectives and policies established by the Director of Financial Operations and the Chief Financial Officer. The accountant will perform general accounting, accounting record-keeping, and other related duties in the daily administration of the accounting system. This particular role is primarily responsible for managing interpreter invoicing, customer billing, ensuring invoicing meets contract compliance and fixed assets.
+Requirements: Bachelor's degree in Accounting or Business Administration or equivalent experience required.3-5 years of experience in accounting or financial related position with a comprehensive understanding of accounting.Experience working with financial management systems and computer accounting software programs.Knowledge of Generally Accepted Accounting Principles (GAAP). Extensive experience working with Excel formulas within multiple spreadsheets.Ability to communicate using American Sign Language (preferred).
+Benefits: CSD offers a competitive benefits package for full-time employees. For a full list of benefits and perks, please visit the career's page.Communication Service for the Deaf, Inc. is and Equal Opportunity Affirmative Action Employer and drug fee and tobacco free workplace.
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The job description lists specific accounting tasks like interpreter invoicing and customer billing.
+- The requirements are realistic for the role, including a Bachelor's degree and 3-5 years of experience.
+- The company identifies itself as Communication Service for the Deaf, Inc. with a standard Equal Opportunity Employer statement.
+- The preference for American Sign Language aligns with the organization's mission.
+- Benefits information directs applicants to an official career page instead of asking for personal contact details.",bad format
+job-4706,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: PHP Developer
+Location: GR, I, Athens
+About the company: Το [link] είναι η Νο1 ελληνική ιστοσελίδα αγγελιών ακινήτων, με χιλιάδες αγγελίες ακινήτων προς πώληση ή ενοικίαση στην Ελλάδα και την Κύπρο από χιλιάδες επαγγελματίες και ιδιώτες. Επιπλέον, παρέχει καινοτόμες λειτουργικότητες με τη βοήθεια της τεχνολογίας ώστε να διευκολύνει την αναζήτηση ακινήτου, κάτι που τον έχει καθιερώσει ως το ιδανικό marketplace για το ελληνικό real estate. Το [link] πρωτοπόρησε, μιας και τον Ιούλιο του 2009 έγινε η πρώτη ελληνική νεοφυής εταιρεία στο χώρο της τεχνολογία...
+Description: We are expanding our software delivery team and looking for an experienced web [link] role will involve all aspects of the ongoing software development, from working with the product owner and software architect on the initial specification, through to developing, testing and launching new and improved services.Software engineering skills:Object-oriented PHP, Zend FrameworkMySQLMemcacheHTML / CSS, front end optimizationJavascript,&nbsp;JQuery and AjaxDesign patterns/MVCSVN (Subversion), GitPHPUnit/Test Driven DevelopmentCoding StandardsElasticSearch (nice to have)AWS SDK for&nbsp;S3 &amp;&nbsp;SQS (nice to have)Personal attributesGreat problem solving skillsAppetite for learning and sharing&nbsp;Passion for good design and coding practicesAbility to work both independently and&nbsp;in a team environmentAbility to work under pressure with minimum supervisionEducationBSc in Computer science / Engineering or related fieldMSc is a plusExperienceAt least 3 years of software development experience within a professional team.Fluency in English is required.This role will suit someone who is looking for a fresh and exciting challenge as a web developer within a very successful and growing team.&nbsp;Based in Athens this is a unique opportunity to work with challenging projects and exciting technologies while also growing as an individual in an environment that encourages learning.
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its history and market position as a Greek real estate marketplace.
+- The job duties are clearly defined, covering the standard software development lifecycle from specification to launch.
+- The technical skills required are specific and match the PHP Developer title, such as Zend Framework and MySQL.
+- The education and experience requirements, including a BSc and at least 3 years of experience, are realistic for this role.
+- The posting lists a physical office location in Athens and includes a company logo.",bad format
+job-4389,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: City Manager
+Location: US, DC, Washington
+Employment type: Full-time
+Experience: Mid-Senior level
+Education: Bachelor's Degree
+Industry: Consumer Services
+About the company: Meet cove, a network of neighborhood productive spaces with a community defining how to be productive together. We are a DC-based startup that launched in September 2013. Members of the cove community come from different backgrounds and work environments. We know all too well about trying to work at the kitchen table, getting lost in a row of cubicles, or fighting to find an outlet in the coffee shop. We created cove with a simple objective: building places you want to be. We've got all the basi...
+Description: cove, an experience-based startup, is looking for a city manager to join us full time!We are a DC-based startup that launched nine months ago, and we are looking for a DC conductor to join and help grow our team.Meet cove, a network of neighborhood productive spaces with a community defining how to be productive together. Members of the cove community come from different backgrounds and work environments. We know all too well about trying to work at the kitchen table, getting lost in a row of cubicles, or fighting to find an outlet in the coffee shop. We created cove with a simple objective: building places you want to be. We've got all the basics covered—fast wifi, color printers, spiffy conference rooms, free coffee. Ditch the coffee shop, boring cubicle, and lonely living room, and come be productive at cove! We currently have three locations: Dupont, Logan Circle, and Capitol Hill. We need your help to bring productive spaces to more neighborhoods in DC!Primary Responsibilities:oversee an awesome and growing DC teamsupport the development of processes and operations alongside the ceocreate, analyze, and present the city budgetcreate and oversee department budgetseffectively communicate plans and objectivesaggregate and analyze large amounts of data to inform decisionsassist with the creation and execution of marketing effortswillingness to learn and relearn, then teachall t...
+Requirements: Desired Skills and Expertise3-5 years of management experience, or related experience and education. Direct experience in operations and marketing is a plus. Bachelor’s degree required. Must have a proven record of analyzing data to guide results.To apply, please submit cover letter and resume. No emails or phone calls, please.DEADLINE TO APPLY IS FRIDAY, JULY 20.
+Benefits: This is a salaried position with health insurance and other benefits (such as a Capital Bikeshare membership!).
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes specific DC neighborhoods where they operate, such as Dupont and Logan Circle.
+- The posting outlines clear responsibilities like creating budgets and managing a growing team.
+- Requirements are realistic for a mid-senior level role, asking for 3-5 years of management experience and a bachelor's degree.
+- The application process is standard, requesting a cover letter and resume with a specific deadline.
+- Benefits are appropriate for a salaried position, including health insurance and a Capital Bikeshare membership.",bad format
+job-12240,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Retail Sales Associate - Part Time - Hiring This Week!!!
+Location: US, TX, Dallas
+Employment type: Part-time
+Education: High School or equivalent
+Description: We are currently seeking a part time retail sales associate for an exciting opportunity at Target Mobile in multiple Targets throughout the Dallas, TX area. This job will consist of selling cell phones as well as wireless accessories inside of a Target retail store. LOCATION: Targets in Plano, Frisco, Allen, Richardson and WataugaBENEFITS: • Competitive Hourly Rate + Monthly bonus • Verizon, Sprint, &amp; AT&amp;T dealer plans priced as low as $25 per month for Unlimited Voice, Text, and Data.REQUIREMENTS:- Must have a high school diploma or GED - Must have a Smartphone (Android or iPhone) - Must have reliable transportation - Outgoing, friendly personality MarketSource offers opportunities to be promoted into full time salaried positions and strong career path opportunities.WE FILL THESE OPPORTUNITIES QUICKLY -- APPLY NOW Best wishes in your job search!
+Company logo shown: no","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting identifies specific companies like MarketSource and Target Mobile.
+- It lists clear duties such as selling cell phones and wireless accessories inside a store.
+- Specific work locations are provided including Plano, Frisco, and Allen.
+- The requirements like a high school diploma and reliable transportation fit the role.
+- Compensation details include an hourly rate and bonus rather than promising unrealistic earnings.",bad format
+job-15229,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Director of Contact Center Operations
+Location: US, AZ, Tempe
+Employment type: Full-time
+Experience: Not Applicable
+About the company: J-Curve Technologies, a privately held Arizona-based organization, is an award-winning premier outsourcer of shared technical, customer support and enterprise level helpdesk services. In 2011, J-Curve was recognized as one of the best places to work in the valley by the Phoenix Business Journal.We are committed to the ongoing development of our valued employees, and we offer candidates the opportunity to work with talented colleagues in a positive, team-oriented, productive and informal environm...
+Description: J-Curve Technologies is currently in search of a Director of Contact Center Operations with outstanding leadership and people management skills to continue to build upon our dynamic and positive company culture. This individual is responsible for ensuring organizational effectiveness by providing leadership for the Operations Team. The Director of Operations must demonstrate outstanding leadership qualities by working effectively in a team environment and interacting with customers, employees, peers and management. This individual is expected to build strong relationships with all clients, as well as establish objectives and develops plans to ensure all operational goals are aligned with corporate goals. The Director of Operations is responsible for leading the Operations Team to achieve and exceed targets set in all areas of the business including quality, productivity, profitability, process improvement and organizational effectiveness. As a member of the Management Team, this individual will lead initiatives to achieve superior client experience and enhance employee capability, knowledge, and efficiency. This position requires a “coaching to win attitude” with proven ability to lead at a management level and an ability to develop and strengthen teams. Essential responsibilities include:Establish an Operations Plan in support of all departments and in accordance with the over...
+Requirements: Experience and Education: Minimum of 5-8 years of progressive work experience in a contact center operations management role, with demonstrated ability to lead, build, and motivate a team of Management and Supervisory professionalsMust have people management experience with the proven ability to identify developmental, mentoring and coaching needs of others to improve their knowledge and skillsSuccessful history of change managementInnovative and accomplished in developing and executing strategic plansUniversity education or equivalent experience Knowledge, Skills and Abilities:Self-driven, mo...
+Benefits: Full time employees enjoy a comprehensive benefit package that includes medical, dental, and vision insurance along with life and disability benefits. We also have a 401(k) plan, paid holidays and Paid Time Off (PTO).
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company provides a detailed description of its business and history, including recognition by the Phoenix Business Journal.
+- The posting lists a specific physical office location in Tempe, Arizona.
+- The job duties are detailed and align with the senior Director title.
+- Clear experience requirements are listed, such as needing 5-8 years in operations management.
+- A standard comprehensive benefits package including medical insurance and a 401k plan is described.",bad format
+job-1636,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Market Researcher
+Location: FR, , Paris
+Employment type: Contract
+Experience: Associate
+Education: Master's Degree
+Industry: Market Research
+Description: Devmar International is an outsourcing company based in Paris with a network of more than 2,000 candidates and sales partners. Devmar helps its customers to develop their business by finding the most appropriate sales partners (distributors,systems integrators, commercial agents, etc…)Our customer, a combined unity of CEA research (Atomic Energy and Alternative Energies Commission) and CNRS (National Centre for Scientific Research), specialized in development of methods for measuring high-tech, for their application in the field of lifesciences, is recruiting their future : Responsible for market research and feasibilityMission (for a period of one year) is to determine the positioning and the best operating conditions of a new method ofsuper-resolution microscopy developed by the customer, that could be easier and less expensive than what is currently available onthe market .The candidate will be responsible for assessing the potential of this new technology abroad, therefore good interpersonal skills is required. The candidate will have to position the accessible market for this technology, and determine the best strategy for the market based on the needs and habits of the concerned population (biologists, cell biologists and biophysicists seeking super-resolution imagery).
+Requirements: Workplace: CEA Saclay (20 km south-west of Paris), availability is required when candidate has to participate in various trade shows and seminars in the field of optics.Starting date of mission: after June 1, 2014Education and training: Marketing, Scientific bases required (Master, Engineering School)Experience: Having at least three year of experience in the field of analysis and preparation of market research and feasibilitySalary: based on experience and qualificationsLanguages: French and English written and spoken fluently.
+Benefits: BONUS OF € 500 FOR CANDIDATE RECOMMENDATION: If you decide that this offer is not suitable for you but you know apotential applicant, please provide us contact information and you will receive, a bonus of 500 €, when your referral is hired.TO APPPLY : Please send your resume and presentation letter ...
+Company logo shown: no","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names specific and reputable clients, namely CEA research and CNRS.
+- It provides a detailed mission description regarding super-resolution microscopy technology.
+- The workplace location is clearly specified as CEA Saclay near Paris.
+- The requirements for a Master's degree and three years of experience are realistic for the role.
+- Application instructions request standard documents like a resume and presentation letter.",bad format
+job-16772,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Head of Marketing
+Location: US, CA, San Francisco
+Salary: 100000-130000
+Employment type: Full-time
+Experience: Executive
+Education: Bachelor's Degree
+Industry: Computer Software
+About the company: We consider ourselves the ultimate solution for real estate data and analytics. There's a huge demand for streamlined and customizable data analytics in commercial real estate and we have only broken the surface--we are quickly expanding our client base and are looking to grow our team with it.We are a small team of 10, but we are expanding fast! We hail from all across the country and have various interests (from gaming, to sports, to...crocheting llamas!). We are a very diverse group, but we a...
+Description: Rentlytics is expanding its Marketing Team and looking for a dynamic leader who is ready to drive the enterprise facing Marketing strategy and execution. Reporting to the CEO, you will help build Rentlytics' brand, market awareness and demand generation by leading the overall marketing strategy for Rentlytics Products and Corporate Image. You will also be responsible developing and leading Rentlytics' Brand, Content, Creative, Communications, Media, and PR. As the Head of Marketing, you will:Define and lead Rentlytics brand strategy, positioning, values and aesthetic.Manage brand consistency across all marketing communications and product marketing.Drive user awareness and adoption for Rentlytics enterprise products. Lead strategy for growth hacking and customer acquisition.Oversee business intelligence for the organization and ensure analytics are being leveraged to facilitate and scale growth.Drive customer acquisition, lead generation and inbound marketing for advertising and partner products. This includes optimizing lead conversion rates and cycle times at each stage of the demand funnel, and delivering closeable marketing qualified leads to the Sales teams through an innovative mix of marketing programs, content strategy, and the application of high-scale marketing automation.Oversee the processes to execute the brand vision, ensuring that brand content and image creation...
+Requirements: As the Head of Marketing you should have: 10+ years in brand development, communications, and media and/or related marketing experience in the software or high tech industry; Marketing, Product/Program Management, Product Marketing roles – experience in SaaS Business Development, Sales or Strategic Planning a plusBachelor’s degree required, MBA preferredHave scaled a high-growth company and know what that looks and feels likeBrand Savvy - understand the intersection of corporate branding and specific product marketingTech Savvy - able to harness new media effectively internally and externallyD...
+Benefits: We do everything we can to help you do your best work. You will enjoy:working with an amazing team of smart, talented, and fun people in a great, lively workplace in SoMaa superior work/life balancetop-of-the-line hardware and systems for both Engineering and Business Teamsdaily lunches and fridges ...
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range is realistic for an executive marketing position in San Francisco.
+- The posting provides a specific company name and a detailed description of the business and team culture.
+- The job duties are comprehensive and match the responsibilities of a Head of Marketing role.
+- The requirements list specific years of experience and an education level appropriate for the seniority.
+- The benefits package is detailed and typical for a software company.",bad format
+job-1216,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Local Representative
+Location: US, FL, Cape Coral
+About the company: ERG is a business and consumer law firm dedicated to helping its clients navigate the BP Claims Process. Almost every type of business on the west coast of Florida, and many individuals and professionals, may be qualified to particpate under this new BP funded program established as of June 4, 2012. The purpose of the program is to help Florida businesses and consumers recover from the direct and indirect impacts of the 2010 Deepwater Horizon Oil Spill, and ERG and its team of lawyers and financ...
+Description: If you are in a direct marketing, consulting, advising, commission, service, non-profit job, this is a tool that you need to have in your kit for your clients, associates, friends and neighbors. It is an eleven month opportunity to earn as much or as little as you are interested in, simply by communicating with your friends and business associates along the coast of Florida.
+Requirements: Brief Outline of Local Representative Position: Economic Recovery Group, LLC is a Florida law firm devoted to spreading the word to potential claimants about the new BP Horizon Settlement Program. Essentially everything you need to know about that is in the FAQ, will be covered in the one hour webinar training and will be emailed to you in a variety of updates. We are looking for businesses, nonprofits and independent contractors who can produce 60 months of P &amp; L statements, had a downturn in 2010, and in 2011 show an upturn. There are 63 other ways to make a determination, but the genera...
+Benefits: As a local representative you will receive 1% of the claim amount when the client receives it from the BP Settlement. You have to do nothing other than refer the client to us. Attorney client privilege attaches when they sign the documents and no-one but our staff attorney will be privy to any of th...
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting identifies a specific law firm and its focus on the BP Claims Process.
+- The role duties are clearly defined as referring clients to the firm.
+- The compensation is transparent, offering a 1% commission of the claim amount.
+- The requirements for potential claimants are detailed, including 60 months of P & L statements.
+- The position includes structured training through a webinar and emailed updates.",bad format
+job-17148,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Call Center Agents
+Location: GR, , Athens
+About the company: Έχουμε έναν και μοναδικό σκοπό. To ΝowDoctor να γίνει το μεγαλύτερο site εύρεσης γιατρών και επαγγελματιών υγείας στην Ελλάδα με βάση α) την γεωγραφική περιοχή, β) την ειδικότητα και γ) τα συνεργαζόμενα ασφαλιστικά ταμεία. Τέλος στις ατελείωτες ουρές, την ταλαιπωρία και την αναμονή.Τώρα υπάρχει το Ν[link]!Αναζητήστε γιατρό, διαβάστε πληροφορίες και τα τελευταία νέα του κλάδου τους, δείτε βίντεο και φωτογραφίες με ότι τελευταίο για την επιστήμη τους και κλείστε online ραντεβού 24/7 με ένα μόνο κλ...
+Description: CALL CENTER AGENTS&Omicron;&iota; &kappa;ά&tau;&omicron;&chi;&omicron;&iota; &tau;&omega;&nu; &theta;έ&sigma;&epsilon;&omega;&nu; &theta;&alpha; &alpha;&pi;&alpha;&sigma;&chi;&omicron;&lambda;&omicron;ύ&nu;&tau;&alpha;&iota; &omega;&sigmaf; &upsilon;&pi;ά&lambda;&lambda;&eta;&lambda;&omicron;&iota; &gamma;&rho;&alpha;&phi;&epsilon;ί&omicron;&upsilon; &mu;&epsilon; &epsilon;&upsilon;έ&lambda;&iota;&kappa;&tau;&alpha; &omega;&rho;ά&rho;&iota;&alpha;, 4&omega;&rho;&alpha;, 5&omega;&rho;&alpha;, 8&omega;&rho;&alpha;, &pi;&rho;&omega;&iota;&nu;ά, &alpha;&pi;&omicron;&gamma;&epsilon;&upsilon;&mu;&alpha;&tau;&iota;&nu;ά
+Requirements: &Alpha;&pi;&alpha;&rho;&alpha;ί&tau;&eta;&tau;&alpha; &Pi;&rho;&omicron;&sigma;ό&nu;&tau;&alpha;:&Alpha;&pi;&omicron;&lambda;&upsilon;&tau;ή&rho;&iota;&omicron; &Lambda;&upsilon;&kappa;&epsilon;ί&omicron;&upsilon; / ή &Alpha;&nu;ώ&tau;&epsilon;&rho;&eta;&sigmaf; &Sigma;&chi;&omicron;&lambda;ή&sigmaf;&nbsp;&Alpha;&nu;&epsilon;&pi;&tau;&upsilon;&gamma;&mu;έ&nu;&eta; &iota;&kappa;&alpha;&nu;ό&tau;&eta;&tau;&alpha; &epsilon;&pi;&iota;&kappa;&omicron;&iota;&nu;&omega;&nu;ί&alpha;&sigmaf; &amp; &pi;&epsilon;&lambda;&alpha;&tau;&omicron;&kappa;&epsilon;&nu;&tau;&rho;&iota;&kappa;ή &alpha;&nu;&tau;ί&l...
+Benefits: &Eta; &Epsilon;&tau;&alpha;&iota;&rho;&epsilon;ί&alpha; &pi;&rho;&omicron;&sigma;&phi;έ&rho;&epsilon;&iota;:&Mu;&iota;&sigma;&theta;ό&Mu;&eta;&nu;&iota;&alpha;ί&omicron; bonus &beta;ά&sigma;&epsilon;&iota; &epsilon;&pi;ί&tau;&epsilon;&upsilon;&xi;&eta;&sigmaf; &sigma;&tau;ό&chi;&omicron;&upsilon;&Si...
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description explains a specific business goal for finding doctors in Greece.
+- The job description lists concrete shift options such as 4-hour, 5-hour, and 8-hour shifts.
+- The requirements ask for realistic education levels like a high school diploma or higher school.
+- The benefits section mentions standard compensation including a monthly performance bonus.
+- A company logo is shown and the location is clearly stated as Athens.",bad format
+job-4129,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Mystery Shopper - Utah
+Location: US, UT, Salt Lake City
+Employment type: Temporary
+Experience: Entry level
+Education: High School or equivalent
+Industry: Marketing and Advertising
+About the company: SDI Marketing started in 1988 as a small marketing agency with one simple philosophy: make our client's business our business. Our approach is what makes us one of Canada's most innovative marketing companies, and we take pride in continuing to represent our original clients. Our dedication to maintaining and growing relationships leads to better access to markets, innovative programs and proven results for our clients.
+Description: Do you LOVE being on your smart phone? Would you like to get paid to use your smart phone? Are you WILLING to drive? If YES.... We've got the perfect job for you!SDI Marketing is currently looking for candidates who are willing to complete Mystery Shops for one of our top tier clients! You will be completing a simple checklist on your smartphone at various retail locations. Each location takes approximately 15 minutes to complete.We are offering a pay rate of $20.00 per store. Store locations available to complete mystery shops at are located in Utah.All qualified candidates must have a smart phone with a camera &amp; data plan, be 18 years of age or older &amp; must have reliable access to a vehicle.Submit your resume today by replying to this Ad with your cover letter and resume in a PDF or Word Document!PLEASE be sure to add your Location in the subject line.
+Requirements: Access to a vehicleValid Driver's Licence18 years of age or olderAccess to a smart phone with data planAvailable for the duration given
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The about section provides a specific founding year and company philosophy.
+- The job duties clearly explain completing a checklist at retail locations.
+- The pay rate of $20.00 per store is realistic and clearly stated.
+- The requirements include a valid driver's license, which matches the need to drive to stores.
+- The application process asks for standard documents like a resume and cover letter.",bad format

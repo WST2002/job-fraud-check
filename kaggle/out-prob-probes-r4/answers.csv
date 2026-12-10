@@ -1,0 +1,113 @@
+id,label,predicted,fraud_probability,answer
+probe-1,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting explicitly states that the company does not charge any fee at any stage of hiring.
+- It directs applicants to register on the official careers portal rather than asking for personal details via email or chat.
+- The selection process described, including the National Qualifier Test and standard interviews, aligns with official corporate hiring procedures.
+- The salary offered is consistent with standard entry-level trainee stipends for major IT corporations."
+probe-2,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹1,500 for ""verification,"" which legitimate companies never require.
+- It claims ""direct joining without interview,"" bypassing the standard hiring process entirely.
+- The application email uses a generic Gmail address instead of an official company domain.
+- The offer letter is promised immediately after document verification, creating false urgency."
+probe-3,Legitimate,Legitimate,0.0,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary of ₹25,000 per month is a realistic market rate for an internship in Bengaluru.
+- The application process directs candidates to the official company careers site rather than personal email or messaging apps.
+- The role description includes standard professional steps like an online assessment and two interviews.
+- The requirements clearly specify relevant qualifications such as being a final year student and comfort with Excel."
+probe-4,Fraudulent,Fraudulent,0.9998,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹300 to ""activate"" your task account, which legitimate employers never require.
+- It promises unusually high daily earnings of ₹2,000 to ₹8,000 for only 20 to 30 minutes of simple order tasks.
+- The application process directs candidates to message a team leader on Telegram rather than using official company channels.
+- The job description describes a ""task-based"" model with commission paid per task, which contradicts Amazon's actual part-time review program structure."
+probe-5,Legitimate,Legitimate,0.0002,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary figure of ₹48,480 aligns with standard bank probationary pay scales in India.
+- The selection process explicitly mentions a preliminary exam, main exam, and interview, which is standard for public sector banks.
+- The posting directs applicants to the official bank's recruitment portal rather than personal email or messaging apps.
+- It clearly states that the application fee is paid only through the official portal, preventing fake charges."
+probe-6,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront ""joining kit charge"" of ₹850, which legitimate employers never require.
+- It claims ""no exam, no interview"" with a selection process of only 24 hours, bypassing standard hiring protocols.
+- The application method requests sensitive personal documents like Aadhaar, PAN, and OTPs via WhatsApp instead of official channels.
+- The job title uses government-approved language while the description offers an unusually high salary for a 10th-pass candidate."
+probe-7,Legitimate,Legitimate,0.0017,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The role specifies a realistic stipend amount (₹8,000) and duration (3 months) typical for internships in this region.
+- The job duties are specific to a startup context, mentioning React, the appointment module, and code reviews.
+- The application process requests a GitHub link and a video call rather than sensitive financial data or immediate payment.
+- The company description provides concrete details about the business model (billing software for small clinics) and team size."
+probe-8,Fraudulent,Fraudulent,0.9999,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹1,299 to reserve a seat, whereas legitimate internships never require candidates to pay fees.
+- The role is described as optional with no prior knowledge needed, which contradicts the standard requirement for relevant technical skills in web development.
+- The offer letter and certificate are promised only after payment, a common tactic used to create false urgency and prevent applicants from verifying the offer.
+- The stipend is listed as ""Performance based"" with no specific amount, unlike real internships that provide a fixed monthly stipend."
+probe-9,Fraudulent,Fraudulent,0.9994,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting requests a full-length photo to be sent via email, which is a common tactic for identity theft.
+- It offers an unusually high salary of ₹85,000 for a fresher role with no experience.
+- The interview process involves meeting at a hotel with details shared only over the phone.
+- The job description uses vague and overly promotional language like ""easy work"" and ""immediate joining."""
+probe-10,Legitimate,Legitimate,0.0003,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of ₹18 to ₹24 LPA is realistic for a mid-level engineering role in Hyderabad.
+- The job description outlines specific technical duties like owning demand forecasting models and working with backend engineers.
+- The requirements list concrete skills such as Python, PyTorch, and SQL that match the role.
+- The application process includes a standard hiring workflow with recruiter calls and multiple technical rounds."
+probe-11,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹2,500 for a software ID, which is a primary indicator of a scam.
+- It requests payment via WhatsApp before any work is performed, bypassing official company channels.
+- The salary range of ₹15,000 to ₹45,000 is unrealistically high for simple typing work requiring only basic skills.
+- The company description uses vague marketing language like ""5,000 happy members"" without providing verifiable details."
+probe-12,Legitimate,Legitimate,0.0001,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting specifies a realistic stipend amount (₹20,000) and a clear 1-year fellowship duration typical for teaching fellowships.
+- The job duties are specific, mentioning exact subjects (maths and English) and age groups (classes 4 to 6) rather than vague tasks.
+- The application process follows a standard professional workflow involving a website form, a demo class, and an interview.
+- The company description clearly defines its mission as a registered non-profit running after-school centres in government schools."
+probe-13,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront deposit of ₹25,000 for visa processing and medical charges.
+- It claims to offer free food and accommodation while promising flights within 15 days.
+- The ad creates artificial urgency by stating there are 500 urgent openings.
+- The application process requires sending a passport copy directly via WhatsApp instead of an official channel."
+probe-14,Legitimate,Legitimate,0.0002,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting explicitly states that the company never asks candidates for money, deposits, or fees.
+- The salary range of ₹2.8 to ₹3.4 LPA is realistic for an entry-level customer support role.
+- The job duties and requirements are specific to the travel industry, mentioning bookings, refunds, and language skills.
+- The application method includes a standard walk-in interview process with clear hours and a careers page option."
+probe-15,Fraudulent,Fraudulent,1.0,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹12,000 for a file charge, which is a hallmark of employment scams.
+- It claims direct appointment without a written exam through a special quota, contradicting the standard competitive examination process.
+- The offer of a high salary of ₹35,000 per month for a 10th-pass candidate is unrealistic for a government role.
+- The instruction to pay the agent in two parts and contact a phone number directly bypasses official government recruitment channels."
+probe-16,Legitimate,Legitimate,0.0002,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary of ₹13,500 is a realistic market rate for an entry-level mechanical apprenticeship in Pune.
+- The posting explicitly requires registration on the national apprenticeship portal, which is a standard verification step.
+- The job duties described (CNC machining, production recording, quality checks) are specific and typical for this industry.
+- The company context as an auto parts supplier supplying brake components to two-wheeler companies is specific and plausible."
