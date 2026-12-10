@@ -1,0 +1,150 @@
+id,source,prompt,completion,problem
+job-17635,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: URGENT Part Timers & Full Timers Required.
+Location: AU, NSW, Sydney
+Employment type: Part-time
+Description: URGENT Part Timers &amp; Full Timers Required.No Experience Required And Never Any Fees.Work Anytime 1 To 2 Hrs Daily In Free Time.Earn Easily $350 To $400 Extra Per Day.Totally Free To Join &amp; Suitable For All.Take Action &amp; Get Started Here:-[link]
+Company logo shown: no","Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises unrealistically high pay of $350 to $400 per day for only 1 to 2 hours of work.
+- The job duties are completely vague and not described.
+- It uses high-pressure language like URGENT and Take Action to rush you.
+- There is no company name or logo provided to verify who is hiring.
+- The description tells you to click a link to get started instead of using a normal application process.",bad format
+job-6525,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Statistical Modeler
+Location: US, GA, Alpharetta, GA
+About the company: SampraSoft is a fast growing IT solutions company headquartered in Atlanta, GA, USA, specialized in IT consulting, Staffing, custom software development and mobile application development.
+Description: A Global Technology leader is looking for Statistical Modeler for a 12 month contract to assist in providing in-depth statistical modeling and analysis of business units results and consumer behavior to improve sales, profitability, customer value, and retention. Candidates will be responsibility for conducting customer behavior analysis, develop statistical models, determine segmentation strategies, develop optimal customer contact strategies and determine best cross sell or upsell opportunities for customers. Candidates will need to be technically proficient in modeling / scoring techniques and CRM analytic methodologies.This role is responsible for analyzing customer data and providing insights for strategy by using statistical models and advanced data mining techniques. The statistical modeler will participate in cross-functional customer insight projects across multiple business units.Accountabilities:1. Responsible for model development, scoring and selection2. Identify actionable customer insights based on a clear understanding of business objectives - retention, acquisition, purchase frequency, cross-shopping, profitability, etc.3. Producing custom statistical analysis to help retain and grow existing customers.4. Identify purchase patterns and trends through test and analysis, such as market basket analysis, optimal contact strategy, etc.5. Perform advanced multivariat...
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes a specific headquarters location in Atlanta and lists its IT services.
+- The job duties are detailed and match the Statistical Modeler title.
+- The accountabilities are clearly numbered with specific tasks like model development.
+- The posting specifies a clear 12-month contract duration.
+- A company logo is shown with the posting.",bad format
+job-16981,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Title Agent / Title Closer
+Location: US, AR, Little Rock
+Salary: 35000-38000
+Employment type: Full-time
+Experience: Mid-Senior level
+Education: High School or equivalent
+Industry: Real Estate
+About the company: Network Closing Services has been serving Lenders, Real Estate Consumers, and Professionals since 1999. We provide courteous professional services, speedy title searches, and timely disbursements. Dynamic flexibility is key to our success. Your satisfaction, as our client, is important. We are here to assist you and ensure a efficient, cohesive transaction. Our experienced settlement officers and attorneys will travel anywhere in the country, day or night, to perform a closing. Our staff is comm...
+Description: Looking for a change or a Challenge?Not happy where you are? Then give us a call!!!Network Closing Services, Inc., a full service Title Company is seeking a hungry Title Closer / Licensed Title Agent. We are growing nationwide, come join a winning team!Network Closing Services has been serving Lenders, Real Estate Consumers, and Professionals since 1999. We provide courteous professional services, speedy title searches, and timely disbursements. Dynamic flexibility is key to our success. Our Client satisfaction is very important. We provide experienced settlement officers and attorneys anywhere in the country, day or night, to perform a closing. Our staff is committed to providing our customers a level of service that is unparalleled in the title industry. Today's competitive market requires more than dedication and experience. It requires proven expertise, irrepressible vision and tightly orchestrated teamwork. Network Closing Services incorporates these essential qualities into every facet of every service we offer. We successfully deliver innovative, high-volume, regional closing services.Close residential purchase/sale transactions, in accordance with closing instructions from lender and sellerPrepare and package all documents to ensure recordingsPrepare all closing documents to ensure Title issues are resolved and Title Insurance is issued at closingConduct closing with cu...
+Requirements: **Licensed Title Agents Only**Are you a go-getter who is not afraid to market? Are you a dedicated customer service oriented Title Professional? If you answered yes to these questions then we want you!Experienced in Title InsuranceMust be able to marketKnowledge of RamQuest a plusNotary public or be bondable
+Benefits: We provide a fun and rewarding atmosphere, our employees are supported at all levels to achieve a common goal. We also have the traditional benefits including:Vacation PaySick PayHoliday Pay401k PlanHealth, Dental, and Vision Insurance
+Company logo shown: yes","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range is realistic for a mid-senior level role in the real estate industry.
+- The company description includes a specific founding year and details about its services.
+- The posting lists specific daily duties like preparing closing documents and resolving title issues.
+- Clear professional requirements are listed, including a title agent license and knowledge of industry software.
+- Standard benefits like health insurance and a 401k plan are offered.",bad format
+job-17564,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: URGENT Job Full Time & Part Time, Cash Pay.
+Location: US, CA, Los Angeles
+Employment type: Part-time
+Description: URGENT Job Full Time &amp; Part Time, Cash Pay.You can do it all from home, in your free time, at your own place.Spend 30 minutes or 1 hours a day &amp; Get biggest cash.You can work in the morning, afternoon, or at night.Perfect for everyone then start immediately.Can earn $400 to $450 extra per day.No any experience required.Zero start-up fee, Visit here:-[link]-rg.info
+Requirements: No any experience required.
+Benefits: Perfect for everyone then start immediately.
+Company logo shown: no","Verdict: Fraudulent
+Risk: High
+Reasons:
+- The ad promises $400 to $450 per day for only 30 minutes to 1 hour of work.
+- The job duties are completely vague with no specific role described.
+- It uses urgent language and pressure tactics like URGENT and start immediately.
+- There is no company name or logo provided to verify the employer.
+- Applicants are directed to an external link instead of a legitimate company portal.",bad format
+job-17146,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Sales Representative
+Location: SE, AB, Stockholm
+Salary: 240000-480000
+Employment type: Full-time
+Experience: Mid-Senior level
+Industry: Information Technology and Services
+Description: We are a small team joined around an old and successful product which is used by companies in Sweden and Finland and helps our customers to reach their employees and make sure there is someone to do the job.We are looking for a team member to empower us with selling capabilities and to help us expanding to new markets, developing our product in a way it helps more and more people.We value both helping others to do their job by utilizing capabilities of Internet service and developing ourselves by incorporating new knowledge and techniques into the product on regular basis.So far our sales have been pretty sporadic but the time has come to take it more seriously and lead us to new heights.ResponsibilitiesYou are going to be our sales department and even get possibility to build you own sales team in the future if you wish so. You will be working both with direct sales and building different sales channels to spread our word to the people.Today your key responsibilities are:Finding new customersYou will be looking for companies who want to use our service for scheduling and reaching their own staff as well as finding new employees from our global pool. You will be also creating an interest for people to join our global pool.Packaging the solutionYou will be creating a package to sell to our customers including all required sales materials, elevator pitches and presentations. We r...
+Requirements: We expect you to have good English- and Swedish-speaking skills as well as some experience selling an Internet service.
+Benefits: No job must be done free of charge and of course we are suggesting some benefits. You are free to choose any combination of fixed salary and commission and we are open to listen to your suggestions also. You will get all required insurance as well.
+Company logo shown: no","Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting provides a realistic salary range for a full-time sales role in Stockholm.
+- The description clearly explains the company's product and target markets in Sweden and Finland.
+- Requirements specify realistic language skills in English and Swedish along with relevant sales experience.
+- The responsibilities outline concrete tasks like finding new customers and creating sales materials.
+- Benefits include standard employment terms such as insurance and a negotiable salary structure.",bad format
+job-17586,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Success is Knocking...
+Location: US, GA, Atlanta
+Description: ...We are looking for inbound call representativesWe provide complete training...We pay Daily!$20.00 to $200.00 plus a dayGive us a call TODAY [phone]
+Requirements: Customer service oriented. Self Starter, resorceful, go-getter
+Benefits: ""UNLIMITED""
+Company logo shown: no","Verdict: Fraudulent
+Risk: High
+Reasons:
+- The title is vague and does not name a professional job title.
+- The daily pay range of $20.00 to $200.00 is unrealistic for an inbound call representative.
+- No company name or logo is provided to identify the employer.
+- The posting pressures applicants to call today instead of using a normal application process.
+- The requirements section contains spelling errors like resorceful.",bad format
+job-7478,public postings + Adaptive Data,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Medical Surgical RN
+Location: US, CA,
+Employment type: Full-time
+Industry: Hospital & Health Care
+Description: Find more jobs at [link]Apply with below link[link]Med Surg RN (per diem) -- Thousand Oaks, CARequirements: 2 - year minimum Med Surgical experience in an acute setting. We're eager to fill 2 positions immediately, please apply ASAP. Active California State RN license.12 hour day/night shifts available, 12 - 48 hours per week***Guaranteed HoursAdvantages of Per Diem Nursing:• Make extra money, depending on their commitment, which is the main advantage. • Pick your own schedules based on your commitment.• 24 hours a week, 36 hours a week - one weekend a month and one holiday a year - these are the nurses making the big bucks, while providing sorely needed coverage.• In most cases staff nurses must work every other weekend, two holidays and can't necessarily pick their schedules.• Nothing can match the flexibility that comes with per diem shifts. Higher PayPer Diem shifts are paid at a higher rate. The flexibility to pick up shifts as needed, combined with higher wages allows you to maximize your earning potential.Bachelor's Degree or Associates Degree in Nursing is requiredMust possess U.S. hospital experience; recent specialty experience within 1 year.Active American Heart Association BLS, ACLS cardWeekly pay rates will be discussed by Recruiter***Please Note: If you are proactively looking for an opportunity, or would like to view our MANY openings, you may follow the link and...
+Company logo shown: no","Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific company or hospital offering the job.
+- Application instructions use broken text placeholders like [link] instead of real URLs.
+- The employment type is listed as Full-time while the description describes per diem shifts.
+- Weekly pay rates are vague and stated only as something to be discussed by a recruiter.
+- There is pressure to act fast with phrases like eager to fill positions immediately and apply ASAP.",bad format
