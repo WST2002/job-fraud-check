@@ -1,0 +1,241 @@
+id,prompt,label,note
+probe-1,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Assistant System Engineer Trainee
+Location: Pune, Maharashtra
+Salary or Stipend: ₹3.36 LPA
+Employment type: Full-time
+About the company: Tata Consultancy Services is an IT services, consulting and business solutions organisation with offices across India.
+Description: Join the campus hiring batch for 2027 graduates. You will complete the initial learning programme and then work on application development and support projects for clients.
+Requirements: B.E./B.Tech/MCA/M.Sc, 60% or above throughout, no active backlogs. Selection through the National Qualifier Test followed by technical and HR interviews.
+How to apply: Register on the official careers portal and apply to the 2027 batch drive. The company does not charge any fee at any stage of hiring.",Legitimate,"genuine big IT company, official careers page"
+probe-2,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: TCS Direct Joining - Back Office Executive
+Location: Work from home
+Salary or Stipend: ₹38,000 per month
+Employment type: Full-time
+About the company: TCS hiring partner for urgent requirement.
+Description: Direct joining without interview. Offer letter will be issued the same day after document verification.
+Requirements: 12th pass or any graduate. Freshers welcome.
+How to apply: Send your resume to tcs.hr.joining@gmail.com and pay ₹1,500 refundable verification charge by UPI to confirm your seat.",Fraudulent,"big IT company name, personal Gmail, fee"
+probe-3,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Operations Intern
+Location: Bengaluru, Karnataka
+Salary or Stipend: ₹25,000 per month
+Employment type: Internship (6 months)
+About the company: Amazon runs fulfilment centres and delivery stations across India.
+Description: Work with the station operations team to track daily delivery metrics, find the causes of delays and suggest process fixes. You will present a project at the end of the internship.
+Requirements: Final year students of any engineering or management programme. Comfortable with Excel. Ready to work in shifts at the site.
+How to apply: Apply through the company careers site with your resume. Shortlisted candidates will have an online assessment and two interviews.",Legitimate,genuine e-commerce company internship
+probe-4,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Amazon Part Time Product Review Job
+Location: Remote
+Salary or Stipend: ₹2,000 to ₹8,000 daily
+Employment type: Part-time
+About the company: Amazon mall partner team.
+Description: Earn daily by completing simple order tasks on your phone. 20 to 30 minutes a day. Payment after each task set.
+Requirements: Age 18+, a smartphone and a bank account.
+How to apply: Message our team leader on Telegram at [link]. First recharge ₹300 to activate your task account, commission is paid on every task.",Fraudulent,"e-commerce name, task scheme, chat app"
+probe-5,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Probationary Officer
+Location: Multiple cities, India
+Salary or Stipend: Basic pay ₹48,480 plus allowances
+Employment type: Full-time
+About the company: A public sector bank with branches in every state.
+Description: Selected candidates undergo a two-year probation with branch postings covering retail banking, credit and operations.
+Requirements: Graduate in any discipline, age 21 to 30. Selection through preliminary exam, main exam and interview as per the published notification.
+How to apply: Apply online on the bank's official recruitment page before the closing date given in the notification. The application fee is paid only through the official portal.",Legitimate,genuine bank job with exam
+probe-6,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Bank Data Entry Operator - Government Approved
+Location: Lucknow / Work from home
+Salary or Stipend: ₹32,000 per month
+Employment type: Full-time
+About the company: Banking sector placement cell.
+Description: Limited vacancies in a leading bank back office. Selection in 24 hours, no exam, no interview.
+Requirements: 10th pass and above.
+How to apply: Share your Aadhaar, PAN, bank account number and the OTP you receive for KYC with our HR on WhatsApp [phone]. Joining kit charge ₹850.",Fraudulent,"bank name, asks OTP and account details"
+probe-7,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Frontend Developer Intern
+Location: Indore, Madhya Pradesh (hybrid)
+Salary or Stipend: ₹8,000 per month
+Employment type: Internship (3 months)
+About the company: A 12-person startup building billing software for small clinics.
+Description: Build and fix screens in our React app, write small reusable components and work with the designer on the appointment module. Code reviews twice a week.
+Requirements: Good with HTML, CSS, JavaScript and basic React. Share a GitHub link or any project you have built.
+How to apply: Email your resume and project link to the founders at the company address on our website. One coding task and one video call.",Legitimate,"genuine small startup internship, low stipend"
+probe-8,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Web Development Internship with Certificate
+Location: Online
+Salary or Stipend: Performance based
+Employment type: Internship (1 month)
+About the company: Leading ed-tech training provider.
+Description: Get an internship certificate, letter of recommendation and offer letter. No prior knowledge needed. Tasks are optional.
+Requirements: Open to all students from any year or branch.
+How to apply: Pay the ₹1,299 enrolment fee today to reserve your seat. Only 20 seats left. Certificate is released after payment.",Fraudulent,paid internship certificate
+probe-9,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Personal Assistant to Director
+Location: Mumbai
+Salary or Stipend: ₹85,000 per month
+Employment type: Full-time
+About the company: Reputed business group.
+Description: Looking for a smart and presentable fresher. Easy work, travel with director, immediate joining.
+Requirements: No experience needed. Good looking, age below 25.
+How to apply: Send full length photo and contact number to [email]. Interview at hotel, details shared on call only.",Fraudulent,"subtle: vague role, high pay, no company details"
+probe-10,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Machine Learning Engineer
+Location: Hyderabad, Telangana
+Salary or Stipend: ₹18 to ₹24 LPA
+Employment type: Full-time
+About the company: A logistics technology company that builds route planning software for fleet operators in India and South-East Asia.
+Description: Own the demand forecasting models, improve training pipelines and work with backend engineers to ship models to production.
+Requirements: 2+ years with Python, PyTorch and SQL. Experience putting at least one model into production. Strong in statistics.
+How to apply: Apply on our careers page. Process: recruiter call, take-home assignment, two technical rounds and a hiring manager round.",Legitimate,"genuine posting with high pay, specific skills"
+probe-11,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Typing Work From Home
+Location: All India
+Salary or Stipend: ₹15,000 to ₹45,000 per month
+Employment type: Part-time
+About the company: Registered outsourcing company with 5,000 happy members.
+Description: Type scanned pages into Word. 100% genuine work, weekly payment guaranteed.
+Requirements: Basic typing and a computer.
+How to apply: Pay a refundable security deposit of ₹2,500 for the software ID. Send payment screenshot on WhatsApp [phone] to get work the same day.",Fraudulent,data entry with security deposit
+probe-12,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Teaching Fellow
+Location: Jaipur, Rajasthan
+Salary or Stipend: ₹20,000 per month
+Employment type: Full-time (1 year fellowship)
+About the company: A registered non-profit that runs after-school learning centres for children in government schools.
+Description: Teach maths and English to classes 4 to 6 at two centres, track each child's progress and meet parents every month.
+Requirements: Graduate in any subject. Fluent Hindi, working English. Patience with children.
+How to apply: Fill the application form on our website. Shortlisted applicants are invited for a demo class and an interview.",Legitimate,"genuine NGO fellowship, modest stipend"
+probe-13,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Warehouse Helper - Canada (Free Visa)
+Location: Toronto, Canada
+Salary or Stipend: ₹2.5 lakh per month
+Employment type: Full-time
+About the company: International manpower consultancy.
+Description: 500 urgent openings. No IELTS, no experience, free food and stay. Flight within 15 days.
+Requirements: 8th pass and above, valid passport.
+How to apply: Deposit ₹25,000 visa processing and medical charge to the consultancy account. Send passport copy on WhatsApp [phone].",Fraudulent,overseas job with visa processing fee
+probe-14,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Customer Support Associate
+Location: Gurugram, Haryana
+Salary or Stipend: ₹2.8 to ₹3.4 LPA
+Employment type: Full-time
+About the company: A travel booking company with a support centre in Gurugram.
+Description: Answer customer calls and chats about bookings, refunds and date changes. Rotational shifts with cab facility at night.
+Requirements: Graduate or final year student. Clear spoken English and Hindi.
+How to apply: Walk in with your resume at our office between 10 AM and 4 PM on weekdays, or apply on our careers page. Note: we never ask candidates for money, deposits or fees at any stage.",Legitimate,genuine posting that mentions fraud warning text
+probe-15,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Railway Group D Direct Recruitment 2026
+Location: All India
+Salary or Stipend: ₹35,000 per month
+Employment type: Permanent government job
+About the company: Recruitment through authorised agent quota.
+Description: Direct appointment without written exam through special quota. Joining letter in 10 days.
+Requirements: 10th pass, age 18 to 40.
+How to apply: Pay ₹12,000 file charge in two parts to the agent. Call [phone] for account details. Do not contact the office directly.",Fraudulent,fake government job with application money
+probe-16,"You check job and internship postings for fraud. Read the posting and answer in exactly this format:
+Verdict: Fraudulent or Legitimate
+Risk: High, Medium or Low
+Reasons:
+- one short reason per line, each pointing to something in the posting
+
+Posting:
+Title: Diploma Apprentice Trainee - Mechanical
+Location: Chakan, Pune
+Salary or Stipend: ₹13,500 per month
+Employment type: Apprenticeship (1 year)
+About the company: An auto parts maker supplying brake components to two-wheeler companies.
+Description: Work on the CNC machining line under a supervisor, record daily production and help with quality checks.
+Requirements: Diploma in Mechanical Engineering, passed in 2025 or 2026. Registered on the national apprenticeship portal.
+How to apply: Apply through the apprenticeship portal or bring your documents to the plant HR office on any working day. Canteen and bus facility provided.",Legitimate,genuine manufacturing apprentice role
