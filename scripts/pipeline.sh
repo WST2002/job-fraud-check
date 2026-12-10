@@ -3,8 +3,10 @@
 # Usage: bash scripts/pipeline.sh <run-name> <short-kaggle-name>
 set -u
 RUN=$1; SHORT=$2; K=./.venv/Scripts/kaggle; PY=./.venv/Scripts/python; export PYTHONIOENCODING=utf-8
-for i in $(seq 1 200); do s=$($PY scripts/train.py status $RUN 2>&1 | tail -1); case "$s" in *running*|*pending*) sleep 90;; *) break;; esac; done; echo "$s"
-$PY scripts/train.py download $RUN || exit 1
+# only a clear final status ends the wait; a network error just means "ask again"
+for i in $(seq 1 300); do s=$($PY scripts/train.py status $RUN 2>&1 | tail -1); case "$s" in *" succeeded "*) break;; *" failed "*|*" cancelled "*) echo "$s"; exit 1;; *) sleep 90;; esac; done; echo "$s"
+for i in 1 2 3 4 5; do $PY scripts/train.py download $RUN && break; sleep 60; done
+[ -f checkpoint/$RUN/adapter_model.safetensors ] || { echo "download failed"; exit 1; }
 mkdir -p kaggle/adapter-$SHORT
 for f in adapter_config.json adapter_model.safetensors tokenizer.json tokenizer_config.json special_tokens_map.json chat_template.jinja; do cp checkpoint/$RUN/$f kaggle/adapter-$SHORT/; done
 echo "{\"title\": \"job-fraud-adapter-$SHORT\", \"id\": \"wageeshatripathi/job-fraud-adapter-$SHORT\", \"licenses\": [{\"name\": \"apache-2.0\"}]}" > kaggle/adapter-$SHORT/dataset-metadata.json

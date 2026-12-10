@@ -13,3 +13,4 @@ kaggle/out-run2/
 data/adapted/pilot.jsonl
 data/state_pilot.json
 kaggle/fixed-*/eval.py
+kaggle/prob-*/eval.py
