@@ -2,7 +2,7 @@
 
 Usage:
   python scripts/train.py plan <model>                       # upload the final file once + recommended hyperparameters (free)
-  python scripts/train.py train <run> <model> [key=value...]  # launch a run; key=value pairs override hyperparameters
+  python scripts/train.py train <run> <model> [data=<name>] [key=value...]  # launch a run on data/final/<name>.csv (default train); other pairs override hyperparameters
   python scripts/train.py status <run>                        # poll once; saves data/final/autoscientist_<run>.json when finished
   python scripts/train.py download <run>                      # unpack the best checkpoint to checkpoint/<run>/
 State: data/state_train.json (dataset_id, runs: {<run>: experiment_id}).
@@ -30,14 +30,15 @@ def save(**values):
     STATE.write_text(json.dumps({**state(), **values}, indent=2))
 
 
-def dataset_id():
-    if "dataset_id" not in state():
-        uploaded = client.datasets.upload_file(str(ROOT / "data" / "final" / "train.csv"), name="job-fraud-check-train",
+def dataset_id(name="train"):
+    key = "dataset_id" if name == "train" else f"dataset_id_{name}"
+    if key not in state():
+        uploaded = client.datasets.upload_file(str(ROOT / "data" / "final" / f"{name}.csv"), name=f"job-fraud-check-{name}",
                                                processing_mode="raw", column_mapping={"prompt": "prompt", "completion": "completion"})
         while client.datasets.get_status(uploaded.dataset_id).status != "succeeded":
             time.sleep(5)
-        save(dataset_id=uploaded.dataset_id)
-    return state()["dataset_id"]
+        save(**{key: uploaded.dataset_id})
+    return state()[key]
 
 
 def plan(model):
@@ -56,11 +57,12 @@ def train(run_name, model, *overrides):
     if run_name in runs:
         raise SystemExit(f"Already launched: {runs[run_name]} (use status {run_name})")
     hyperparams = {key: number(value) for key, value in (pair.split("=") for pair in overrides)}
+    data = hyperparams.pop("data", "train")
     extra = {"hyperparams": hyperparams} if hyperparams else {}
-    run = client.autoscientist.create(dataset_id=dataset_id(), model=model, training_method="instruction", data_format="instruction",
+    run = client.autoscientist.create(dataset_id=dataset_id(data), model=model, training_method="instruction", data_format="instruction",
                                       max_iterations=3, target_win_rate=0.9, **extra)
     save(runs={**runs, run_name: run.id})
-    print(run_name, run.id, run.status, hyperparams)
+    print(run_name, run.id, run.status, data, hyperparams)
 
 
 def status(run_name):

@@ -27,6 +27,28 @@ def overlap_ids():
     return set(ids)
 
 
+def rates(part, threshold):
+    fraud, flagged = part["label"] == "Fraudulent", part["fraud_probability"] >= threshold
+    return (fraud & flagged).sum() / fraud.sum(), (~fraud & flagged).sum() / (~fraud).sum()
+
+
+def threshold_report(answers, max_false_alarms=0.10):
+    """Risk score = fraud probability. The cut-off is chosen on one half and reported on the other half, both ways."""
+    half = len(answers) // 2
+    folds = [(answers[:half], answers[half:]), (answers[half:], answers[:half])]
+    results = []
+    for choose, report in folds:
+        allowed = [t / 100 for t in range(1, 100) if rates(choose, t / 100)[1] <= max_false_alarms]
+        threshold = min(allowed)
+        results.append((threshold, *rates(report, threshold)))
+    print("risk score with cut-off chosen on the other half (false alarms kept at or under 10% there): "
+          + " ; ".join(f"cut-off {t:.2f} -> recall {r:.3f}, false alarms {f:.3f}" for t, r, f in results)
+          + f" | average recall {sum(r for _, r, _ in results) / 2:.3f}, false alarms {sum(f for _, _, f in results) / 2:.3f}")
+    for threshold in (0.5, 0.3, 0.2, 0.1, 0.05):
+        recall, false_alarms = rates(answers, threshold)
+        print(f"  all postings, cut-off {threshold:.2f}: recall {recall:.3f}, false alarms {false_alarms:.3f}")
+
+
 def main(paths):
     left_out = overlap_ids()
     for path in paths:
@@ -39,6 +61,8 @@ def main(paths):
         print(f"\n{path}\npostings scored: {len(answers)} ({fraud.sum()} fraudulent, {(~fraud).sum()} legitimate; {len(left_out)} left out for overlap)")
         print(f"accuracy {(answers['label'] == answers['predicted']).mean():.3f} | fraud caught {caught}/{fraud.sum()} (recall {caught / fraud.sum():.3f}) | "
               f"false alarms {false_alarm}/{(~fraud).sum()} | precision {caught / max(caught + false_alarm, 1):.3f} | missed {missed} | answers in exact format {in_format}/{len(answers)}")
+        if "fraud_probability" in answers:
+            threshold_report(answers.sample(frac=1, random_state=5).reset_index(drop=True))
 
 
 if __name__ == "__main__":

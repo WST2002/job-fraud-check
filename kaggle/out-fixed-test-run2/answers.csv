@@ -1,0 +1,2098 @@
+id,label,predicted,answer
+job-12785,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting contains repeated text and formatting errors, such as ""ideal,candidate"" and ""More so, (s)he"".
+- The location field is incomplete with only ""US, "" instead of a specific city or state.
+- The description uses informal language like ""no supervision"" and ""very strong AWS and dev"".
+- The company logo is not shown."
+job-17341,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises an unrealistically high daily pay of $450 to $500 for only 30 minutes to 1 hour of work.
+- It explicitly states there is no experience required, which is a common tactic to bypass background checks.
+- The company logo is not shown and the contact method relies on a suspicious external link.
+- The text contains formatting errors like ""&amp;"" instead of proper HTML or spaces."
+job-14563,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific requirements like an active RN license and a negative TB test.
+- It provides a clear physical location in Scottsdale, AZ.
+- The company description includes a clear mission statement and vision.
+- The benefits section lists realistic pay items like mileage reimbursement."
+job-2192,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting lists an internship role but requires a degree and experience with air freight.
+- The description contains placeholder text like [link] and vague instructions such as ""explain more better in your offer letter"".
+- The benefits section is incomplete and uses informal language like ""Ok"".
+- The company logo is not shown."
+job-8707,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly to work from your home.
+- The description does not name a specific company or provide a contact email.
+- The requirements list basic items like a computer and internet access instead of specific skills."
+job-9342,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 25000-35000 is realistic for an associate-level executive search role in Jakarta.
+- The requirements specify a minimum of 8 years of experience and a Bachelor's Degree, which aligns with the job title.
+- The description outlines clear duties like finding candidates and building bridges among stakeholders.
+- The posting includes a specific location in Jakarta and a company logo."
+job-5455,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, Apex, and describes its environmental consulting services.
+- The job duties are detailed and match the title, such as vegetation control and heavy equipment operation.
+- The pay range of $13-$17 per hour is realistic for a field technician role in Iowa.
+- The requirements list specific experience levels and licensing that fit the position."
+job-8334,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its founding year and mission.
+- Job responsibilities are clearly defined and match the account executive role.
+- Requirements list realistic experience levels and specific sales skills.
+- The posting includes a company logo and a specific location."
+job-4696,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific financial duties like processing time and expense statements.
+- It requires a bachelor's degree in accounting or finance with five years of experience.
+- The role has a clear reporting structure to the Head of Oil & Gas Business Support.
+- The company name EXPRO is clearly stated in the description."
+job-13803,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains its medication-assisted outpatient treatment program.
+- The job duties are specific and match the cleaning technician role, such as sweeping floors and cleaning windows.
+- The requirements ask for standard mental alertness and attention to detail rather than unrealistic qualifications.
+- The posting includes a company logo and a specific location in Ringgold, GA."
+job-6231,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific staffing firm, Advantage xPO, and its parent company, Advantage Resourcing.
+- The job duties are clearly defined, including coordinating travel needs and scheduling accommodations.
+- The requirements list specific industry tools like SABRE or Apollo and a realistic education level.
+- The posting includes a clear contract duration and mentions a client, American Express."
+job-1897,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains the specific app called Moni and its target audience.
+- The qualifications list specific technical requirements like Objective C and multi-threaded mobile apps.
+- The posting requests a link to an existing app rather than asking for personal financial information.
+- The role involves standard development tasks like UI design and app optimisation."
+job-202,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description lists specific international offices and employee numbers.
+- The job duties are detailed and match the seniority level of a Solution Architect.
+- The requirements specify concrete years of experience and technical skills.
+- The posting includes a company logo and a clear location in Brussels."
+job-8685,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly, but no company name is provided.
+- The description contains grammatical errors like ""connected with companies"" and ""going to require"".
+- The requirements list basic items like a computer and internet access instead of specific skills."
+job-10482,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description lists specific past clients like Paramount and Bayer.
+- The salary range of 30000-65000 is realistic for an entry-level marketing role in Santa Monica.
+- The job duties are clearly defined and match the marketing associate title.
+- The requirements ask for standard qualifications like 2+ years of experience and a bachelor's degree."
+job-4728,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like cold calling and maintaining marketing collateral.
+- It requires a Bachelor's Degree and Associate level experience, which is realistic for this role.
+- The location is clearly stated as GR, I, ARGYROUPOLIS.
+- The description includes standard industry tasks such as monitoring web sites and coordinating events."
+job-5689,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like answering calls and documenting calls in a designated log.
+- It requires a high school diploma or GED, which is a realistic entry-level requirement.
+- The salary range of 1000-2000 is realistic for an entry-level call center role in Houston.
+- The benefits section mentions a standard 401k with matching, which is a common employer offering."
+job-174,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names specific companies, Edison International and Refined Resources, and describes their energy generation portfolio.
+- The job duties are detailed and match the title, such as maintenance and repair of instruments and control systems.
+- The requirements list realistic qualifications like four years of work experience and high school education.
+- The company provides a clear contact method for HR and includes a company logo."
+job-2489,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like overseeing office custodial services and maintaining the CSD Café.
+- It requires only a high school diploma or equivalent, which matches the entry level experience.
+- The company description explains its mission and culture clearly.
+- The benefits section directs applicants to a career page for full-time details."
+job-12062,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses placeholder text like ""Apply For This Job Here"" instead of a real company name.
+- The company description is vague and does not name the actual employer.
+- The requirements section repeats the application link instead of listing specific qualifications.
+- The company logo is not shown."
+job-17655,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific industry requirements like knowledge of VSP, Davis, or EyeMed.
+- It provides a clear application link and asks the candidate to select a specific job opening.
+- The location and employment type are clearly defined as a full-time role in Rosemount, Minnesota."
+job-10962,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description explains its specific platform and recruiting services.
+- The job responsibilities list clear duties like mentoring engineers and managing the development process.
+- The requirements specify realistic experience levels, such as 2 years managing 3 engineers.
+- The posting includes a specific location in Seattle and a standard full-time employment type."
+job-9278,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, Proenza Schouler, and describes a clear office location in SoHo.
+- The requirements list concrete qualifications like 3-5 years of experience and Microsoft Office proficiency.
+- The job duties are detailed and match the role, including tasks like facilities management and vendor coordination.
+- The posting includes a company logo and a specific employment type."
+job-14673,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes specific awards like Contractor of the Year and Employer of the Year.
+- The job summary explains the business focus on education, government, and commercial sectors.
+- The requirements list specific qualifications like MCIOBH and HND Architecture or Construction Technology.
+- The responsibilities are detailed and match the design manager role."
+job-9842,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like managing Kick-Off-Calls and troubleshooting technical problems.
+- Requirements ask for a Bachelor's Degree and 3 years of relevant experience.
+- The company description explains its partnership with Aptitude Staffing Solutions.
+- The role has a clear location in San Mateo, CA and a defined industry."
+job-8223,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting specifies a clear physical location in Port Louis.
+- The job duties and hours are clearly defined with specific start and end times.
+- The requirements list realistic qualifications like HSC and accounting experience.
+- The benefits section states a salary commensurate with experience rather than promising an unusually high amount."
+job-17144,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises unrealistic earnings of $300 to $400 per day for a part-time internship.
+- It explicitly states there is no cost to join and no experience is required.
+- The application process directs users to a suspicious external link instead of a company website.
+- The posting lacks a company name, logo, or specific business details."
+job-10738,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises an unrealistically high daily pay of $400 to $450 for only 30 minutes to 1 hour of work.
+- It explicitly states there is no experience required and no start-up fee, which is a common tactic for scams.
+- The company logo is not shown and the contact method relies on a suspicious external link.
+- The job duties are vague and the location is listed as AU, NSW, Sydney."
+job-17627,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The salary is listed as 0-0, which is unrealistic for a full-time role.
+- The experience requirement is listed as Director, but the description asks for 10-15 years of experience.
+- The posting does not name the specific company hiring for this position.
+- The description contains a typo with the word Platespin instead of a known tool name."
+job-17590,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 55000-68000 is realistic for an entry-level data entry position.
+- The posting lists specific duties like processing invoices and maintaining reports in Excel.
+- It provides clear requirements such as a high school diploma and proficiency in Microsoft Office.
+- The benefits section includes standard employee perks like health insurance and a 401k plan."
+job-17817,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 15000-30000 is realistic for an administrative clerk role.
+- The job duties are specific and match the title, such as processing letters and coordinating office operations.
+- The requirements list standard skills like MSWord, Excel, and PowerPoint that are relevant to the position.
+- The posting includes a clear employment type and education level without asking for sensitive personal information."
+job-17578,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 10000-250000 is realistic for an entry-level administrative role.
+- The description lists specific duties like maintaining inventory and scheduling projects.
+- The requirements ask for standard skills like Microsoft Office and Reporting Skills.
+- The benefits section includes standard employee perks like 401(k) and health insurance."
+job-13460,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises unrealistic earnings of $400 to $500 per day for only 1 to 2 hours of work.
+- It explicitly states ""No Experience Required"" and ""Never Any Fees,"" which is a common tactic to bypass verification.
+- The description contains formatting errors like ""&amp;"" instead of ""&"" and uses a placeholder link instead of a real company name.
+- The posting lacks a specific company name and does not provide any contact information or verification details."
+job-1509,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description lists specific offices in the Netherlands, Austria, Ukraine, Cyprus, and Dubai.
+- The employer section provides a specific license number issued by the Ukrainian Ministry of Social Policy.
+- The posting lists clear requirements such as fluent English and being sociable.
+- The job duties and conditions are detailed, including a furnished house and visa facilitation."
+job-11686,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its history, founding year, and physical office locations.
+- The responsibilities list concrete HR tasks like recruitment, policy interpretation, and benefits administration.
+- The requirements ask for a specific number of years of experience and a bachelor's degree.
+- The posting includes a clear company logo and standard benefits like health insurance and a 401K plan."
+job-8784,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains its mission and services.
+- The job duties are specific and match the Marketing Manager title.
+- The salary range is realistic for a mid-senior level role in London.
+- The requirements list relevant skills like direct marketing and campaign planning."
+job-17556,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly, but no company name is provided.
+- The description contains grammatical errors like ""are connected with companies.""
+- The requirements list vague items like ""Home Office Supplies"" instead of specific skills."
+job-4681,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting specifies a clear physical location in Cerritos, California.
+- The job duties are detailed and match the optical industry, such as measuring glasses and maintaining inventory.
+- The application process uses a standard professional link format with a specific job title selection.
+- The industry is clearly identified as Health, Wellness and Fitness."
+job-17576,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific location in US, CA.
+- The description outlines clear duties like building relationships and solving problems.
+- The employment type is clearly stated as Full-time.
+- The requirements focus on standard skills like computer aptitude and communication."
+job-11907,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its P2P invoice finance platform and mission.
+- The salary range of 41000-50000 is realistic for an associate-level role in London.
+- The job duties are clearly defined, including building landing pages and working on both website and platform.
+- The requirements list specific technical skills like HTML5, CSS, and Javascript that match the role."
+job-16014,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its headquarters and services.
+- The job duties list specific technical tasks like firewall and routing management.
+- The requirements ask for a relevant degree and a specific certification like CCNP.
+- The posting includes standard employee benefits like health insurance and dental."
+job-9523,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes specific details like its founding year and notable clients.
+- The job duties are clearly listed with specific tasks like managing office supplies and HR.
+- The requirements ask for relevant experience in office management and admin tasks.
+- The posting includes a company logo and a realistic salary range."
+job-12353,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its products and international offices.
+- The job duties are clearly defined and match the senior level of the role.
+- The required technical skills and education are realistic for a web solutions architect.
+- The posting includes a company logo and a specific location in Brisbane."
+job-17636,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description names a specific global leader, Mitel, with a stock ticker.
+- The job duties are detailed and match the data entry role, such as monitoring bin movements and reviewing tickets.
+- The salary range of 35000-40000 is realistic for an associate-level position in Austin.
+- Standard benefits like health care and a stock plan option are included."
+job-4578,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses a personal email address and phone number instead of a company domain.
+- It does not provide a company website or official application link.
+- The description contains grammatical errors like ""And FlexKom is opening for business in the USA as FlexKom America Inc!""
+- The text includes a placeholder ""[link]"" instead of a real website address."
+job-11376,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its products and international offices.
+- The salary range of 100000-120000 is realistic for a mid-senior level role in Melbourne.
+- The job duties are clearly defined and match the project manager title.
+- The requirements list specific qualifications like PRINCE2 or PMP specialties."
+job-17587,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The description contains unrelated products like Spectacles and Toric Marker instead of the actual company name.
+- The requirements list construction or project based accounting experience for a data entry role.
+- The posting does not state the name of the hiring company.
+- The description has poor grammar and formatting with missing spaces and symbols."
+job-430,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The salary is listed as an hourly rate of $16.00-$17.00, which is unrealistic for a full-time entry-level accounting position.
+- The posting contains formatting errors like HTML code and typos such as ""Must be able to work overtime as needed.""
+- The company description is vague and focuses on staffing rather than the specific property management company hiring.
+- The requirements section has formatting issues like ""1 year temporary position"" and uses ""PLUSYardi"" instead of a clear company name."
+job-2893,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The salary range is listed as 80000-200000, but the benefits section states 180k.
+- The posting uses placeholder text like [link] and [email] instead of real contact details.
+- The description contains spelling errors such as Experiance and necesary.
+- The role is vague and does not clearly state the hiring company name."
+job-2818,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size and international projects.
+- The job duties are clearly defined and match the security consultant role.
+- The requirements list specific years of experience and technical standards like ISO 27002.
+- The posting includes a clear location and employment type."
+job-17553,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses placeholder text like [link] instead of actual website addresses.
+- The contact phone number is incomplete and contains a placeholder.
+- The application process directs candidates to a generic Req # 32465BR instead of a specific job portal.
+- The company name is misspelled as Thomson-Hood instead of Thomson-Hood."
+job-11023,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical requirements like C++, Java, and OpenGL ES 2 that match the Android app developer role.
+- It provides a detailed company description and mentions a specific office location in London.
+- The salary range of 40000-50000 is realistic for a mid-senior level developer in London.
+- The requirements ask for a portfolio of user interface development projects, which is a standard hiring practice."
+job-17827,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, Cigna Inc, and describes its retail sector.
+- The duties are clearly listed and match the title, such as managing accounts payable and generating customer agreements.
+- The requirements are realistic for an entry-level role, asking for at least one year of experience with specific software like Quickbooks and Excel.
+- The location and employment type are clearly defined as Detroit and full-time."
+job-13014,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not state the name of the company hiring.
+- The location field contains only a country code and no specific city or address.
+- The description mentions selling to your own clientele but does not explain how you will find clients.
+- The requirements ask for proven track records and own clientele, which are not realistic for an entry-level role."
+job-7167,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting describes a specific company called Glossifly and its on-demand beauty services.
+- It clearly outlines the role as a Makeup Artist and Hair Stylist with a specific location in Manhattan.
+- The description explains the business model and the benefits of working from home without needing to drive to a salon.
+- The application process involves downloading an app or setting up an online appointment rather than requesting money or sensitive personal data."
+job-8972,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, Hamilton Place Strategies, and describes its policy consulting work.
+- The duties and responsibilities are detailed and match the analyst role.
+- The benefits section lists realistic perks like health care, retirement, and a transportation stipend.
+- The company description includes a clear location in Washington, DC."
+job-13315,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides a specific founding year and physical location in Austin.
+- The job duties are clearly defined and match the internship title.
+- The requirements list relevant coursework and skills rather than vague qualifications.
+- The benefits section mentions a specific award recognition and a competitive hourly rate."
+job-12440,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical requirements like Python server and database architecture.
+- It provides a detailed description of the app's purpose and the team's values.
+- The company description explains its mission and funding sources clearly.
+- The benefits section outlines a realistic work environment and location details."
+job-16078,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its parent company and global operations.
+- The daily responsibilities list clear tasks like tracking sales activity and meeting quotas.
+- The requirements ask for relevant experience in a regulated tech industry and building funnels.
+- The benefits section includes standard offerings like competitive wages and a flexible work environment."
+job-6776,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting specifies a clear location in GR, I, Athens.
+- The role lists specific technical requirements like Android SDK and HTML5.
+- The description explains the company's sector and the candidate's responsibilities.
+- The requirements include a Bachelor Degree and English language skills."
+job-17524,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific location in Miami and a clear full-time employment type.
+- It provides a detailed description of required skills and preferred working hours.
+- The industry is clearly identified as Accounting.
+- The role has a specific reporting line to the Director."
+job-1672,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical requirements like Java and Android SDK 4.x.
+- It describes a clear company mission and asks for a Bachelor's Degree.
+- The benefits section includes standard items like health insurance and stock options.
+- The role has a specific location and employment type."
+job-3600,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, Lean Startup Machine, and describes its mission and background.
+- The salary range of 40000-100000 is realistic for an entry-level associate role in New York.
+- The requirements list specific experience, such as three years of sales or partnerships, that matches the job title.
+- The benefits section mentions standard perks like full benefits and the ability to travel."
+job-10196,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The company description is vague and claims to recruit for IT, Engineering, and Manufacturing without naming a specific business.
+- The posting directs applicants to a main website to search for other jobs instead of providing a direct application link.
+- The job description contains a confusing sentence that says ""A Electrical Engineer is required"" instead of clearly stating the role.
+- The qualifications list a specific role (Electrical Engineer) but the title is Electrical Supervisor."
+job-5074,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes a specific founding year and headquarters location.
+- The salary range is realistic for an entry-level engineering role in San Jose.
+- The duties list specific engineering tasks like CAD work and cost estimates.
+- The requirements match the job title with relevant technical skills."
+job-13015,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its global scale and industry focus.
+- The role has clear responsibilities and a defined reporting structure.
+- The requirements list relevant skills like digital marketing and report writing.
+- The posting includes a company logo and a specific London location."
+job-4398,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like personal care, light housekeeping, and transporting clients to doctor's appointments.
+- It mentions a specific location in South Haven, MI, and a company mission focused on preserving independence.
+- The benefits section includes standard industry perks like mileage reimbursement and advancement opportunities.
+- The description notes that the role requires Hoyer training, which is a recognized industry standard for this type of work."
+job-17601,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The location field contains only a country code and no specific city or address.
+- The posting does not name the actual company hiring for this role.
+- The benefits section only states ""good work"" without listing any specific pay or compensation.
+- The contact email is hidden behind a placeholder bracket instead of a real email address."
+job-17550,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not state the name of the hiring company.
+- The location field is incomplete and contains only IN, ,.
+- The description and requirements use vague placeholders like [Insert title].
+- The benefits section cuts off abruptly in the middle of a sentence."
+job-4762,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The wage of $10 per hour is unrealistically low for a representative role.
+- The description contains spelling errors like ""motherless"" and ""base on"".
+- The text cuts off abruptly with a broken link and incomplete sentence.
+- The requirements ask for a PayPal account, which is not a standard hiring practice."
+job-12124,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses placeholder text like [link]-[link] instead of actual links.
+- The company description is vague and does not name a specific business.
+- The job duties are poorly written and do not match the title of Electrical Maintenance Technician.
+- The application process directs users to a main website rather than a dedicated application portal."
+job-12815,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about their 20 years of experience and client transactions.
+- The job duties are clearly defined and match the JavaScript Developer title.
+- The requirements list realistic experience levels and relevant technical skills.
+- The benefits section includes standard corporate perks like pension and flexible working hours."
+job-17797,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like answering calls and filing documents that match the office assistant role.
+- It provides a realistic salary range of 1000-3000 for an associate level position in Atlanta.
+- The requirements include standard skills like word processing speed and accuracy relevant to the job.
+- The benefits section lists standard employer perks like health insurance and 401K."
+job-2697,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company called SumAll and describes its data product.
+- The requirements ask for realistic experience, such as 1+ years in customer service.
+- The benefits section lists standard full-time benefits like stock options and 401K.
+- The company description includes specific details about its location and core values."
+job-1994,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size and global operations.
+- The job responsibilities list detailed engineering tasks like feasibility studies and topsides front end engineering.
+- The requirements specify clear experience levels and relevant degrees for a senior engineering role.
+- The posting includes a company logo and a clear industry focus."
+job-6514,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like scrubbing and circulating that match the RN role.
+- Requirements ask for current licensure and one year of operating room clinical experience.
+- The benefits section includes standard employee perks like medical insurance and a 401k program.
+- The location is clearly defined as Downey, CA."
+job-5601,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific daily tasks like answering phones and maintaining office filing systems.
+- Requirements are realistic for an entry-level role, such as a high school diploma or business college training.
+- The job duties are clearly defined and cover standard administrative support functions.
+- The location and employment type are clearly stated as San Diego and full-time."
+job-17699,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like photocopying, filing, and preparing reports.
+- Requirements match the role by asking for Microsoft Office proficiency and attention to detail.
+- The salary range of 15-19 is realistic for an entry-level administrative assistant in Las Vegas.
+- The company name and location are clearly stated along with standard benefits like paid time off."
+job-17605,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific engineering disciplines and duties like HAZID's and material take-offs.
+- It requires a Bachelor's degree and 3+ years of experience in a similar position.
+- The location is clearly defined as Houston, TX.
+- The application process asks for a resume to match the criteria."
+job-5701,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific service areas and a clear distance requirement of 10-15 miles.
+- It provides a detailed description of daily duties like personal care, light housekeeping, and laundry.
+- The company mission is clearly stated and the benefits section includes standard items like mileage reimbursement.
+- The employment type and experience level are clearly defined as part-time and entry level."
+job-9097,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes specific awards and detailed location information.
+- The job duties are clearly defined and match the restaurant manager role.
+- The requirements list specific professional skills like budgeting and quality control.
+- The posting includes a company logo and a clear physical location in Kuala Lumpur."
+job-17828,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises an unrealistically high daily pay of $350 to $450 for only 30 minutes to 1 hour of work.
+- It explicitly states ""No any experience required"" and ""Zero start-up fee,"" which is a common tactic to bypass background checks.
+- The description contains formatting errors like ""&amp;"" and uses a placeholder link instead of a real company name.
+- The text is written in broken English and lacks a professional company logo."
+job-574,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description explains specific services and a platform for recruiting.
+- The job duties are detailed and match the engineering product manager title.
+- The requirements list specific technical skills like MSEE and DSL Broadband experience.
+- The posting includes a clear location and employment type."
+job-7667,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly, but no company name is provided.
+- The description contains grammatical errors like ""connected with companies.""
+- The requirements list basic items like a computer and internet access instead of specific skills."
+job-736,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific history and details about its business.
+- The posting lists detailed daily responsibilities like sorting mail and lifting boxes.
+- The requirements are realistic for an entry-level role, including a high school diploma and 6 months of experience.
+- The job includes standard hiring steps like a drug screening and background check."
+job-3798,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific history and names well-known clients like Audi and Burberry.
+- The role lists specific technical requirements like Objective C and Android Java.
+- The salary range of 55000-65000 is realistic for a mid-senior level developer in London.
+- The posting includes a clear company logo and a specific team leader named Tim Ocock."
+job-17802,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific company hiring for the role.
+- The description contains grammatical errors and awkward phrasing like ""This executive assistant must have experience"".
+- The duties section cuts off abruptly with an ellipsis in the middle of a sentence.
+- The location is listed as AU, QLD but the text cuts off mid-word."
+job-8896,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises immediate money starting tomorrow for a task that requires a truck and tools.
+- It claims to provide all materials and full medical, vision, and dental benefits for a simple installation job.
+- The text uses a 1099 contractor label to bypass standard hiring verification processes.
+- The company logo is not shown, and the location is vague."
+job-6379,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its shipping business and investor funding.
+- The job responsibilities list concrete tasks like creating low and high fidelity mockups.
+- The requirements ask for a portfolio and specific software skills like Adobe Photoshop.
+- The posting includes a clear location and a company logo."
+job-6739,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific company hiring for this role.
+- The job description cuts off abruptly in the middle of a sentence.
+- The text contains formatting errors like missing spaces between words.
+- The title includes a random number code (2131) that is not standard for legitimate jobs."
+job-17690,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific hourly rate of $19.35 and standard 8:30am-5pm hours.
+- It provides a clear company name and a specific hiring manager's name.
+- The application process requires a resume and a specific subject line, which is standard for professional roles.
+- The job duties are detailed and realistic for an administrative assistant position."
+job-6686,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific job duties like site visitation and shop drawing checks.
+- It requires a Bachelor's degree and licensure in civil engineering, which is standard for this role.
+- The company description explains its specific focus on oil and gas well services.
+- The requirements match the job title with realistic experience levels and industry knowledge."
+job-860,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides a specific location and detailed information about its restaurants.
+- The duties and responsibilities list specific tasks like planning menus and supervising staff.
+- The requirements ask for relevant culinary skills and a bachelor's degree.
+- The salary range is realistic for an executive chef position in Kuala Lumpur."
+job-17652,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises unrealistic earnings of 150k+ within the first three years for a part-time role.
+- It explicitly states that no cold calling or door knocking is required, which is a common tactic for pyramid schemes.
+- The description focuses on selling a mortgage protection product rather than listing a specific company name.
+- The company name is not provided anywhere in the text."
+job-9652,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its location, product, and team size.
+- The job duties are clearly defined and match the role of a digital copywriter and PR expert.
+- The requirements list specific skills like HTML and A/B testing that are relevant to the position.
+- The benefits section includes standard UK employee perks like health cover and childcare vouchers."
+job-1438,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, Valor Services, and describes its focus on workforce solutions for the Oil & Gas Industry.
+- The responsibilities list detailed tasks like tacking welds and operating equipment that match the job title.
+- The requirements include specific certifications like GTAW and GMAW and realistic physical lifting limits.
+- The company overview explains the client's role in the oil and gas services sector."
+job-656,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like meal preparation and personal care that match the caregiver role.
+- It provides a clear company mission statement and a specific location in Sawyer, MI.
+- The benefits section includes standard industry perks like mileage reimbursement and performance reviews.
+- The application process is straightforward, requiring only familiarity with the service areas."
+job-5593,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description names specific investors like Union Square Ventures and Spark Capital.
+- The role has a clear reporting line to the Chief Marketing Officer.
+- The requirements list specific technical skills like HubSpot and 3+ years of experience.
+- The posting includes a company logo and a link to learn more."
+job-8518,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description explains its focus on workforce solutions for the Oil & Gas Industry.
+- The job duties are specific and match the title, such as rigging wireline equipment and operating hydraulic cranes.
+- The posting lists clear requirements, including a CDL Class B driver's license with Hazmat endorsement.
+- The company provides a clear vision and states it will remain in contact throughout the hiring process."
+job-8028,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical duties like checking process fluids for sediment and water weight.
+- It requires standard industry certifications such as Water Survival (HUET) and SafeGulf.
+- The requirements include realistic experience levels like one year of well testing or two plus years offshore.
+- The job description outlines clear accountabilities for equipment maintenance and data recording."
+job-3355,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical skills like HTML5, CSS3, and Bootstrap 3 that match the UX/UI role.
+- The company description explains its business of building social networking platforms.
+- The responsibilities and requirements are clearly defined and realistic for an internship.
+- The location and industry are specified as Lille and Internet."
+job-4595,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific history and details about its nationwide organization.
+- The job duties are clearly listed with specific tasks like duplicating equipment and handling general ledger accounts.
+- The requirements match the entry level nature of the role, asking for basic computer skills and mail sorting abilities.
+- The benefits section lists standard employee perks like health insurance and retirement plans."
+job-9263,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like user research and wireframes instead of vague tasks.
+- It requires a Bachelor's Degree and 3-5 years of experience, which is realistic for a mid-senior role.
+- The responsibilities mention working with product management and engineering teams.
+- The location is clearly defined as Murray, Utah."
+job-5784,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 22000-28000 is realistic for a part-time admin role in Sydney.
+- The job duties are specific and match the title, such as answering phones and filing documents.
+- The requirements list standard skills like MS Office and MYOB applications relevant to the industry.
+- The benefits section clearly states the part-time hours and that full training will be provided."
+job-2481,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes a specific founding year and user count.
+- The salary range is realistic for a mid-senior level IT role in Copenhagen.
+- The responsibilities list specific technical tasks like creating custom modules and database schemes.
+- The requirements match the job title by asking for Drupal 7 knowledge and PHP experience."
+job-17721,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The salary range of 25-30 is incomplete and lacks currency or time units.
+- The requirements section contains a typo stating ""formation"" instead of ""education"".
+- The description uses vague language like ""newly created position"" and ""huge difference"" instead of specific duties.
+- The posting does not name the actual company or provide a contact email."
+job-8937,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific salary range of 420000-540000 for a mid-senior level role.
+- It provides a clear physical location in Ahmedabad, IN, GJ.
+- The requirements ask for specific technical skills like iOS mobility platform and MVC patterns.
+- The company name Esprit Solutions is clearly stated at the end of the description."
+job-7666,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly, but no company name is provided.
+- The description lists vague duties like data entry and billing without specific job details.
+- The requirements are generic and do not match the specific title of Document Processing Assistant."
+job-3648,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like reviewing credit applications and closing loans.
+- It provides a clear office location in Hampton, VA.
+- The qualifications ask for realistic experience, such as two years in a similar industry.
+- The benefits section details specific vacation hours and paid leave policies."
+job-1822,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size and global presence.
+- The responsibilities list specific technical tasks like identifying equipment types for package equipment.
+- The requirements ask for a relevant degree and 7 years of experience in engineering.
+- The posting includes a company logo and a clear location in Houston."
+job-14222,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description explains specific services and a platform redesign.
+- The job responsibilities list detailed tasks like designing web assets and motion graphics.
+- The requirements list specific software like Adobe Photoshop and Adobe Illustrator.
+- The posting includes a clear location and employment type."
+job-2661,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific medical specialties like Neurologist and Gastroenterologist with clear post DNB/DNB requirements.
+- It provides a specific phone number and email address for candidates to contact.
+- The company description includes a clear history and employee count.
+- The job title and location are clearly defined as a Super Specialist Doctor opening in Dubai."
+job-17748,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific job duties like scanning documents and proofreading.
+- It provides a clear work schedule of Monday through Friday from 9:00 am – 5:00 pm.
+- The salary range of 35000-45000 is realistic for an entry-level office assistant role.
+- The application process requests a resume and references a specific job number."
+job-353,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like managing shop promotions and creating customer insight reports.
+- Requirements ask for a Bachelor's degree and at least three years of experience in a senior commercial role.
+- The benefits section mentions a competitive compensation package based on qualifications.
+- The location and employment type are clearly defined as Athens and Full-time."
+job-17499,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains its mission and business focus.
+- The job duties are specific and match the title of Engagement Manager.
+- The requirements list realistic qualifications like a Master's Degree and strong communication skills.
+- The posting includes a specific location and reporting structure."
+job-567,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its founding year and mission.
+- The job requirements list concrete technical skills like HTML5, CSS3, and vanilla JavaScript.
+- The benefits section includes realistic perks such as paid time off and a parking allowance.
+- The posting includes a company logo and a clear location in San Diego."
+job-16848,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific history and partners in biotechnology and project management.
+- The job duties are detailed and match the senior level, including tasks like process engineering and troubleshooting.
+- The posting lists specific requirements like a Bachelor's Degree and Mid-Senior level experience.
+- The location and employment type are clearly defined as NC, RTP and Contract."
+job-8859,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains its role as a CallCentre People Recruitment specialist.
+- The job duties and requirements are specific, such as working a Monday-Friday roster from 11.00am to 8.00pm.
+- The posting lists standard industry checks like a drug screen and Ministry of Justice criminal history check.
+- The role includes a clear location in Auckland CBD and a defined employment type of Temporary."
+job-2617,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical requirements like PL/SQL R11 and Oracle Application Express version 4.
+- It provides a detailed description of duties such as designing relational database objects and reviewing SQL performance.
+- The salary of 82K is a realistic figure for a mid-level developer role in Pittsburgh.
+- The requirements section clearly states the minimum years of experience needed for the job."
+job-5944,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific job duties like heavy data entry and scanning of documents.
+- It requires standard qualifications such as advanced PC skills and Microsoft Office proficiency.
+- The role has a clear industry focus on the Insurance Compliance Department.
+- The location and employment type are clearly defined as San Antonio and Full-time."
+job-17682,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses a placeholder email address instead of a real company email domain.
+- The salary is listed as DOQ, which is a common tactic to avoid giving a specific number.
+- The location field contains only a comma instead of a specific city or state.
+- The company name is written in a broken format with a link placeholder."
+job-8433,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical duties like operating valves and performing lockout/tag out procedures.
+- Requirements ask for detailed knowledge of electrical, hydraulic, and mechanical equipment systems.
+- The company description explains a specific recruiting service and includes a clear signing bonus.
+- The job location is a specific city in California and the experience level is clearly defined."
+job-17673,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size and clients like VHA and UHC.
+- The job duties are clearly defined, including processing pick tickets and shipping feedback.
+- The salary range of 23000-28000 is realistic for an entry-level data entry role in Austin.
+- The requirements list standard qualifications like a high school diploma and typing speed."
+job-17786,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises an unrealistically high hourly rate of $20 for entry-level work.
+- The description uses vague language like ""walks of life"" and focuses on trading profits rather than a specific company.
+- The requirements section cuts off abruptly with incomplete text.
+- The benefits section mentions trading firm capital but does not name the actual company."
+job-12889,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description lists specific clients like American Express and Equifax.
+- The job duties include concrete tasks like creating reports and implementing online advertising campaigns.
+- The requirements ask for standard skills like Excel and a passion for internet marketing.
+- The benefits section lists realistic perks like medical insurance and a 401k plan."
+job-17733,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses a placeholder link instead of a real company website.
+- It promises guaranteed hours and high pay without mentioning a specific employer name.
+- The description contains spelling errors like ""Telemetry"" and ""determine"".
+- The text cuts off abruptly at the end with incomplete words."
+job-16883,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides a specific founding year and physical location.
+- The salary range of 30000-40000 is realistic for a developer role in the Philippines.
+- The required skills and languages are specific to the WordPress and Squarespace industry.
+- The posting lists standard benefits like 13th month pay and convertible sick leave."
+job-9182,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like regression testing and automated testing plans.
+- Requirements match the role by asking for a Bachelor's degree and management experience.
+- The company description explains its work with software apps and eLearning courses.
+- The location and employment type are clearly stated as Richmond, VA and Full-time."
+job-14246,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific founding details and office locations.
+- The job responsibilities are detailed and match the account executive role.
+- The requirements list realistic experience levels and sales skills.
+- The benefits section includes standard startup perks like healthcare and meal vouchers."
+job-1303,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description explains its specific marketing and branding services.
+- The job duties are detailed and match the webmaster role, such as fixing broken links and managing permissions.
+- The requirements list realistic qualifications like a high school diploma and HTML knowledge.
+- The benefits section includes standard employee perks like paid time off and health insurance."
+job-216,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical duties like calibrating power plant instrumentation and maintaining motor control centers.
+- Requirements ask for four years of relevant experience and a valid driver's license, which is realistic for this role.
+- The salary range of 95000-115000 is consistent with a mid-senior level position in Bakersfield.
+- The company description explains specific perks like the AnyPerk access and a 100% matched retirement fund."
+job-1996,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific primary responsibilities like responding to calls and verifying payment requests.
+- It provides clear employment details including a specific location in Alexander City and a full-time role.
+- The benefits section details standard offerings such as health insurance and a 401K plan.
+- The requirements are realistic for an entry-level position, asking for a high school diploma and basic computer skills."
+job-3332,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific requirements like a Bachelor's Degree and a strong work ethic.
+- It provides clear benefits including a residence visa and medical insurance.
+- The company description explains its focus on helping people manage wealth.
+- The role has a specific location in Dubai and a defined industry."
+job-5688,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The salary range is unrealistically high at 7200-1380000 for a network marketing role.
+- The description promises unrealistic income of 600-115,000$ a month.
+- The company description contains spelling errors like soulutions and recieve.
+- The posting uses high-pressure tactics by claiming you can be your own boss and set your own schedule."
+job-8588,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses placeholder text like [link] instead of actual website addresses.
+- The description contains grammatical errors such as ""Weekly pay rates will be determine"".
+- The text cuts off abruptly with an ellipsis and incomplete sentence.
+- The requirements section has poor formatting with inconsistent spacing and symbols."
+job-8111,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its location in New York City and its focus on data products.
+- The job duties are clearly defined and match the title, such as prospecting customers and pitching over the phone.
+- The requirements list realistic tasks like closing sales targets and testing new products.
+- The posting includes a company logo and a clear employment type of Full-time."
+job-6558,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like educating patients and maintaining inventory.
+- It provides a clear location in Newcastle, OK, and a specific job title.
+- The application process uses a standard link format with a specific ID code.
+- The benefits section lists standard employee perks like medical and paid time off."
+job-17541,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not provide a specific company name other than Health Catalyst.
+- The contact email is not a real company domain and uses a generic placeholder.
+- The benefits section contains a spelling error and vague language like ""after 1months"".
+- The job description lists specific requirements like typing 45 WPM that are unrealistic for an administrative role."
+job-17667,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific clinic names like Transitions and Main Center for Adults.
+- It provides a detailed salary range of 20-25 for a part-time role.
+- The requirements ask for standard skills like computer literacy and Excel.
+- The benefits section lists standard employee perks like health insurance and a 401k."
+job-13874,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, The Aguilar Group, and describes its business as a building materials manufacturer.
+- The salary range of $33,000 to $34,000 is realistic for an entry-level manager trainee position.
+- The requirements ask for a recent college graduate and 1-2 years of retail experience, which matches the role.
+- The job description outlines a clear 6-8 month paid training program with a defined promotion path after completion."
+job-14741,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific pay rates and benefits like £6.31 per hour and £1 per delivery.
+- It requires standard legal documents such as a valid driving licence and proof of insurance.
+- The company description explains its franchise model and current focus on Papa John's.
+- The requirements are realistic for a delivery role, including being 19 or above and having a satisfactory vehicle."
+job-2106,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes specific details like its 11-year history and office location on HAL Airport Road.
+- The job description lists specific technical skills like ATE s/w program development and ATPG.
+- The experience requirements are realistic for a senior role with 8-15 years of expertise.
+- The posting includes a company logo and a clear salary range."
+job-1829,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like Windows desktop support and SQL database knowledge.
+- It requires relevant experience in 1st line and 2nd line support.
+- The role has a clear location in Wellington, New Zealand.
+- The description explains the company's focus on software development and client support."
+job-2022,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size and global operations.
+- The job requirements list specific technical qualifications like a Master's Degree and 5-8 years of experience.
+- The posting includes a clear location and employment type.
+- The benefits section outlines standard professional offerings like work-life balance."
+job-16678,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description lists specific operations in multiple countries including Qatar, UAE, and India.
+- The job duties are clearly defined as troubleshooting workstations and peripherals.
+- The requirements ask for specific experience levels and skills relevant to the role.
+- The posting includes a clear joining time frame and specifies the candidate will be deputed to a leading bank."
+job-17642,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like managing AQP activities and overseeing tooling programs.
+- Requirements ask for a B.S. degree and 2+ years of experience in technical injection molding.
+- The location is clearly defined as Menomonie, Wisconsin.
+- The company description explains it is a global outsource provider for medical device manufacturing."
+job-17765,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 22-61000 is realistic for an entry-level administrative role.
+- The posting lists specific duties like data entry and customer service that match the title.
+- Requirements such as Google applications knowledge and CRM software are relevant to the industry.
+- Standard benefits like health insurance and 401k are included."
+job-9425,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description lists specific past clients like Puma and Audi.
+- The job duties are clearly defined and match the social media designer role.
+- The posting includes a company logo and a specific office location in Salzburg.
+- The requirements for skills like Photoshop are realistic for this position."
+job-17588,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific daily duties like data entry and reconciliation of reports.
+- Requirements are realistic for the role, including a high school diploma and Microsoft Office skills.
+- The benefits package includes standard employee perks like health insurance and 401k.
+- The job title and pay are clearly stated without vague promises."
+job-6145,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific requirements like a NY license and 3 years of dermatology experience.
+- It provides a clear location in Ridgewood, NY and mentions relocation availability.
+- The job description outlines a specific industry and lists relevant specialty groups like Mohs Surgeons.
+- The role is clearly defined as a full-time position with a permanent employment type."
+job-17331,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific company hiring for the role.
+- The description contains vague phrases like ""Operates in a manner that ensures compliant, ethical practices.""
+- The requirements section uses placeholder text like [link] instead of actual skills or qualifications.
+- The company logo is not shown."
+job-6238,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific industry experience requirements, such as consulting experience.
+- It describes clear daily duties and specific areas of responsibility like change strategy and organization enablement.
+- The role has a defined location in Houston and a standard full-time employment type.
+- The requirements ask for a Bachelor's Degree and a minimum of four years of experience."
+job-9400,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The company description contains placeholder text like [A] instead of a real name.
+- The location field is incomplete with only MX, and the company description cuts off abruptly.
+- The posting uses vague language like an ideal website content management system and an ideal customer experience management.
+- The requirements section has formatting errors with the word Requirements appearing twice."
+job-8014,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description lists specific clients like Subway and Hertz.
+- The job duties include specific technical tasks like SnapMirror and VNX administration.
+- The requirements match the role with 5-10 years of experience in systems engineering.
+- The posting includes a company logo and a clear location in Dallas."
+job-10007,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 100000-115000 is realistic for a mid-senior level product marketing role in San Francisco.
+- The company description clearly explains its mission to provide tools for accountants and small businesses.
+- The job duties and requirements are specific to the product marketing function and do not ask for money or sensitive data.
+- The posting includes a company logo and a clear location in San Francisco."
+job-7371,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting specifies a clear on-site location in Bloomington, Indiana.
+- It lists specific technical requirements like HTML5, CSS3, and JavaScript.
+- The benefits section describes a full-time, salaried position with a flexible schedule.
+- The company description provides context about their transportation software service."
+job-15170,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes a specific founding year and industry focus.
+- The job duties are detailed and match the title of systems integration.
+- The posting lists a specific location and employment type.
+- A company logo is shown."
+job-6203,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its history and service areas.
+- The job duties are clearly defined and match the market research industry.
+- The requirements list specific tasks like lead generation and attending trade shows.
+- The benefits section mentions standard company policies like health insurance and 401(k)."
+job-1206,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific history and details about its business operations.
+- The responsibilities list clear, specific tasks like shipping mail and operating equipment.
+- The requirements are realistic for an entry-level role, including a high school diploma and 6 months of experience.
+- The posting includes a specific location in Edina, MN and a company logo."
+job-8525,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific history, including a 2013 acquisition and over 100 million users.
+- The job duties are detailed and match the role, such as driving online advertising revenues using Netlog.
+- The requirements are realistic for the position, including a masters degree and at least three years of experience.
+- The posting includes a company logo and a clear mission statement about online advertising."
+job-17511,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like insurance billing and patient follow up that match the optometric industry.
+- It requires standard professional qualifications such as two years of experience and references.
+- The application process directs candidates to a specific job opening drop-down menu rather than a personal email.
+- The requirements are realistic for a full-time role, including Spanish speaking and optical experience."
+job-5167,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific insurance company hiring.
+- The description contains HTML code and formatting errors instead of clear text.
+- The requirements section only lists a license without mentioning the specific carrier.
+- The posting does not provide a physical address or contact email for applications."
+job-17778,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises an unrealistically high pay of $400 to $450 per day for only 30 minutes to 1 hour of work.
+- It explicitly states there is no experience required, which is a common tactic used in advance-fee or pyramid schemes.
+- The company name is hidden behind a suspicious link (rg.info) instead of being clearly stated.
+- The text contains formatting errors like ""&amp;"" and uses informal language like ""then start immediately."""
+job-10156,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description explains its specific technology and mission clearly.
+- The job duties are detailed and match the visual design role.
+- The requirements list specific experience and design competencies.
+- The posting includes a company logo and a clear location."
+job-6738,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its urban education programs and child care facilities.
+- The job duties are clearly defined and match the role of an Infant Teacher.
+- The requirements list realistic qualifications like a bachelor's degree and CPR certification.
+- The posting includes standard benefits such as medical coverage and vacation time."
+job-2740,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 36000-50000 is realistic for an entry-level administrative assistant in Miami.
+- The job description lists specific, detailed tasks like managing schedules and coordinating meetings.
+- The requirements ask for standard qualifications such as a Bachelors degree and MS Office Suite knowledge.
+- The benefits section includes standard employee perks like health insurance and a 401k plan."
+job-17583,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not state the name of the hiring company.
+- The location field is incomplete and contains only a comma.
+- The application link is not provided and the text says apply using below link.
+- The requisition number is not provided."
+job-12701,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The job title is explicitly called ""Awesome Fake Job"" in the description.
+- The application process involves clicking a button and sending a resume to a personal email address.
+- The requirements ask for fluent in Parseltongue, which is a reference to Harry Potter and not a real skill.
+- The benefits promise full medical coverage and 401k match for a role requiring only one hour of work per week."
+job-3082,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like reconciling inventory movements and coordinating the monthly financial close.
+- It requires a minimum of 10 years of experience with relevant accounting and systems knowledge.
+- The role has a clear reporting structure to the Director of Accounting and Administration.
+- The job description includes specific details about the company's close schedule and staff size."
+job-2890,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides a specific business purpose and mentions its location in Washington, DC.
+- The job duties are clearly defined with specific weekly limits for tasks like revising video packages.
+- The requirements list realistic experience levels and specific skills like researching and interviewing.
+- The posting includes a company logo and a specific location in the US."
+job-8615,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size, culture, and past projects like RuterBillett.
+- The posting lists a physical office location at Universitetsgata 7 in Oslo.
+- The job duties are clearly defined as creating iOS, Android, and Windows Phone applications.
+- The posting explains the company structure and mentions that 100 developers work at the office."
+job-17284,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The salary range of 40-100 is unclear and lacks a currency symbol.
+- The description contains formatting errors like ampersands and missing spaces.
+- The requirements list photography skills but the title is Store Manager.
+- The posting does not name the specific company hiring."
+job-5255,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like processing credit line requests and answering customer telephone calls.
+- It provides a realistic salary range and clear education requirements for the role.
+- The company description includes a specific history and physical locations in California.
+- Standard benefits like medical coverage and a 401(k) plan are clearly outlined."
+job-6367,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific company hiring for the role.
+- The description contains a placeholder text like [link] instead of actual content.
+- The requirements section ends abruptly with incomplete words like high level.
+- The posting lacks a company logo and does not provide a clear application method."
+job-11573,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical requirements like MSEE and five years of experience in networking hardware.
+- Job duties are detailed, including managing a team and working with external technology partners.
+- The benefits section mentions a generous base salary plus equity and stock options.
+- The company description explains its recruiting platform and industry experience."
+job-11857,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description explains its mission and specific partnerships with professional courses.
+- The job duties are clearly defined as business to business telesales with a high volume of calls.
+- The requirements list specific experience, such as two years of business to business telesales.
+- The posting includes a specific location and employment type."
+job-826,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical duties like developing engineering cost estimates and monitoring project budgets.
+- It requires relevant experience levels, such as Project Control Professional 10+ years experience.
+- The benefits section includes standard corporate perks like a 401K match and relocation assistance.
+- The company description explains the partnership between Process Unlimited and Refined Resources."
+job-8086,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its business model and campus presence.
+- The requirements list standard technical skills like Javascript and HTML5 that match the frontend role.
+- The benefits section includes concrete details such as health insurance and a specific technology budget.
+- The posting includes a company logo and a clear location in Birmingham, AL."
+job-9264,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical duties like calibrating power plant instrumentation and maintaining motor control centers.
+- Requirements ask for a high school diploma and four years of relevant experience, which is realistic for this role.
+- The salary range of 95000-115000 is consistent with a mid-senior level position in the oil and energy industry.
+- The company description explains a partnership between DTE Energy and Refined Resources."
+job-7482,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific hospital, Bristol Hospital, in Bristol CT.
+- The job duties are clearly defined and match the role of a Professional Development Coordinator.
+- The description lists specific departments like Operating Room and PACU that the coordinator will oversee.
+- The employment type is clearly stated as Full-time."
+job-5095,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size, location, and office environment.
+- The responsibilities list concrete tasks like managing sales development processes and establishing rapport with customers.
+- The requirements ask for a specific number of years of experience and a bachelor's degree.
+- The posting includes a clear location and employment type."
+job-9104,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes specific awards and detailed location information.
+- The job duties are clearly defined and match the title of Rooms Division Manager.
+- The requirements list realistic experience levels and relevant qualifications.
+- The posting includes a company logo and a specific physical location in Kuala Lumpur."
+job-10374,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains its business as a telecommunications contractor.
+- The job duties are specific and match the security equipment mentioned in the requirements.
+- The posting lists concrete requirements like a CA driver's license and an Alarm Agents License.
+- The pay is listed as DOE, which is a standard industry term for a salary."
+job-17657,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to a six figure salary.
+- The description contains spelling errors like ""2-Workonline"" and ""guarantees"".
+- The benefits section lists telecommuting from home instead of specific company benefits.
+- The application link is a placeholder showing [link]-[link] instead of a real website."
+job-15537,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its business model and funding history.
+- The salary range of 20000-20000 is realistic for an entry-level role in London.
+- The responsibilities list specific tasks like managing PPC and using the Marin search platform.
+- The requirements ask for standard skills like Excel and communication rather than vague qualifications."
+job-3508,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses a placeholder link instead of a real company website.
+- The location field contains only a comma and no specific city or state.
+- The description cuts off abruptly in the middle of a sentence.
+- The text contains spelling errors like ""below"" and ""workson""."
+job-1991,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific physical location in Berlin, Rainmaking Loft.
+- The salary of 1000 euros/month is realistic for a temporary internship role.
+- The description explains the company's mission and the Startup Safary events in detail.
+- The requirements are specific and match the Erasmus for Entrepreneurs program."
+job-7663,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly, but no company name is provided.
+- The description contains grammatical errors like ""connected with companies.""
+- The requirements list basic items like a computer and internet access instead of specific skills."
+job-1844,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 21-63000 is realistic for an entry-level customer service role in Houston.
+- The posting lists specific duties like handling back-to-back calls and using Netsuite or similar CRM software.
+- It provides clear requirements such as a Bachelor's Degree and 6 months to a year of experience.
+- The benefits section includes standard offerings like health insurance and a 401k plan."
+job-10633,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its business model and funding.
+- The job duties are clearly defined and match the marketing manager title.
+- The requirements list realistic experience levels and specific skills like NYC residency.
+- The benefits section includes standard employee perks like medical insurance and a gym membership."
+job-9411,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like receiving prescriptions and assisting with inventory.
+- It provides a detailed company description with over 30 years of business history and multiple outlets.
+- The salary range and monthly pay are realistic for a full-time pharmacist role.
+- The requirements ask for a specific diploma and three years of retail experience."
+job-9862,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific physical office address in Princeton, NJ.
+- The salary range of 150000-200000 is realistic for a Director-level executive role.
+- The job description outlines detailed responsibilities and specific industry experience requirements.
+- The company provides a clear contact phone number and a physical office location."
+job-17803,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting lists an Animation industry but the description focuses on physical therapy and fitness services.
+- The requirements ask for an Associate's Degree while the experience level is listed as Entry level.
+- The text contains formatting errors like ""&amp;"" instead of ""&"" in the requirements section.
+- The company logo is not shown."
+job-17612,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company name and location are clearly stated as inFullMobile sp. z o.o. in Warsaw.
+- The posting lists specific technical requirements like C/C++ projects and English language skills.
+- The description explains the company structure and culture as a young software development house.
+- The requirements are realistic for a developer role, including knowledge of industry developments."
+job-6969,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its mission, funding, and Dublin office.
+- The job duties are clearly defined, such as taking ownership of marketing emails and sites.
+- The requirements list specific technical skills like HTML, CSS, and Photoshop.
+- The benefits section includes realistic perks like a canteen, healthcare cover, and free gym membership."
+job-9158,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description lists specific international offices and a large employee count.
+- The job duties are detailed and match the senior level, including specific testing tools.
+- The requirements list concrete years of experience and relevant software knowledge.
+- The posting includes a company logo and a clear location in The Hague."
+job-3724,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company overview provides specific details about INTECSEA and its parent group.
+- The essential duties list clear tasks like preparing tender packages and site clearance reports.
+- Technical requirements list specific software and geoscience principles relevant to the role.
+- The education requirement matches the seniority level of the job title."
+job-7276,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains its professional services consulting focus.
+- The job duties are specific to the US Department of Health and Human Services and the National Institutes of Health.
+- The requirements list relevant skills like the Affordable Care Act and IT systems knowledge.
+- The benefits package includes standard professional offerings like stock options and 401k match."
+job-8616,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific founding details and office locations in Athens, Bucharest, and Sao Paulo.
+- The job description outlines clear duties like working in a fast-paced environment and learning office daily proper functioning.
+- The requirements list specific academic fields like Business Administration or Secretarial Studies suitable for the role.
+- The benefits section describes concrete professional growth opportunities such as acquiring knowledge and using cutting-edge technologies."
+job-6576,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, Aker Solutions, and describes its global business.
+- The responsibilities list detailed tasks like managing JV contracts and participating in the System Definition phase.
+- The requirements ask for specific qualifications, such as an MSc in Engineering and 10 years of experience.
+- The benefits section mentions standard corporate offerings like competitive benefits and work-life balance."
+job-17659,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like maintaining control over material/process changes and proactive product/process audits.
+- Requirements are realistic, asking for a Bachelor's degree and 5+ years of experience in a manufacturing environment.
+- The role includes a clear location in Garner, North Carolina, and a permanent full-time employment type."
+job-17624,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical requirements like Siemens or Allen Bradley PLCs that match the job title.
+- Responsibilities are detailed and include tasks like preventive maintenance and machine troubleshooting.
+- The requirements ask for formal training and an associates degree in industrial technology.
+- The location is clearly stated as Garner, North Carolina."
+job-17717,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific company hiring for the role.
+- The description contains grammatical errors like missing spaces between words.
+- The requirements section has formatting issues with missing spaces after colons.
+- The benefits section lists profit sharing and bonus without specifying which company offers them."
+job-10444,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific company name and a physical location in Arlington, TX.
+- The salary range of 18500-27000 is realistic for a part-time medical receptionist role.
+- The job duties are clearly defined and match the title, such as scheduling appointments and collecting fees.
+- The requirements are specific and realistic, including a high school diploma and two years of healthcare experience."
+job-17602,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not state the name of the hiring company.
+- The description contains repetitive text and ends abruptly with incomplete words.
+- The benefits section repeats the same generic text as the description.
+- The posting does not provide a contact email or application link."
+job-17559,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly, but no company name is provided.
+- The description uses vague language like ""various career fields"" instead of listing specific duties.
+- The requirements are extremely basic and do not match the title of an administrative clerk."
+job-2229,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its business, including its headquarters in Leeds and offices in London and New York.
+- The role lists clear duties such as security policy creation and system administration.
+- The requirements match the seniority level by asking for experience in incident management and scalable infrastructure.
+- The salary range of 40000-40000 is realistic for a mid-senior level VP Operations role in the UK."
+job-11980,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like overseeing equity compensation plans and ensuring compliance with SEC rules.
+- It clearly states the required work status as EAD / Green Card / US Citizens only.
+- The salary range of 90000-120000 is realistic for a mid-senior level position in this industry.
+- The company description provides a specific name and explains its HR services."
+job-4378,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific history and details about its business.
+- The job duties are clearly listed and match the customer service role.
+- The requirements include realistic tasks like typing at 30 WPM and lifting up to 55 pounds.
+- The posting includes a company logo and a specific location in Norcross, GA."
+job-17831,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like balancing accounts and processing weekly payroll.
+- It provides a clear hourly pay rate of $30/hr.
+- The requirements ask for a high school diploma and basic math skills.
+- The benefits section details standard offerings like health insurance and a 401(k) plan."
+job-4544,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides a specific founding year and location.
+- The job description lists specific industry clients like Hollywood Movie Studios.
+- The requirements list concrete technical skills such as Windows Server and Maya.
+- The posting includes a company logo and a clear employment type."
+job-3270,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific engineering qualifications like 10+ years upstream experience and a Bachelor's Degree.
+- Essential duties are clearly defined, including performing hydraulic calculations and developing process flow diagrams.
+- The requirements mention industry-standard software like HYSYS and Pro II, which are relevant to the role.
+- The company description explains the partnership between Process Unlimited and Refined Resources."
+job-1225,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains its business focus on marketing software and strategic consulting.
+- The job duties are specific and match the title, such as overseeing client communications and coordinating across internal teams.
+- The posting lists clear professional requirements like excellent communication and managerial skills.
+- The location is specified as US and a company logo is shown."
+job-5414,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The salary range of 0-2000 is unusually vague and lacks specific numbers.
+- The posting does not name the actual company hiring for the role.
+- The duties section has formatting errors like missing spaces between words.
+- The requirements section contains a typo with an ampersand instead of an and."
+job-2434,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its platform and industry.
+- The job responsibilities are detailed and match the director level with tasks like managing a 30+ person team.
+- The requirements list specific technical skills and years of experience that fit the role.
+- The posting includes a company logo and headquarters location."
+job-8595,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses a placeholder link [link] instead of a real website address.
+- The company name is not clearly stated in the header or description.
+- The application instructions are vague and do not specify a real email address or fax number.
+- The text contains formatting errors like missing spaces between words."
+job-7659,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly, but no company name is provided.
+- The description contains grammatical errors like ""connected with companies"" and ""going to require"".
+- The requirements list basic items like a computer and internet access instead of specific skills."
+job-17128,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific physical location in Grandview, MO.
+- The job duties and requirements are clearly defined and realistic for a customer service role.
+- The education and experience levels are appropriate for the position.
+- The industry is clearly identified as Telecommunications."
+job-494,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 23040-28800 is realistic for an entry-level role in Los Angeles.
+- The job duties are specific and match the title, such as processing tax returns and keeping the database current.
+- The requirements list standard software skills like Outlook, Microsoft Word, and Excel that are relevant to the role.
+- The posting includes a clear location and employment type without any vague or suspicious details."
+job-17761,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides a specific headquarters location in Arlington, Virginia.
+- The job duties are clearly defined and match the Payroll Clerk role.
+- The salary range of 53000-67000 is realistic for an entry-level position in this industry.
+- The posting lists standard benefits like health insurance and 401k."
+job-145,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific company or organization running the fund.
+- It does not provide a clear application process or contact information for candidates.
+- The description focuses on vague tasks like building investments and analysis rather than a specific role.
+- No company logo is shown to help verify the business identity."
+job-3934,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific engineering duties like creating process flow diagrams and performing engineering calculations.
+- Requirements include relevant industry standards such as ASME, API, and NACE.
+- The benefits section details a standard full benefits package including a 401K and relocation assistance.
+- The company description explains the partnership between Process Unlimited and Refined Resources."
+job-4797,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting specifies a clear location in Hathersage and a full-time employment type.
+- It outlines a realistic career path involving a Level 2 Business Admin NVQ and a permanent position.
+- The duties listed, such as answering the phone and processing documents, are specific to a logistics role.
+- The company description explains its mission and official partnerships with recognized training bodies."
+job-15582,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical skills like Java, Selenium, and Jenkins that match the Test Automation Engineer role.
+- It provides a clear location in Groveport, OH and a defined contract duration of 6+ months.
+- The responsibilities are detailed and include standard tasks like writing test scenarios and reporting to leadership.
+- The requirements section outlines realistic experience levels, such as 3+ years of developing automated tests."
+job-17462,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description explains its specific product and technology clearly.
+- The requirements list specific tasks like user ethnographies and market research.
+- The benefits include standard employee perks like health insurance and equity.
+- The posting lists a specific location and employment type."
+job-11755,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific physical location in Bakersfield, CA.
+- The salary range of 70000-80000 is realistic for a mid-senior level technician.
+- The description outlines clear duties like working in confined spaces and maintaining pumps.
+- The requirements ask for standard qualifications such as a valid driver's license and two years of experience."
+job-17809,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting contains multiple broken text links like [link] instead of actual contact details.
+- The salary is listed as 3800 pounds, but the description mentions a 120 per week allowance.
+- The description is confusing and includes personal details about the employer's family.
+- The company logo is not shown."
+job-3186,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises an unrealistically high daily pay of $100-$200 for a simple data entry role.
+- The description contains grammatical errors and uses informal language like ""Don't let this opportunit...""
+- The benefits section claims full online training is provided before starting work.
+- The posting does not mention a specific company name or provide a contact method."
+job-1519,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size and global operations.
+- The job responsibilities clearly describe a specific role involving SAP support and training.
+- The requirements list relevant qualifications like an HND or degree and SAP experience.
+- The posting includes a company logo and a clear location in Houston."
+job-17753,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting lists vague requirements like ""No requirements!"" instead of specific qualifications.
+- The location field is incomplete and contains no specific city or state.
+- The description focuses on generic traits like ""Great attitude"" rather than concrete duties.
+- The company name is not provided anywhere in the text."
+job-4834,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its business model and services.
+- The job duties are clearly defined and match the role of a data analyst.
+- The requirements list realistic skills like SQL and Python that fit the position.
+- The posting includes a specific location and a clear application process."
+job-13654,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description names specific investors like Index Ventures and Accel Partners.
+- The job duties are detailed and match the graphic designer role, such as creating UI specifications and assets.
+- The requirements list specific software skills like Adobe Photoshop and Illustrator.
+- The posting includes a clear company location in East London and a full-time employment type."
+job-9433,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes a specific project history, such as building the World Resource Institute's climate change data visualization tool.
+- The job duties are detailed and specific, including using Selenium IDE to create automatic regression tests.
+- The posting lists a clear location requirement and includes a company logo."
+job-17400,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises an unrealistically high pay of $400 to $450 per day for only 30 minutes to 1 hour of work.
+- It uses a suspicious domain name (rg.info) instead of a professional company website.
+- The text contains formatting errors like ""&amp;"" and uses informal language like ""then start immediately.""
+- There is no company logo or specific business name provided to verify the employer."
+job-17821,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 30000-35000 is realistic for a part-time office assistant role in Toronto.
+- The posting lists specific daily duties like managing email, organizing supplies, and handling phone calls.
+- The requirements ask for standard administrative skills such as attention to detail and self-motivation.
+- The benefits section mentions professional growth and working autonomously, which is typical for legitimate employment."
+job-17631,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not mention the name of the company hiring.
+- The description contains grammatical errors like ""formation"" instead of ""training"".
+- The benefits section lists a base wage of $430 per week plus bonuses.
+- The requirements ask for a student or someone with the formation."
+job-3564,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides a specific business purpose and mentions a physical location in Miami.
+- The job duties are clearly defined with specific performance metrics like failing no more than twice per week.
+- The requirements list concrete skills such as digital journalism techniques and editing scripts.
+- The posting includes a company logo and a specific job title."
+job-17723,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like building Excel spreadsheets and monitoring customer websites.
+- It provides a detailed salary range of 13-20 and a clear location in the Grapevine area.
+- The requirements match the role, such as proficiency with Outlook and Quickbooks.
+- The benefits section lists standard employee perks like health, dental, and 401(k) coverage."
+job-17811,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises unrealistic income of 150k+ within the first three years for a simple task.
+- It explicitly states there is no cold calling or door knocking, which contradicts the nature of mortgage protection.
+- The description focuses on selling a product rather than explaining a specific job role.
+- The company name is not provided and the location is incomplete."
+job-14437,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific requirements like a Master's Degree and a valid New York State Certification.
+- The company description explains the mission and structure of the Albany Charter School Network.
+- The job duties are detailed, including curriculum design and collaboration with other staff.
+- The location and employment type are clearly stated as Albany, NY, and Full-time."
+job-17565,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses a personal name and phone number instead of a company email or website.
+- It promises unusually high pay of $80 to $100 per day for simple tasks like posting ads and taking calls.
+- The company description contains a specific year (2015) that is outdated for a modern business.
+- The text contains formatting errors like ""homemake"" and uses a placeholder ""[link]"" instead of a real website address."
+job-13976,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains its business model and team structure.
+- The job duties are specific and match the Director level, such as managing SEO and Paid Search.
+- The requirements list concrete skills like program expertise and forecasting methodology.
+- The benefits section includes standard perks like healthcare and a return ticket."
+job-5296,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its business model and franchise network.
+- The job requirements list concrete technical skills like PHP, MySQL, and HTML that match the role.
+- The posting includes a clear location and a realistic experience level for a junior developer.
+- The benefits section offers standard professional incentives like a competitive salary and learning opportunities."
+job-17522,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not state the name of the hiring company.
+- The location field contains only placeholders like AE, and no specific city is mentioned.
+- The joining time frame is unusually short at 2 weeks for a senior role requiring 5 years of experience.
+- The application instructions ask candidates to send a resume at an email address instead of a professional application portal."
+job-13573,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company history provides specific founding details and dates.
+- The job duties are clearly defined and match the warehouse environment.
+- The location is specific to Southern California offices.
+- The requirements list standard warehouse skills like forklift operation."
+job-9489,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its global cloud communication carrier services.
+- The salary range of 168000-216000 is realistic for a mid-senior level HR manager in Cairo.
+- The job duties are detailed and match the role, including recruitment, performance management, and benefits oversight.
+- The requirements list specific qualifications like a Master's degree and 3 years of experience."
+job-17561,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the actual hiring company.
+- The description uses vague language like ""Hundreds of Freelance Jobs available every month.""
+- The requirements section is incomplete and only states ""Freelancer working in Saudi Arabia.""
+- The company logo is not shown."
+job-1040,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its global scale and industry focus.
+- The role summary clearly outlines the responsibilities, including managing development and QA teams.
+- The requirements list specific technical skills like C# and SQL Server that match the development manager title.
+- The posting includes a company logo and a clear location."
+job-5443,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific company name and describes its services in detail.
+- Job duties are clearly defined, including PLC programming and debug experience.
+- Requirements are realistic for the role, such as needing some automotive experience.
+- The posting includes a specific location and industry context."
+job-12145,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its reputation and partnership status.
+- The responsibilities list clear tasks like identifying business requirements and working with clients.
+- The requirements ask for specific professional experience and skills relevant to the role.
+- The posting includes a clear location and employment type."
+job-17763,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting specifies a clear physical location in Bethesda, Maryland.
+- It directs applicants to a specific application link rather than asking for personal data via email or chat.
+- The benefits section lists standard employment perks like paid holidays and time off.
+- The requirements focus on relevant skills like customer service and optical experience."
+job-5504,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description includes specific details about its Gartner ranking and history.
+- The job duties are clearly defined, such as developing web applications and working with partners.
+- The requirements list specific technical skills like JavaScript and MVC patterns.
+- The posting includes a company logo and a specific reporting structure."
+job-11629,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 21600-31200 is realistic for an entry-level sales role in Baltimore.
+- The company description clearly explains its mission and offers standard benefits like 401k and health insurance.
+- The job duties are specific and match the sales professional title, including CRM updates and quota objectives.
+- The requirements are standard and appropriate for the entry level experience level."
+job-14213,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description names specific investors like FirstMark Capital and Tiger Global Management.
+- The salary range of 80000-120000 is realistic for an associate-level sales operations role.
+- The requirements list specific technical skills like Salesforce administration and a Bachelor's Degree.
+- The benefits package includes standard perks like stock options and a MacBook Air."
+job-11775,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company called TraffikGroup and describes its business model.
+- The job description lists detailed responsibilities like writing copy for advertising campaigns and creating press releases.
+- The requirements clearly define experience levels for both junior and senior roles.
+- The posting includes a specific location in Toronto and a standard full-time employment type."
+job-9832,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific company name and a physical location in Bakersfield, CA.
+- The salary range of 55000-68000 is realistic for a mid-senior level oilfield operator.
+- The job duties describe specific technical tasks like dehydrating produced oil and troubleshooting equipment.
+- The requirements ask for relevant experience and a high school diploma, which matches the role."
+job-2827,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size, founding year, and headquarters location.
+- The job responsibilities are clearly listed and match the role of a Venue Relations Manager.
+- The requirements ask for a Bachelor's degree and 2-3 years of experience, which is realistic for this position.
+- The benefits package includes standard employee perks like medical insurance and stock options."
+job-17826,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific company hiring for this role.
+- The description contains formatting errors like missing spaces between words.
+- The benefits section uses informal language like ""You would be eligible to Benefits"".
+- The job description is poorly formatted with missing spaces between words."
+job-11021,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its focus on innovation and startup ecosystem expansion.
+- The job requirements list concrete technical skills like PHP, LAMP stack, and Bootstrap that match the Tech Lead role.
+- The salary range of 200000-600000 is realistic for a mid-senior level position in Delhi.
+- The posting includes standard benefits like equity and flexible work hours."
+job-7318,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its international operations and project value.
+- The job duties are clearly defined and match the role of a Quality Assurance Analyst.
+- The requirements list specific technical skills like ISTQB certification and Mongo database knowledge.
+- The posting includes a specific location in Westminster, London and a clear employment type."
+job-11108,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific history and details about its business.
+- The job duties are detailed and match the ADF Operator II role.
+- The requirements are realistic for an entry level position.
+- The posting includes a specific location and industry information."
+job-988,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like overseeing recruitment and administering company policies.
+- Requirements include a specific degree and ten years of experience relevant to the role.
+- The company description explains its mission and mentions a global team of over 1,000 members.
+- The benefits section clearly states the company is an Equal Opportunity Affirmative Action Employer."
+job-10429,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its history and location in Lakeville.
+- The job duties are clearly defined, such as making outbound calls to small trucking companies.
+- The requirements are realistic for an entry-level position, including a high school diploma.
+- The posting includes a company logo and states it is an equal opportunity employer."
+job-4355,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about Aker Solutions and its global workforce.
+- The posting lists specific duties like managing SharePoint sites and Liaising with Oslo SharePoint facility owners.
+- The requirements match the role by asking for Microsoft Office proficiency and Quality audit training.
+- The benefits section outlines standard professional offerings like competitive benefits and work-life balance."
+job-17782,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific company name, LabCorp, and a clear location in New York.
+- The salary range of 17000-21000 is realistic for an entry-level administrative role.
+- The benefits package includes standard offerings like 401(k) matching and medical insurance.
+- The job duties are specific and match the administrative assistant title."
+job-3523,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 35000-40000 is realistic for an entry-level outside sales role in Northern Virginia.
+- The company description clearly explains its specific services in cloud technology and unified communications.
+- The requirements ask for a Bachelor's degree and one year of experience, which is standard for this type of position.
+- The benefits package includes standard offerings like health, dental, vision, and a 401(K)."
+job-17714,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly, but no company name is provided.
+- The description contains grammatical errors like ""connected with companies.""
+- The requirements list vague items like ""Home Office Supplies"" instead of specific skills."
+job-7941,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its business model and location.
+- The job responsibilities list detailed tasks like working with overseas contract manufacturers.
+- The requirements ask for a specific degree and four years of relevant experience.
+- The benefits section lists standard employee perks like unlimited vacation days and gym access."
+job-9268,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the actual company hiring for the role.
+- The salary range is unusually high for a warehouse manager position in Nottingham.
+- The description contains spelling errors like FLM and the text cuts off abruptly.
+- The role requires a 'Can Do' attitude and strong performance management record rather than specific technical skills."
+job-370,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details like its founding year and headquarters location.
+- The job duties are clearly defined and match the Project Coordinator role.
+- The requirements list realistic qualifications such as a Bachelor's degree and 3 years of experience.
+- The posting includes a clear location and standard employment details."
+job-11954,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description lists specific venture capital investors like Balderton Capital and Index Ventures.
+- The job duties are clearly defined, such as scaling the service and maintaining reliability.
+- The requirements match the role by asking for knowledge of AWS and Linux deployments.
+- The posting includes a company logo and a specific physical location in London."
+job-10565,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific technical requirements like MSEE and 5 years of experience in networking hardware.
+- The job duties are detailed, including managing a team and working with chip set providers.
+- The benefits section offers a realistic compensation package including a 30% bonus structure and equity.
+- The company description clearly explains its role as a resource hub for recruiters."
+job-9696,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, TransferWise, and describes its mission clearly.
+- The job duties are detailed, such as building iOS apps and working on the API.
+- The requirements list specific technical skills like Objective-C, UIKit, and Xcode.
+- The benefits include a competitive salary, stock options, and company-provided equipment."
+job-5116,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting lists an internship role but requires 2-3 years of experience in commercial collection.
+- The salary is listed as 2000-2000, which is unclear and likely a formatting error.
+- The description contains specific collection tools like Fast Data and extensions, which are not typical for a general customer service role.
+- The requirements ask for a High School Diploma but prefer an Associate's degree in an administrative field."
+job-1301,Legitimate,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not state the name of the hiring company.
+- The description cuts off abruptly with an incomplete sentence.
+- The role requires working un-supervised and un-aided.
+- The benefits section repeats the salary amount instead of listing actual perks."
+job-12147,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about Depop's business model and funding.
+- The role has clear duties like handling order issues and technical support.
+- Requirements list realistic skills such as problem solving and communication.
+- The benefits section includes standard perks like office equipment and a good salary."
+job-4494,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its P2P invoice finance platform and funding sources.
+- The role lists clear duties like identifying and building strong relationships with stakeholders.
+- The requirements ask for relevant experience in corporate partnerships and financial services.
+- The benefits section includes a competitive base salary plus uncapped commission and private healthcare."
+job-6129,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting uses a personal email address instead of a company domain.
+- It requests sensitive personal details like full contact address and marital status.
+- The text contains spelling errors such as ""WAHVE"" and ""ADMNINISTRATIVE"".
+- The company name is written as ""Work At Home Vintage Employees"" instead of a proper business name."
+job-11682,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description clearly explains its specific data engine and real-time analytics capabilities.
+- The job duties are detailed and match the Product Marketing Manager title, including tasks like crafting messaging and updating corporate websites.
+- The requirements list specific professional tasks like developing go-to-market strategies and creating white papers.
+- The benefits section lists standard professional perks like medical, dental, vision, and equity."
+job-11483,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, Mind Above Matter, and provides a clear founding year.
+- It lists detailed job duties, including running process and skills groups for IOP/PHP level of care.
+- The requirements are realistic, asking for a Master's degree and licensure hours like LPC-Intern or LMFT-A.
+- The benefits section includes standard employee perks like paid EMR and quarterly incentives."
+job-8642,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting describes a specific SaaS product and mentions hiring employee #10 and beyond.
+- The role lists concrete technical requirements like iOS, Android, and Javascript.
+- The company provides a clear description of its business model and remote work setup.
+- The posting includes a company logo and a specific location in Bloomington, Indiana."
+job-16860,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific history and lists multiple industry fields.
+- The job duties are detailed and match the title, such as maintaining Controlled Documents and conducting audits.
+- The requirements are realistic for the role, including IT literacy and travel flexibility.
+- The posting includes a company logo and a clear location in Durham, NC."
+job-8004,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its products and sector.
+- The job duties are clearly listed and match the executive assistant role.
+- The requirements ask for solid experience at Board/Executive level.
+- The posting includes a specific office location in Ponsonby."
+job-2978,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 60000-80000 is realistic for an entry-level administrative role in San Diego.
+- The job duties are specific and detailed, such as maintaining database requirements and securing information by completing data base backups.
+- The requirements list standard clerical skills like data entry and attention to detail without asking for money.
+- The benefits package includes standard employee perks like health insurance and 401k plans."
+job-1140,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific benefits like a company car and expenses instead of vague promises.
+- It provides a realistic salary figure of £30k OTE plus commission.
+- The role includes standard commercial requirements such as IT literacy and analytical skills.
+- The description explains the specific client market and the field-based work nature of the position."
+job-3195,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises unusually high pay of $1000 to $2500 per week for basic data entry work.
+- It claims full online training is provided before you start, which is a common scam tactic.
+- The company name is vague and no logo is shown to verify the business identity.
+- The location is listed as Abernant, AL, but the description mentions the US generally."
+job-17819,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not name the specific company hiring for the role.
+- The description contains grammatical errors like ""looking their career"".
+- The application instructions ask for a resume with a full name and email to a generic placeholder.
+- The job title includes the word Urgently which is not a standard part of a formal job title."
+job-11673,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific salary range and clear employment type.
+- The company description explains its mission and offers standard benefits like health insurance.
+- The job duties are detailed and match the sales professional title.
+- The requirements are realistic for an entry-level position."
+job-17496,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like creating websites and implementing SEO strategies.
+- It requires a clear professional experience level of 2+ years in a web design or SEO role.
+- The company name and location are clearly stated along with a company logo.
+- The requirements match the job title by asking for knowledge of WordPress."
+job-13289,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company and describes its medication-assisted treatment program.
+- The job duties are detailed and match the role of a Licensed Practical Nurse.
+- The requirements list specific qualifications, including a valid driver's license and North Carolina licensure.
+- The posting includes a clear location and employment type without asking for money or personal data."
+job-17683,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The salary is listed as 1517-1517, which is an unusual format for a real job offer.
+- The posting does not provide a specific company website or contact email address.
+- The benefits section contains a typo saying ""after 1months"" instead of ""after 1 month"".
+- The company description is vague and does not explain what Aesculap Healthcare Company does."
+job-7664,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises wages ranging from $12 per hour up to six figure salary.
+- It claims to connect you with companies hiring directly to work from your home.
+- The description does not name a specific company or provide a contact email.
+- The requirements list basic items like a computer and internet access instead of specific skills."
+job-3056,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting does not state the name of the hiring company.
+- The location field is incomplete and contains no specific city or state.
+- The industry is listed as Management Consulting instead of the actual energy company.
+- The description contains spelling errors like ""Affair's Representatives"" and ""Affair's""."
+job-8558,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists specific duties like developing the vision and roadmap for the product.
+- It provides a clear reporting structure to the Founder/CEO and a specific NYC location.
+- The requirements ask for a BA/BS in Computer Science and three years of relevant experience.
+- The company description explains its mission and the client it is assisting with."
+job-1860,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size and global operations.
+- The job responsibilities list clear tasks like managing CNC machines and planning production.
+- The requirements ask for specific qualifications like a bachelor's degree and three years of experience.
+- The posting includes a company logo and a clear location in Houston."
+job-16261,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting provides a specific company name and a clear description of their private transportation services.
+- The requirements list realistic professional standards such as a valid driver's license and a clean DMV record.
+- The benefits section clearly states that pay is guaranteed based on availability and on-call work.
+- The contact number provided is a standard toll-free number for a business."
+job-14097,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting names a specific company, AECOM, and describes its global mission and values.
+- It provides detailed information about the specific government services contract with Sadara Chemical Company.
+- The job duties are clearly defined as Staffing/Personnel Services for ongoing projects.
+- The education and experience requirements are realistic for an entry-level role."
+job-7020,Fraudulent,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The company description provides specific details about its size and global operations.
+- The responsibilities list specific technical tasks like approving incoming materials and conducting visual tests.
+- The requirements ask for relevant experience and a specific HNC or Mechanical Engineering qualification.
+- The posting includes a clear location in Houston and a link to learn more about the business."
+job-13538,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of 110000-120000 is realistic for a mid-senior level IT role.
+- The job description lists specific technical skills like Oracle Hyperion and Essbase.
+- The posting includes a clear location and employment type.
+- The requirements are specific to the industry and the role."
+job-15761,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting lists a specific salary range of 42000-42000 for an entry-level role.
+- The job duties are clearly defined and match the title of Delivery Specialist.
+- The requirements ask for a valid D.L. and a clean driving record.
+- The company description explains its mission and the specific industry it operates in."

@@ -46,8 +46,11 @@ def chat(prompt):
         return tokenizer.apply_chat_template(message, tokenize=False, add_generation_prompt=True)
 
 
+FRAUD_TOKEN = tokenizer.encode(" Fraudulent", add_special_tokens=False)[0]
+LEGIT_TOKEN = tokenizer.encode(" Legitimate", add_special_tokens=False)[0]
 order = sorted(range(len(test)), key=lambda i: len(test["prompt"][i]))
 answers = [""] * len(test)
+fraud_probability = [0.0] * len(test)
 for start in range(0, len(order), BATCH):
     rows = order[start:start + BATCH]
     inputs = tokenizer([chat(test["prompt"][i]) for i in rows], return_tensors="pt", padding=True).to(model.device)
@@ -55,11 +58,18 @@ for start in range(0, len(order), BATCH):
         output = model.generate(**inputs, max_new_tokens=220, do_sample=False)
     for i, tokens in zip(rows, output):
         answers[i] = tokenizer.decode(tokens[inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip()
-    print(start, repr(answers[rows[0]][:120]), flush=True)
+    # probability the answer starts with "Verdict: Fraudulent" (used as the risk score)
+    forced = tokenizer([chat(test["prompt"][i]) + "Verdict:" for i in rows], return_tensors="pt", padding=True).to(model.device)
+    with torch.no_grad():
+        logits = model(**forced).logits[:, -1, [FRAUD_TOKEN, LEGIT_TOKEN]].float()
+    for i, pair in zip(rows, torch.softmax(logits, dim=-1)[:, 0].tolist()):
+        fraud_probability[i] = round(pair, 4)
+    print(start, fraud_probability[rows[0]], repr(answers[rows[0]][:100]), flush=True)
 
 test["answer"] = answers
 test["predicted"] = test["answer"].str.extract(r"Verdict:\s*(Fraudulent|Legitimate)", expand=False).fillna("no verdict")
-test[["id", "label", "predicted", "answer"]].to_csv("/kaggle/working/answers.csv", index=False)
+test["fraud_probability"] = fraud_probability
+test[["id", "label", "predicted", "fraud_probability", "answer"]].to_csv("/kaggle/working/answers.csv", index=False)
 print("model:", BASE, "| adapter:", ADAPTER or "none")
 print(pd.crosstab(test["label"], test["predicted"]))
 print("accuracy:", round((test["label"] == test["predicted"]).mean(), 4))

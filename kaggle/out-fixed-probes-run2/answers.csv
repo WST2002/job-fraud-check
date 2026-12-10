@@ -1,0 +1,113 @@
+id,label,predicted,answer
+probe-1,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting explicitly states that the company does not charge any fee at any stage of hiring.
+- The selection process is described as a standard procedure involving the National Qualifier Test and interviews.
+- The salary of ₹3.36 LPA is a realistic market rate for a trainee position in Pune.
+- The company description accurately identifies Tata Consultancy Services as a well-known IT services organization."
+probe-2,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹1,500 for verification, which legitimate employers never do.
+- It claims ""direct joining without interview,"" bypassing standard hiring procedures.
+- The application email uses a personal Gmail address instead of an official company domain.
+- The offer letter is promised immediately after document verification, creating false urgency."
+probe-3,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary of ₹25,000 per month is a realistic market rate for an intern in Bengaluru.
+- The posting directs applicants to the official company careers site rather than asking for personal data via email or chat.
+- The role has a clear structure with specific duties, a project presentation, and a standard assessment process.
+- The requirements are specific to the role, asking for final year engineering students and Excel skills."
+probe-4,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront ₹300 recharge to activate the task account before any work begins.
+- It promises daily payments of ₹2,000 to ₹8,000 for only 20 to 30 minutes of simple order tasks.
+- The application method relies on messaging a team leader on Telegram rather than a formal company portal.
+- The job title and description are vague, offering no specific duties or company details beyond being a mall partner."
+probe-5,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary figure of ₹48,480 plus allowances is a realistic and specific figure for a bank probationary officer.
+- The selection process is clearly described as going through a preliminary exam, main exam, and interview as per the official notification.
+- The application instructions explicitly state that the fee is paid only through the official portal, avoiding third-party scams.
+- The job duties and location details are consistent with standard public sector bank recruitment in India."
+probe-6,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting promises ""no exam, no interview"" for a government-approved role, which is a common scam tactic.
+- It requests sensitive personal documents like Aadhaar, PAN, and OTP via WhatsApp instead of an official company portal.
+- The application process involves a joining kit charge of ₹850, which legitimate employers never do.
+- The salary of ₹32,000 is unrealistically high for a data entry role in Lucknow."
+probe-7,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary of ₹8,000 per month is a realistic market rate for an intern role in Indore.
+- The job duties are specific and match the frontend developer title, such as building React components.
+- The application process involves a standard one-on-one coding task and video call rather than vague requests.
+- The company description provides clear details about its size and the specific billing software it builds."
+probe-8,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹1,299 to reserve a seat, which legitimate employers never do.
+- It claims ""no prior knowledge needed"" and offers ""optional"" tasks, creating false expectations about the work involved.
+- The job title promises a certificate and offer letter immediately after payment, bypassing standard hiring processes.
+- The ""performance based"" salary and short 1-month duration are typical indicators of a scam targeting students."
+probe-9,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands a full-length photo and contact number before any interview.
+- It promises immediate joining and easy work for a fresher with no experience.
+- The interview process involves meeting at a hotel with details shared only via call.
+- The salary of ₹85,000 is unusually high for a personal assistant role in Mumbai."
+probe-10,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary range of ₹18 to ₹24 LPA is realistic for a mid-level engineering role in Hyderabad.
+- The job description outlines specific technical duties like building demand forecasting models and working with backend engineers.
+- The requirements list concrete skills such as Python, PyTorch, and SQL that match the role.
+- The application process includes standard steps like a recruiter call and technical rounds rather than immediate payment."
+probe-11,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹2,500 for a software ID, which legitimate employers never do.
+- It promises an unrealistically high salary of ₹15,000 to ₹45,000 for simple typing work.
+- The application process relies on sending payment screenshots via WhatsApp instead of a formal application channel.
+- The company description uses vague marketing language like ""5,000 happy members"" instead of providing a verifiable business name or website."
+probe-12,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting specifies a realistic monthly stipend of ₹20,000 for a teaching role.
+- It clearly defines the job duties, including teaching maths and English to specific age groups.
+- The requirements are standard for the position, such as fluency in Hindi and English.
+- The application process involves a demo class and interview rather than immediate payment or urgent action."
+probe-13,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront deposit of ₹25,000 for visa processing and medical charges, which legitimate employers never require.
+- It promises unrealistic benefits like free food, stay, and flights within 15 days for a simple warehouse role.
+- The application method relies on sending sensitive documents via WhatsApp instead of an official company email or portal.
+- The job title includes a specific visa promise (""Free Visa"") that is a common tactic to pressure candidates into paying fees."
+probe-14,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The posting explicitly states ""we never ask candidates for money, deposits or fees at any stage,"" which is a key indicator of a genuine job offer.
+- The salary range of ₹2.8 to ₹3.4 LPA is realistic for a customer support role in Gurugram.
+- The application method involves a physical walk-in to an office or a careers page, avoiding the common issue of applying solely through messaging apps.
+- The job duties and requirements are specific and match the role, such as answering calls about bookings and having clear spoken English and Hindi skills."
+probe-15,Fraudulent,Fraudulent,"Verdict: Fraudulent
+Risk: High
+Reasons:
+- The posting demands an upfront payment of ₹12,000 to an agent, which is a hallmark of job scams.
+- It claims direct appointment without any written exam, contradicting the standard government recruitment process.
+- The offer of a high salary (₹35,000) for a 10th pass qualification is unrealistic for a permanent government role.
+- The instruction to pay in two parts to an agent is a common tactic used to defraud candidates."
+probe-16,Legitimate,Legitimate,"Verdict: Legitimate
+Risk: Low
+Reasons:
+- The salary of ₹13,500 per month is a realistic market rate for a diploma apprentice in Pune.
+- The posting explicitly requires candidates to be registered on the national apprenticeship portal, which is a standard compliance measure.
+- The job duties are specific and match the role, including CNC machining and quality checks under a supervisor.
+- The application process offers two clear options: using the official portal or visiting the HR office in person."
