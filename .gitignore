@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+data/raw/
+data/seed/upload_*.csv
+checkpoint/**/best-checkpoint.tgz
+kaggle/out-*/*.log
+checkpoint/
+kaggle/adapter*/
+kaggle/data/test.csv
+kaggle/probes/test.csv
+kaggle/out-trained/
+kaggle/out-run2/
+data/adapted/pilot.jsonl
+data/state_pilot.json
+kaggle/fixed-*/eval.py
