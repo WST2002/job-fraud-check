@@ -29,6 +29,7 @@ The answer is `allow`, `flag` or `block`, a risk score from 0 to 100, and a list
 | Accuracy | 55.4% | **87.6%** |
 | Answers in the exact format | 93 of 242 | **242 of 242** |
 | Hand-written India cases (8 scams, 8 genuine) | | **16 of 16** |
+| Postings written the way students get them: WhatsApp forwards, Telegram task offers, Hinglish, typos, government jobs with an exam fee (13 scams, 12 genuine) | | **25 of 25** |
 
 How the dataset was made, every training run and the commands that reproduce each number are in [MODEL.md](MODEL.md).
 
@@ -51,7 +52,7 @@ serve/     FastAPI: the trained model (base model + our adapter)
 
 ## Run it
 
-Model API (needs the trained adapter in `serve/adapter/`):
+Model API. Download `adapter-run6.zip` from the [adapter-run6 release](https://github.com/WST2002/job-fraud-check/releases/tag/adapter-run6) and unzip it into `serve/adapter/`. The first start downloads the base model (about 4 GB). One check takes about 5 seconds on a GPU and about 50 seconds on a 2-core CPU.
 
 ```
 cd serve
