@@ -63,6 +63,16 @@ Adaption AutoScientist, six runs. The runs below were scored on the same held-ou
 
 Final run: AutoScientist id `2ba6e862-deb8-4e0c-9e1b-a96db45b354b`, LoRA on Qwen/Qwen3.5-2B, Adaption win rate 0.844.
 
+## On the Adaption dashboard
+
+| What | Screenshot |
+|---|---|
+| All datasets and AutoScientist runs of this project | [01-datasets-and-runs.png](docs/adaption/01-datasets-and-runs.png) |
+| Adaptive Data: public postings turned into full answers | [02-adaptive-data.png](docs/adaption/02-adaptive-data.png) |
+| Invent a Dataset: India-style postings | [03-invent-a-dataset.png](docs/adaption/03-invent-a-dataset.png) |
+| Final training file, 7,684 rows | [04-final-training-dataset.png](docs/adaption/04-final-training-dataset.png) |
+| Final AutoScientist run: win rate 84 against 16 for the base model | [05-autoscientist-win-rate.png](docs/adaption/05-autoscientist-win-rate.png) |
+
 ## Model API
 
 `serve/` holds the API (`POST /check`, body `{"text": "<posting>"}`):
