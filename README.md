@@ -4,6 +4,8 @@ Paste a job or internship posting and see in seconds whether it is safe, needs a
 
 Team Stackwolfs · AI BuildFest 2026 · Problem statement 1 (fraudulent job and internship posting detection)
 
+**Live demo:** https://huggingface.co/spaces/wst2002rk/job-fraud-check (the trained model and the rule checks on a GPU, about 5 seconds per posting)
+
 ## The problem
 
 Students and freshers get job and internship postings on portals, college groups, Telegram and WhatsApp. Some of them are scams: a "registration fee" before joining, a famous company name with a personal Gmail address, direct joining without an interview. A student who trusts one loses money, documents or weeks of a placement season.
@@ -17,7 +19,7 @@ Two layers look at every posting, and one policy joins them into a single answer
 1. **A model trained with Adaption** (Qwen3.5-2B, dataset made with Adaptive Data and Invent a Dataset, trained with AutoScientist). It reads the whole posting and returns a verdict, a risk score and reasons that point into the text.
 2. **Rule checks** that do not depend on the model: fee or UPI payment asks, lookalike and homoglyph domains, free email addresses used by "HR", domains registered days ago, urgency with no interview, unrealistic pay, personal documents asked before an offer, and text that tries to instruct the checker.
 
-The answer is `allow`, `flag` or `block`, a risk score from 0 to 100, and a list of reasons. Clicking a reason highlights the phrase in the posting. EZ Mode shows the plain answer for a student; Advanced Mode shows each check, its timing and how the final decision was reached.
+The answer is `allow`, `flag` or `block`, a risk score from 0 to 100, and a list of reasons. Clicking a reason highlights the phrase in the posting. User Mode shows the plain answer for a student; Developer Mode shows each check, its timing and how the final decision was reached.
 
 ## Results on postings the model never saw
 
@@ -30,13 +32,14 @@ The answer is `allow`, `flag` or `block`, a risk score from 0 to 100, and a list
 | Answers in the exact format | 93 of 242 | **242 of 242** |
 | Hand-written India cases (8 scams, 8 genuine) | | **16 of 16** |
 | Postings written the way students get them: WhatsApp forwards, Telegram task offers, Hinglish, typos, government jobs with an exam fee (13 scams, 12 genuine) | | **25 of 25** |
+| The whole app (model + rule checks + policy) on those 41 hand-written postings | | **40 of 41** |
 
 How the dataset was made, every training run and the commands that reproduce each number are in [MODEL.md](MODEL.md).
 
 ## How it fits together
 
 ```
-frontend/  Next.js UI (EZ and Advanced mode)
+frontend/  Next.js UI (User and Developer mode)
     |  POST /analyze { text }
 backend/   FastAPI: rule checks + policy, calls the model API
     |  POST /check { text }
