@@ -31,3 +31,7 @@ htmlcov/
 .notes/
 kaggle/e2e-*/run.py
 kaggle/gguf-*/run.py
+kaggle/real-user-*/run.py
+frontend/AGENTS.md
+AGENTS.md
+CLAUDE.md

@@ -9,6 +9,6 @@ services:
     healthCheckPath: /health
     envVars:
       - {key: PYTHON_VERSION, value: "3.12.13"}
-      - {key: GROQ_API_KEY, sync: false}
-      - {key: GEMINI_API_KEY, sync: false}
+      - {key: MODEL_API_URL, sync: false}
+      - {key: MODEL_TIMEOUT_SEC, value: "90"}
       - {key: CORS_ORIGINS, sync: false}

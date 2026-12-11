@@ -16,5 +16,5 @@ Status: `todo` · `in progress` · `done` (tested + demoable) · `cut` (moved to
 | Req ID | Requirement | Evidence | Status |
 |---|---|---|---|
 | NF2 | Accessible (WCAG 2.2 AA target, axe clean) | `frontend/e2e/demo-path.spec.ts` | done |
-| NF3 | Secure by default (headers, CORS, rate limit, validation, injection guard) | SECURITY.md, `backend/tests/test_analyze.py` | done |
+| NF3 | Secure by default (headers, CORS, rate limit, validation, injection guard) | `backend/tests/test_analyze.py` | done |
 | NF4 | CI green (lint, types, tests, coverage >= 75%, audits) | `.github/workflows/ci.yml` | done |
