@@ -15,6 +15,7 @@ data/state_pilot.json
 kaggle/fixed-*/eval.py
 kaggle/prob-*/eval.py
 kaggle/api-cpu-*/run.py
+serve/adapter/
 .env
 .env.*
 !.env.example

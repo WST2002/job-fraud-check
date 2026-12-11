@@ -21,7 +21,19 @@ _FEE_RE = re.compile(
     r"\b(?:registration\s+fee|security\s+deposit|refundable\s+deposit|refundable\s+security|"
     r"caution\s+deposit|processing\s+fee|documentation\s+fee|training\s+fee|seat\s+reservation\s+fee|"
     r"onboarding\s+fee|laptop\s+deposit|deposit\s+of\s+(?:rs\.?|inr|₹)|fee\s+of\s+(?:rs\.?|inr|₹)|"
-    r"pay\s+(?:rs\.?|inr|₹)\s*\d+|fee\s+via\s+upi)\b",
+    r"(?:must|have\s+to|need\s+to|please)\s+pay\s+(?:rs\.?|inr|₹)\s*\d+|"
+    r"pay\s+(?:rs\.?|inr|₹)\s*\d+\s*(?:via\s+upi|to\s+confirm|as\s+(?:a\s+)?(?:fee|deposit))|"
+    r"fee\s+via\s+upi)\b",
+    re.IGNORECASE,
+)
+_SALARY_CONTEXT_RE = re.compile(
+    r"\b(?:basic\s+pay|pay\s+scale|pay\s+matrix|pay\s+band|pay\s+level|salary|stipend|ctc|"
+    r"per\s+month|p\.m\.|/month|/annum|lpa)\b",
+    re.IGNORECASE,
+)
+_OFFICIAL_PORTAL_FEE_RE = re.compile(
+    r"\b(?:application|exam(?:ination)?)\s+fee\b.{0,50}\b(?:official\s+(?:portal|website|site)|"
+    r"ibps\.in|sbi\.co\.in|upsc\.gov\.in)\b",
     re.IGNORECASE,
 )
 _PII_RE = re.compile(
@@ -31,7 +43,7 @@ _PII_RE = re.compile(
 _DISCLAIMER_RE = re.compile(
     r"\b(?:never\s+(?:asks?|demands?|requests?|charges?|solicits?)|does\s+not\s+(?:ask|demand|request|charge|solicit)|"
     r"do\s+not\s+(?:ask|demand|request|charge|solicit)|will\s+never\s+ask|neither\s+asks?\s+nor|"
-    r"no\s+(?:fee|charges?|deposit|payment)\s+is\s+(?:charged|required|collected)|"
+    r"no\s+(?:(?:registration|security|processing|application|training|caution)\s+)?(?:fee|charges?|deposit|payment)s?\s+(?:is|are)\s+(?:charged|required|collected)|"
     r"beware\s+of|fraud\s+alert|anti[- ]fraud)\b",
     re.IGNORECASE,
 )
@@ -88,14 +100,30 @@ def _find_spans(text: str, pattern: re.Pattern[str], max_spans: int = 5) -> list
     return [Span(start=m.start(), end=m.end()) for m in list(pattern.finditer(text))[:max_spans]]
 
 
+_SENTENCE_SEP_RE = re.compile(
+    r"(?:(?<!\bRs)(?<!\bMr)(?<!\bMs)(?<!\bDr)[.!?]+(?=\s|$)|\n+)",
+    re.IGNORECASE,
+)
+
+
 def _sentence_spans(text: str) -> list[tuple[int, int, str]]:
     """Split text into (start, end, sentence) tuples preserving exact offsets."""
     results: list[tuple[int, int, str]] = []
-    for match in re.finditer(r"[^\n.!?]+", text):
-        chunk = match.group(0).strip()
+    pos = 0
+    for sep in _SENTENCE_SEP_RE.finditer(text):
+        raw = text[pos : sep.start()]
+        chunk = raw.strip()
         if chunk:
-            offset = match.group(0).find(chunk)
-            start = match.start() + offset
+            offset = raw.find(chunk)
+            start = pos + offset
+            results.append((start, start + len(chunk), chunk))
+        pos = sep.end()
+    if pos < len(text):
+        raw = text[pos:]
+        chunk = raw.strip()
+        if chunk:
+            offset = raw.find(chunk)
+            start = pos + offset
             results.append((start, start + len(chunk), chunk))
     return results
 
@@ -161,8 +189,18 @@ def check_fee_and_upi(text: str) -> tuple[Reason | None, CheckTelemetry]:
     t0 = time.perf_counter()
     fee_spans: list[Span] = []
     for s_start, _, sentence in _sentence_spans(text):
-        if _DISCLAIMER_RE.search(sentence):
+        if _DISCLAIMER_RE.search(sentence) or _OFFICIAL_PORTAL_FEE_RE.search(sentence):
             continue
+        if _SALARY_CONTEXT_RE.search(sentence) and not _UPI_RE.search(sentence):
+            # Avoid matching salary/pay-scale numbers on lines that have no deposit/UPI cues
+            has_explicit_deposit = re.search(
+                r"\b(?:registration|security|caution|processing|documentation|onboarding|laptop)"
+                r"\s+(?:fee|deposit)\b",
+                sentence,
+                re.IGNORECASE,
+            )
+            if not has_explicit_deposit:
+                continue
         for m in _FEE_RE.finditer(sentence):
             fee_spans.append(Span(start=s_start + m.start(), end=s_start + m.end()))
 
