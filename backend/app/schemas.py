@@ -60,7 +60,7 @@ class CheckTelemetry(BaseModel):
 
 
 class AnalyzeTelemetry(BaseModel):
-    """Under-the-hood execution trace rendered in Advanced Mode."""
+    """Under-the-hood execution trace rendered in Developer Mode."""
 
     total_ms: float
     model_latency_ms: float
