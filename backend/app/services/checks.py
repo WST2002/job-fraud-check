@@ -40,6 +40,25 @@ _PII_RE = re.compile(
     r"\b(?:aadhaar|pan\s+card|bank\s+account|bank\s+details|ifsc\s+code|account\s+number)\b",
     re.IGNORECASE,
 )
+_IN_PERSON_ONBOARDING_RE = re.compile(
+    r"\b(?:onboarding|in[- ]person|at\s+(?:the\s+)?time\s+of\s+joining|upon\s+joining|"
+    r"after\s+(?:selection|offer)|"
+    r"(?:visit|walk[- ]in|report\s+to|come\s+to)\s+(?:our\s+|the\s+)?"
+    r"(?:office|hub|branch|centre|center|station)|"
+    r"(?:bring|carry)\s+(?:original\s+|copies\s+of\s+|your\s+)?)\b",
+    re.IGNORECASE,
+)
+_REMOTE_SHARE_RE = re.compile(
+    r"\b(?:whatsapp|telegram|send|reply|upload|email|mail\s+us|share|submit\s+online|otp)\b",
+    re.IGNORECASE,
+)
+_PII_REQUEST_RE = re.compile(
+    r"(?:\b(?:send|share|submit|provide|upload|reply|give|enter|attach|furnish|forward|carry|bring)"
+    r"(?:\s+\w+){0,6}\s+(?:aadhaar|pan\s+card|bank\s+account|bank\s+details|ifsc|account\s+number)\b)|"
+    r"(?:\b(?:aadhaar|pan\s+card|bank\s+account|bank\s+details|ifsc|account\s+number)"
+    r"(?:\s+[,/\w()]+){0,6}\s+(?:whatsapp|telegram|kyc|required|immediately|before|online)\b)",
+    re.IGNORECASE,
+)
 _DISCLAIMER_RE = re.compile(
     r"\b(?:never\s+(?:asks?|demands?|requests?|charges?|solicits?)|does\s+not\s+(?:ask|demand|request|charge|solicit)|"
     r"do\s+not\s+(?:ask|demand|request|charge|solicit)|will\s+never\s+ask|neither\s+asks?\s+nor|"
@@ -359,7 +378,17 @@ def check_behavioral_red_flags(text: str) -> tuple[list[Reason], CheckTelemetry]
     for s_start, _, sentence in _sentence_spans(text):
         if _DISCLAIMER_RE.search(sentence):
             continue
+        if _IN_PERSON_ONBOARDING_RE.search(sentence) and not _REMOTE_SHARE_RE.search(sentence):
+            continue
         for m in _PII_RE.finditer(sentence):
+            matched_lower = m.group(0).lower()
+            is_generic_bank_noun = matched_lower in {
+                "bank account",
+                "bank details",
+                "account number",
+            }
+            if is_generic_bank_noun and not _PII_REQUEST_RE.search(sentence):
+                continue
             pii_spans.append(Span(start=s_start + m.start(), end=s_start + m.end()))
     if pii_spans:
         reasons.append(
