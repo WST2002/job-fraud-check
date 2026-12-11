@@ -1,0 +1,1 @@
+{"id": "wageeshatripathi/job-fraud-e2e-final", "title": "job-fraud-e2e-final", "code_file": "run.py", "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": ["wageeshatripathi/job-fraud-adapter-r6", "wageeshatripathi/job-fraud-check-probes"], "competition_sources": [], "kernel_sources": []}
