@@ -1,6 +1,6 @@
 # Traceability
 
-Every MUST in AGENTS.md has a row here. Update a row whenever a feature or its tests change.
+Every requirement has a row here. Update a row whenever a feature or its tests change.
 Source: **PS-explicit** (stated in the problem statement) · **PS-implicit** (needed to satisfy it) · **User need** (from research/interviews).
 Status: `todo` · `in progress` · `done` (tested + demoable) · `cut` (moved to WON'T).
 
