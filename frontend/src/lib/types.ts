@@ -1,4 +1,4 @@
-export type UiMode = "ez" | "advanced";
+export type UiMode = "user" | "developer";
 
 export type Sample = {
   id: string;

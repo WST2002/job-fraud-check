@@ -16,27 +16,27 @@ export function ModeToggle({ mode, onChange }: Props) {
     >
       <button
         type="button"
-        aria-pressed={mode === "ez"}
-        onClick={() => onChange("ez")}
+        aria-pressed={mode === "user"}
+        onClick={() => onChange("user")}
         className={`rounded-md px-3.5 py-1.5 text-xs font-semibold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ${
-          mode === "ez"
+          mode === "user"
             ? "bg-white text-slate-900 shadow-sm"
             : "text-slate-700 hover:bg-white/60 hover:text-slate-900"
         }`}
       >
-        EZ Mode
+        User Mode
       </button>
       <button
         type="button"
-        aria-pressed={mode === "advanced"}
-        onClick={() => onChange("advanced")}
+        aria-pressed={mode === "developer"}
+        onClick={() => onChange("developer")}
         className={`rounded-md px-3.5 py-1.5 font-mono text-xs font-semibold transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 ${
-          mode === "advanced"
+          mode === "developer"
             ? "border border-blue-700/40 bg-blue-50 text-blue-900 shadow-sm"
             : "text-slate-700 hover:bg-white/60 hover:text-slate-900"
         }`}
       >
-        Advanced Mode
+        Developer Mode
       </button>
     </div>
   );

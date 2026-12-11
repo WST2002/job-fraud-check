@@ -4,15 +4,25 @@ from __future__ import annotations
 
 from typing import Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 
 class AnalyzeRequest(BaseModel):
     """Input payload for POST /analyze."""
 
     text: str = Field(
-        ..., min_length=1, max_length=20000, description="Raw job or internship posting text"
+        ..., min_length=30, max_length=20000, description="Raw job or internship posting text"
     )
+
+    @field_validator("text")
+    @classmethod
+    def _must_have_enough_text(cls, value: str) -> str:
+        if len(value.strip()) < 30:
+            raise ValueError(
+                "Posting text is too short: please paste the entire job or "
+                "internship posting description."
+            )
+        return value
 
 
 class Span(BaseModel):

@@ -8,7 +8,7 @@ type Props = {
   text: string;
   result: AnalyzeData | null;
   onRescan?: () => void;
-  onBackToEz?: () => void;
+  onBackToUser?: () => void;
 };
 
 const STATUS_STYLE: Record<string, string> = {
@@ -44,7 +44,7 @@ function renderHighlightedText(text: string, spans: TaggedSpan[]): ReactNode {
     nodes.push(
       <mark
         key={`span-${i}`}
-        className={`inline-flex flex-wrap items-center gap-1 rounded-sm border-b-2 px-1 py-0.5 font-mono text-xs font-semibold ${
+        className={`inline-flex flex-wrap items-center gap-1 rounded-sm border-b-2 px-1 py-0.5 font-mono text-[13px] font-semibold ${
           isHigh
             ? "border-rose-600 bg-rose-100 text-rose-950"
             : "border-amber-600 bg-amber-100 text-amber-950"
@@ -52,7 +52,7 @@ function renderHighlightedText(text: string, spans: TaggedSpan[]): ReactNode {
       >
         <span>{text.slice(sp.start, sp.end)}</span>
         <span
-          className={`rounded-sm border px-1 text-[10px] font-bold ${
+          className={`rounded-sm border px-1 text-[11px] font-bold ${
             isHigh
               ? "border-rose-400 bg-rose-200/80 text-rose-950"
               : "border-amber-400 bg-amber-200/80 text-amber-950"
@@ -70,7 +70,7 @@ function renderHighlightedText(text: string, spans: TaggedSpan[]): ReactNode {
   return nodes;
 }
 
-export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) {
+export function AdvancedModeView({ text, result, onRescan, onBackToUser }: Props) {
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [copied, setCopied] = useState(false);
   const [jsonOpen, setJsonOpen] = useState(false);
@@ -78,11 +78,11 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
   if (!result) {
     return (
       <section
-        aria-label="Advanced inspection telemetry"
-        className="rounded border-2 border-slate-300 bg-white p-6 font-mono text-xs text-slate-800 shadow-sm"
+        aria-label="Developer inspection telemetry"
+        className="rounded border-2 border-slate-300 bg-white p-6 text-sm text-slate-800 shadow-sm"
       >
-        <p className="font-bold uppercase tracking-widest text-blue-800">
-          UEFI ENGINE INSPECTOR // STANDBY
+        <p className="font-mono text-xs font-bold uppercase tracking-widest text-blue-800">
+          DEVELOPER INSPECTOR // STANDBY
         </p>
         <p className="mt-2 leading-relaxed text-slate-700">
           Load a sample case or paste posting text above and click{" "}
@@ -116,16 +116,16 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
   }
 
   return (
-    <section aria-label="Advanced inspection telemetry" className="space-y-3 pb-12 text-slate-900">
-      {/* UEFI Live Telemetry Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded border-2 border-slate-300 bg-white px-4 py-2.5 shadow-sm">
+    <section aria-label="Developer inspection telemetry" className="space-y-3 pb-12 text-slate-900">
+      {/* Live Telemetry Bar */}
+      <div className="flex flex-wrap items-center justify-between gap-3 rounded border-2 border-slate-300 bg-white px-4 py-3 shadow-sm">
         <div className="flex items-center gap-3">
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-600" />
           <div>
-            <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-blue-800">
-              UEFI Inspector // Engine Telemetry
+            <p className="font-mono text-[11px] font-bold uppercase tracking-widest text-blue-800">
+              Developer Inspector // Engine Telemetry
             </p>
-            <h2 className="font-[family-name:var(--font-uefi)] text-base font-bold text-slate-950">
+            <h2 className="font-uefi text-lg font-bold text-slate-950">
               VERDICT: {result.verdict.toUpperCase()} | RISK: {result.risk.score}/100 (
               {result.risk.level.toUpperCase()})
             </h2>
@@ -142,24 +142,24 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
           </span>
           <span className="rounded border border-blue-300 bg-blue-50 px-2.5 py-1 font-semibold text-blue-900">
             Model {telemetry?.model_latency_ms ?? 0}ms
-            {telemetry?.model_fallback ? " (fallback)" : " (hosted)"}
+            {telemetry?.model_fallback ? " (unavailable)" : " (hosted)"}
           </span>
         </div>
       </div>
 
-      {/* Main Two-Column UEFI Split */}
+      {/* Main Two-Column Developer Split */}
       <div className="grid gap-3 lg:grid-cols-12">
         {/* Left: Posting Span Highlighter + Extracted Entities */}
         <div className="space-y-3 lg:col-span-6">
           <div className="rounded border border-slate-300 bg-white shadow-sm">
-            <div className="flex items-center justify-between border-b border-slate-300 bg-slate-100 px-3 py-2">
+            <div className="flex items-center justify-between border-b border-slate-300 bg-slate-100 px-3.5 py-2.5">
               <div className="flex items-center gap-2">
                 <ScanText className="h-4 w-4 text-blue-800" aria-hidden="true" />
                 <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-slate-900">
                   Posting Span Highlighter
                 </h3>
               </div>
-              <div className="flex items-center gap-2 font-mono text-[11px]">
+              <div className="flex items-center gap-2 font-mono text-xs">
                 <span className="rounded-sm border border-rose-300 bg-rose-50 px-2 py-0.5 font-semibold text-rose-900">
                   {activeSpans.length} SPAN(S)
                 </span>
@@ -174,46 +174,46 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
                 )}
               </div>
             </div>
-            <pre className="max-h-72 overflow-auto whitespace-pre-wrap bg-slate-50/70 p-3.5 font-mono text-xs leading-relaxed text-slate-900">
+            <pre className="whitespace-pre-wrap break-words bg-slate-50/70 p-4 font-mono text-[13px] leading-relaxed text-slate-900">
               {renderHighlightedText(text, activeSpans)}
             </pre>
           </div>
 
           <div className="rounded border border-slate-300 bg-white shadow-sm">
-            <div className="flex items-center justify-between border-b border-slate-300 bg-slate-100 px-3 py-2">
+            <div className="flex items-center justify-between border-b border-slate-300 bg-slate-100 px-3.5 py-2.5">
               <div className="flex items-center gap-2">
                 <Network className="h-4 w-4 text-blue-800" aria-hidden="true" />
                 <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-slate-900">
                   Extracted Entities
                 </h3>
               </div>
-              <span className="font-mono text-[11px] font-semibold text-slate-700">
+              <span className="font-mono text-xs font-semibold text-slate-700">
                 {domains.length + emails.length + upiIds.length} ARTIFACT(S)
               </span>
             </div>
-            <table className="w-full text-left font-mono text-xs">
+            <table className="w-full text-left text-sm">
               <thead>
-                <tr className="border-b border-slate-300 bg-slate-50 text-[10px] tracking-wider text-slate-700">
-                  <th className="px-3 py-2">ENTITY TYPE</th>
-                  <th className="px-3 py-2">VALUE(S)</th>
+                <tr className="border-b border-slate-300 bg-slate-50 font-mono text-[11px] tracking-wider text-slate-700">
+                  <th className="px-3.5 py-2">ENTITY TYPE</th>
+                  <th className="px-3.5 py-2">VALUE(S)</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-200">
+              <tbody className="divide-y divide-slate-200 font-mono text-[13px]">
                 <tr className="hover:bg-slate-50">
-                  <td className="px-3 py-2.5 font-semibold text-slate-700">Domains</td>
-                  <td className="px-3 py-2.5 text-slate-900">
+                  <td className="px-3.5 py-2.5 font-semibold text-slate-700">Domains</td>
+                  <td className="px-3.5 py-2.5 text-slate-900">
                     {domains.length ? domains.join(", ") : "none"}
                   </td>
                 </tr>
                 <tr className="hover:bg-slate-50">
-                  <td className="px-3 py-2.5 font-semibold text-slate-700">Emails</td>
-                  <td className="px-3 py-2.5 text-slate-900">
+                  <td className="px-3.5 py-2.5 font-semibold text-slate-700">Emails</td>
+                  <td className="px-3.5 py-2.5 text-slate-900">
                     {emails.length ? emails.join(", ") : "none"}
                   </td>
                 </tr>
                 <tr className="hover:bg-slate-50">
-                  <td className="px-3 py-2.5 font-semibold text-slate-700">UPI IDs</td>
-                  <td className="px-3 py-2.5 font-semibold text-rose-800">
+                  <td className="px-3.5 py-2.5 font-semibold text-slate-700">UPI IDs</td>
+                  <td className="px-3.5 py-2.5 font-semibold text-rose-800">
                     {upiIds.length ? upiIds.join(", ") : "none"}
                   </td>
                 </tr>
@@ -225,14 +225,14 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
         {/* Right: Pipeline Checks + Reason Signals */}
         <div className="space-y-3 lg:col-span-6">
           <div className="rounded border border-slate-300 bg-white shadow-sm">
-            <div className="flex items-center justify-between border-b border-slate-300 bg-slate-100 px-3 py-2">
+            <div className="flex items-center justify-between border-b border-slate-300 bg-slate-100 px-3.5 py-2.5">
               <div className="flex items-center gap-2">
                 <Cpu className="h-4 w-4 text-blue-800" aria-hidden="true" />
                 <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-slate-900">
                   Pipeline Checks ({telemetry?.checks.length ?? 0})
                 </h3>
               </div>
-              <span className="font-mono text-[10px] font-bold tracking-wider text-emerald-800">
+              <span className="font-mono text-[11px] font-bold tracking-wider text-emerald-800">
                 MODULES EXECUTED
               </span>
             </div>
@@ -240,21 +240,23 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
               {(telemetry?.checks ?? []).map((chk) => (
                 <li
                   key={chk.name}
-                  className="flex items-start justify-between gap-3 border-l-2 border-transparent px-3 py-2.5 font-mono text-xs transition-colors hover:border-blue-700 hover:bg-slate-50"
+                  className="flex items-start justify-between gap-3 border-l-2 border-transparent px-3.5 py-3 transition-colors hover:border-blue-700 hover:bg-slate-50"
                 >
                   <div>
-                    <span className="font-bold text-slate-900">{chk.name}</span>
-                    <p className="mt-0.5 text-slate-700">{chk.summary}</p>
+                    <span className="font-mono text-[13px] font-bold text-slate-900">
+                      {chk.name}
+                    </span>
+                    <p className="mt-1 text-sm leading-relaxed text-slate-700">{chk.summary}</p>
                   </div>
-                  <div className="shrink-0 text-right">
+                  <div className="shrink-0 text-right font-mono">
                     <span
-                      className={`inline-block rounded-sm border px-2 py-0.5 text-[10px] font-bold uppercase ${
+                      className={`inline-block rounded-sm border px-2 py-0.5 text-[11px] font-bold uppercase ${
                         STATUS_STYLE[chk.status] ?? STATUS_STYLE.unknown
                       }`}
                     >
                       {chk.status}
                     </span>
-                    <span className="mt-1 block text-[11px] text-slate-700">{chk.ms}ms</span>
+                    <span className="mt-1 block text-xs text-slate-700">{chk.ms}ms</span>
                   </div>
                 </li>
               ))}
@@ -262,18 +264,18 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
           </div>
 
           <div className="rounded border border-slate-300 bg-white shadow-sm">
-            <div className="flex items-center justify-between border-b border-slate-300 bg-slate-100 px-3 py-2">
+            <div className="flex items-center justify-between border-b border-slate-300 bg-slate-100 px-3.5 py-2.5">
               <div className="flex items-center gap-2">
                 <AlertTriangle className="h-4 w-4 text-amber-700" aria-hidden="true" />
                 <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-slate-900">
                   Reason Signals
                 </h3>
               </div>
-              <span className="font-mono text-[10px] font-semibold text-slate-700">
+              <span className="font-mono text-[11px] font-semibold text-slate-700">
                 CLICK TO INSPECT SPAN
               </span>
             </div>
-            <div className="grid gap-2 p-3 sm:grid-cols-2">
+            <div className="grid gap-2.5 p-3 sm:grid-cols-2">
               {result.reasons.map((r: Reason, idx: number) => {
                 const isSelected = selectedIdx === idx;
                 return (
@@ -281,19 +283,19 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
                     key={`${r.code}-${idx}`}
                     type="button"
                     onClick={() => setSelectedIdx(isSelected ? null : idx)}
-                    className={`rounded border p-2.5 text-left font-mono text-xs transition-all ${
+                    className={`rounded border p-3 text-left transition-all ${
                       isSelected
                         ? "border-blue-700 bg-blue-50/70 shadow-sm"
                         : "border-slate-300 bg-slate-50/50 hover:border-blue-600/50 hover:bg-slate-100/70"
                     }`}
                   >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-bold text-blue-900">{r.code}</span>
-                      <span className="text-[10px] text-slate-700">
+                    <div className="flex items-center justify-between gap-2 font-mono">
+                      <span className="text-xs font-bold text-blue-900">{r.code}</span>
+                      <span className="text-[11px] text-slate-700">
                         {r.source} · {r.spans.length} span(s)
                       </span>
                     </div>
-                    <p className="mt-1 text-slate-800">{r.detail}</p>
+                    <p className="mt-1.5 text-sm leading-relaxed text-slate-800">{r.detail}</p>
                   </button>
                 );
               })}
@@ -304,7 +306,7 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
 
       {/* Collapsible Raw Register Dump */}
       <div className="rounded border border-slate-300 bg-white font-mono text-xs shadow-sm">
-        <div className="flex items-center justify-between bg-slate-100 px-3 py-1.5">
+        <div className="flex items-center justify-between bg-slate-100 px-3.5 py-2">
           <button
             type="button"
             aria-expanded={jsonOpen}
@@ -316,22 +318,22 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
           <button
             type="button"
             onClick={copyJson}
-            className="inline-flex min-h-[28px] items-center gap-1 rounded-sm border border-slate-300 bg-white px-2.5 py-1 text-[10px] font-semibold text-slate-800 hover:border-blue-700 hover:text-blue-900"
+            className="inline-flex min-h-[28px] items-center gap-1 rounded-sm border border-slate-300 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-800 hover:border-blue-700 hover:text-blue-900"
           >
             {copied ? <Check className="h-3 w-3" /> : <Copy className="h-3 w-3" />}
             {copied ? "COPIED" : "COPY JSON"}
           </button>
         </div>
         {jsonOpen && (
-          <pre className="max-h-60 overflow-auto border-t border-slate-300 bg-slate-50 p-3 text-slate-900">
+          <pre className="whitespace-pre-wrap break-words border-t border-slate-300 bg-slate-50 p-3.5 text-[13px] leading-relaxed text-slate-900">
             {JSON.stringify(result, null, 2)}
           </pre>
         )}
       </div>
 
-      {/* Bottom UEFI Status Footer */}
-      <footer className="fixed bottom-0 left-0 z-40 flex h-9 w-full items-center justify-between border-t border-slate-300 bg-slate-100/95 px-4 font-mono text-[11px] font-semibold text-slate-700 backdrop-blur">
-        <span>UEFI ENGINE INSPECTOR v2.4</span>
+      {/* Bottom Developer Status Footer */}
+      <footer className="fixed bottom-0 left-0 z-40 flex h-9 w-full items-center justify-between border-t border-slate-300 bg-slate-100/95 px-4 font-mono text-xs font-semibold text-slate-700 backdrop-blur">
+        <span>DEVELOPER ENGINE INSPECTOR</span>
         <div className="flex items-center gap-3">
           {onRescan && (
             <button
@@ -342,13 +344,13 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
               [F5] Re-Scan
             </button>
           )}
-          {onBackToEz && (
+          {onBackToUser && (
             <button
               type="button"
-              onClick={onBackToEz}
+              onClick={onBackToUser}
               className="min-h-[28px] px-2 hover:text-blue-900"
             >
-              [ESC] EZ Mode
+              [ESC] User Mode
             </button>
           )}
         </div>

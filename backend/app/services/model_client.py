@@ -59,36 +59,11 @@ def _heuristic_fallback(text: str, latency_ms: float) -> ModelResult:
     hits = [cue for cue in scam_cues if cue in lower]
     score = min(92, 15 + len(hits) * 24) if hits else 18
     verdict = "block" if score >= 70 else ("flag" if score >= 35 else "allow")
-    reasons: list[Reason] = []
-    if hits:
-        idx = text.lower().find(hits[0])
-        spans = [Span(start=idx, end=idx + len(hits[0]))] if idx >= 0 else []
-        reasons.append(
-            Reason(
-                code="model",
-                label="Model fallback signal",
-                detail=f"Text contains high-risk recruitment phrasing ({', '.join(hits[:3])}).",
-                severity="high" if score >= 70 else "medium",
-                source="model",
-                spans=spans,
-            )
-        )
-    else:
-        reasons.append(
-            Reason(
-                code="model",
-                label="Model fallback signal",
-                detail="No obvious fraudulent phrasing detected by baseline classifier.",
-                severity="low",
-                source="model",
-                spans=[],
-            )
-        )
     return ModelResult(
         verdict=verdict,
         score=score,
         level=_level_from_score(score),
-        reasons=reasons,
+        reasons=[],
         latency_ms=round(latency_ms, 2),
         fallback=True,
     )
