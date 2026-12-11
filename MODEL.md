@@ -29,6 +29,7 @@ The API turns this into `allow`, `flag` or `block` with a risk score from 0 to 1
 | Accuracy | 55.4% | **87.6%** |
 | Answers in the exact format | 93 of 242 | **242 of 242** |
 | Hand-written India cases (8 scams, 8 genuine incl. TCS, Amazon, a bank) | | **16 of 16** |
+| Postings written the way students get them: WhatsApp forwards, Telegram task offers, Hinglish, typos, government jobs with an exam fee (13 scams, 12 genuine) | | **25 of 25** |
 
 How the 242 postings fall into the three API verdicts (risk score 50+ = flag, 80+ = block):
 
@@ -86,6 +87,8 @@ Final run: AutoScientist id `2ba6e862-deb8-4e0c-9e1b-a96db45b354b`, LoRA on Qwen
   ]
 }
 ```
+
+Text that is not a job or internship posting gets a `flag` with the reason `not_a_posting` instead of a model verdict. One check takes about 5 seconds on a GPU (Tesla T4) and about 50 seconds on a 2-core CPU.
 
 Run it: put the trained adapter in `serve/adapter/`, then `pip install -r serve/requirements.txt` and `uvicorn app:app --port 7860` inside `serve/`. Postings pasted as plain text work the same as postings with labelled fields (16 of 16 both ways).
 
