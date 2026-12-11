@@ -30,3 +30,4 @@ coverage.xml
 htmlcov/
 .notes/
 kaggle/e2e-*/run.py
+kaggle/gguf-*/run.py
