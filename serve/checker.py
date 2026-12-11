@@ -22,6 +22,8 @@ MAX_POSTING_CHARS = 6000
 # risk score (probability that the verdict is Fraudulent) at which a posting is flagged for review or blocked
 FLAG_FROM = float(os.environ.get("FLAG_FROM", "0.5"))
 BLOCK_FROM = float(os.environ.get("BLOCK_FROM", "0.8"))
+GENERATE_ATTEMPTS = 6
+WARM_UP_POSTING = "Title: Office Assistant\nDescription: Filing and data entry for a small accounting firm.\nHow to apply: Interview at our office."
 
 tokenizer = AutoTokenizer.from_pretrained(ADAPTER)
 on_gpu = torch.cuda.is_available()
@@ -61,10 +63,20 @@ def quoted_spans(reason, text):
     return spans
 
 
+def generate(inputs):
+    # the first GPU calls after start can fail while the GPU kernels are still being tuned, so a failed call is repeated
+    for attempt in range(GENERATE_ATTEMPTS):
+        try:
+            with torch.no_grad():
+                return model.generate(**inputs, max_new_tokens=220, do_sample=False, output_scores=True, return_dict_in_generate=True)
+        except Exception:
+            if attempt == GENERATE_ATTEMPTS - 1:
+                raise
+
+
 def check(text):
     inputs = tokenizer(build_prompt(text), return_tensors="pt").to(model.device)
-    with torch.no_grad():
-        output = model.generate(**inputs, max_new_tokens=220, do_sample=False, output_scores=True, return_dict_in_generate=True)
+    output = generate(inputs)
     pair = output.scores[0][0, [FRAUD_TOKEN, LEGIT_TOKEN]].float()
     probability = torch.softmax(pair, dim=-1)[0].item()
     answer = "Verdict:" + tokenizer.decode(output.sequences[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True)
@@ -80,3 +92,6 @@ def check(text):
                 reason["spans"] = spans
             reasons.append(reason)
     return {"verdict": verdict, "risk": {"score": round(probability * 100), "level": level}, "reasons": reasons}
+
+
+check(WARM_UP_POSTING)
