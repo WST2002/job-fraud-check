@@ -11,7 +11,7 @@ async function expectNoSeriousA11yViolations(page: Page) {
   expect(blocking, blocking.join("\n")).toEqual([]);
 }
 
-test("exhaustive demo path: scam + legit samples, EZ & Advanced modes, validation, axe clean", async ({
+test("exhaustive demo path: scam + legit samples, User & Developer modes, validation, axe clean", async ({
   page,
 }) => {
   await page.goto("/");
@@ -23,7 +23,7 @@ test("exhaustive demo path: scam + legit samples, EZ & Advanced modes, validatio
   await page.getByRole("button", { name: "Analyze Posting" }).click();
   await expect(page.getByRole("alert").filter({ hasText: "at least 30 characters" })).toBeVisible();
 
-  // 2. Load full-length sample cases & evaluate scam #1 in EZ Mode
+  // 2. Load full-length sample cases & evaluate scam #1 in User Mode
   await page.getByRole("button", { name: "Load sample case" }).click();
   await expect(page.getByRole("textbox", { name: "Case description" })).not.toHaveValue("");
   await page.getByRole("button", { name: "Analyze Posting" }).click();
@@ -31,17 +31,17 @@ test("exhaustive demo path: scam + legit samples, EZ & Advanced modes, validatio
   await expect(page.getByText("Highlighted Phrases")).toBeVisible();
   await expectNoSeriousA11yViolations(page);
 
-  // 3. Switch to Advanced Mode UEFI Inspector and isolate spans + open JSON
-  await page.getByRole("button", { name: "Advanced Mode" }).click();
-  await expect(page.getByText(/UEFI Inspector/)).toBeVisible();
+  // 3. Switch to Developer Mode Inspector and isolate spans + open JSON
+  await page.getByRole("button", { name: "Developer Mode" }).click();
+  await expect(page.getByText(/Developer Inspector/)).toBeVisible();
   const feeButton = page.getByRole("button", { name: /FEE_ASK/ });
   await expect(feeButton).toBeVisible();
   await feeButton.click();
   await page.getByRole("button", { name: /RAW_JSON_PAYLOAD/ }).click();
   await expectNoSeriousA11yViolations(page);
 
-  // 4. Return to EZ Mode via UEFI footer and verify legitimate Bank PO notification passes
-  await page.getByRole("button", { name: "[ESC] EZ Mode" }).click();
+  // 4. Return to User Mode via footer and verify legitimate Bank PO notification passes
+  await page.getByRole("button", { name: "[ESC] User Mode" }).click();
   await page
     .getByRole("button", { name: "Legitimate Bank PO Notification (Official Portal Fee)" })
     .click();

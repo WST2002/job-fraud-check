@@ -143,15 +143,15 @@ export function EzModeView({ text, result }: Props) {
             <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
             Instant Career Safety Check
           </span>
-          <h2 className="mt-3 font-[family-name:var(--font-display)] text-xl font-bold tracking-tight text-slate-900">
+          <h2 className="mt-3 font-display text-xl font-bold tracking-tight text-slate-900">
             Paste a job offer or load a sample case
           </h2>
-          <p className="mt-2 text-sm leading-relaxed text-slate-600">
+          <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
             Combines an Adaption-trained fraud detection model with deterministic verification
             checks built for student and fresher recruitment scams.
           </p>
 
-          <ul className="mt-5 space-y-3.5 text-sm text-slate-700">
+          <ul className="mt-5 space-y-3.5 text-[15px] leading-relaxed text-slate-700">
             <li className="flex items-start gap-3">
               <span className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-slate-900 text-xs font-bold text-white">
                 1
@@ -177,9 +177,9 @@ export function EzModeView({ text, result }: Props) {
                 3
               </span>
               <span>
-                <strong className="text-slate-900">Plain-English or UEFI telemetry:</strong> Stay in
-                EZ Mode for clear guidance, or switch to Advanced Mode in the top-right to inspect
-                spans and pipeline timings.
+                <strong className="text-slate-900">Plain-English or Developer telemetry:</strong>{" "}
+                Stay in User Mode for clear guidance, or switch to Developer Mode in the top-right
+                to inspect spans and pipeline timings.
               </span>
             </li>
           </ul>
@@ -212,14 +212,12 @@ export function EzModeView({ text, result }: Props) {
               >
                 {cfg.badge}
               </span>
-              <h2 className="mt-2 font-[family-name:var(--font-display)] text-xl font-bold tracking-tight">
-                {cfg.title}
-              </h2>
+              <h2 className="mt-2 font-display text-xl font-bold tracking-tight">{cfg.title}</h2>
             </div>
           </div>
           <div className="shrink-0 text-right">
             <span
-              className={`block font-[family-name:var(--font-display)] text-4xl font-extrabold leading-none ${cfg.scoreClass}`}
+              className={`block font-display text-4xl font-extrabold leading-none ${cfg.scoreClass}`}
             >
               {score}
             </span>
@@ -240,13 +238,13 @@ export function EzModeView({ text, result }: Props) {
             style={{ width: `${score}%` }}
           />
         </div>
-        <p className="mt-3 text-sm leading-relaxed">{cfg.summary}</p>
+        <p className="mt-3 text-[15px] leading-relaxed">{cfg.summary}</p>
       </div>
 
       {result.telemetry?.model_fallback && (
         <div
           role="status"
-          className="flex items-start gap-2.5 rounded-xl border border-slate-300 bg-slate-100 px-4 py-3 text-xs text-slate-800"
+          className="flex items-start gap-2.5 rounded-xl border border-slate-300 bg-slate-100 px-4 py-3 text-sm text-slate-800"
         >
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-slate-700" aria-hidden="true" />
           <span>
@@ -258,19 +256,15 @@ export function EzModeView({ text, result }: Props) {
 
       {highlightedSpans.length > 0 && text && (
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.03)]">
-          <h3 className="font-[family-name:var(--font-display)] text-base font-bold text-slate-900">
-            Highlighted Phrases
-          </h3>
-          <p className="mt-2.5 whitespace-pre-wrap rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 text-sm leading-relaxed text-slate-800">
+          <h3 className="font-display text-base font-bold text-slate-900">Highlighted Phrases</h3>
+          <p className="mt-2.5 whitespace-pre-wrap rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-[15px] leading-relaxed text-slate-800">
             {renderEzHighlights(text, highlightedSpans)}
           </p>
         </div>
       )}
 
       <div className="space-y-2.5">
-        <h3 className="font-[family-name:var(--font-display)] text-base font-bold text-slate-900">
-          Key Findings
-        </h3>
+        <h3 className="font-display text-base font-bold text-slate-900">Key Findings</h3>
         {result.reasons.length > 0 ? (
           <ul className="space-y-2.5">
             {result.reasons.map((reason, idx) => {
@@ -284,12 +278,12 @@ export function EzModeView({ text, result }: Props) {
               return (
                 <li
                   key={`${reason.code}-${idx}`}
-                  className="flex items-start gap-3 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-800 shadow-[0_1px_2px_rgba(15,23,42,0.03)]"
+                  className="flex items-start gap-3 rounded-xl border border-slate-200 bg-white p-4 text-[15px] text-slate-800 shadow-[0_1px_2px_rgba(15,23,42,0.03)]"
                 >
                   <Icon className={`mt-0.5 h-5 w-5 shrink-0 ${iconColor}`} aria-hidden="true" />
                   <div>
                     <p className="font-semibold text-slate-900">{reason.label}</p>
-                    <p className="mt-0.5 leading-relaxed text-slate-600">{reason.detail}</p>
+                    <p className="mt-0.5 text-sm leading-relaxed text-slate-700">{reason.detail}</p>
                   </div>
                 </li>
               );
@@ -302,12 +296,10 @@ export function EzModeView({ text, result }: Props) {
         )}
       </div>
 
-      <div className="rounded-2xl border border-slate-200 bg-white p-5 text-sm text-slate-800 shadow-[0_1px_2px_rgba(15,23,42,0.03)]">
+      <div className="rounded-2xl border border-slate-200 bg-white p-5 text-[15px] text-slate-800 shadow-[0_1px_2px_rgba(15,23,42,0.03)]">
         <div className="flex items-center gap-2">
           <ListChecks className="h-5 w-5 text-blue-700" aria-hidden="true" />
-          <h3 className="font-[family-name:var(--font-display)] text-base font-bold text-slate-900">
-            Before You Apply
-          </h3>
+          <h3 className="font-display text-base font-bold text-slate-900">Before You Apply</h3>
         </div>
         <ul className="mt-3 space-y-2 text-slate-700">
           <li className="flex items-start gap-2.5">
