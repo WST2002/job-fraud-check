@@ -74,11 +74,20 @@ describe("Home page", () => {
 
     expect(await screen.findByText(/High Fraud Risk/)).toBeInTheDocument();
     expect(screen.getByText("95")).toBeInTheDocument();
+    expect(screen.getByText("Highlighted Phrases")).toBeInTheDocument();
+    expect(screen.getByText(/Rule-based check only:/)).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole("button", { name: "Advanced Mode" }));
     expect(screen.getByText(/UEFI Inspector/)).toBeInTheDocument();
     expect(screen.getByText("FEE_ASK")).toBeInTheDocument();
     expect(screen.getByText("Policy: policy_fee_and_untrusted_domain")).toBeInTheDocument();
+  });
+
+  it("rejects short gibberish input without showing a safe verdict", async () => {
+    render(<Home />);
+    await userEvent.type(screen.getByRole("textbox", { name: "Case description" }), "hello");
+    await userEvent.click(screen.getByRole("button", { name: "Analyze Posting" }));
+    expect(await screen.findByRole("alert")).toHaveTextContent("at least 30 characters");
   });
 
   it("shows API errors in an alert instead of failing silently", async () => {

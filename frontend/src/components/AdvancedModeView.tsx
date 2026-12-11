@@ -174,7 +174,7 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
                 )}
               </div>
             </div>
-            <pre className="max-h-72 overflow-auto whitespace-pre-wrap bg-slate-50/70 p-3.5 font-mono text-xs leading-relaxed text-slate-900">
+            <pre className="whitespace-pre-wrap break-words bg-slate-50/70 p-3.5 font-mono text-xs leading-relaxed text-slate-900">
               {renderHighlightedText(text, activeSpans)}
             </pre>
           </div>
@@ -323,7 +323,7 @@ export function AdvancedModeView({ text, result, onRescan, onBackToEz }: Props) 
           </button>
         </div>
         {jsonOpen && (
-          <pre className="max-h-60 overflow-auto border-t border-slate-300 bg-slate-50 p-3 text-slate-900">
+          <pre className="whitespace-pre-wrap break-words border-t border-slate-300 bg-slate-50 p-3 text-slate-900">
             {JSON.stringify(result, null, 2)}
           </pre>
         )}

@@ -36,8 +36,10 @@ export default function Home() {
 
   async function analyzePosting() {
     setError(null);
-    if (!input.trim()) {
-      setError("Please paste a job or internship posting before analyzing.");
+    if (input.trim().length < 30) {
+      setError(
+        "Posting text is too short — paste at least 30 characters of the job or internship posting.",
+      );
       return;
     }
     setLoading(true);
@@ -227,7 +229,7 @@ export default function Home() {
           {/* Results Panel */}
           <div aria-live="polite" className={isAdv ? "" : "lg:col-span-7"}>
             {mode === "ez" ? (
-              <EzModeView result={result} />
+              <EzModeView text={input} result={result} />
             ) : (
               <AdvancedModeView
                 text={input}
