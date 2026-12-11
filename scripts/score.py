@@ -23,7 +23,7 @@ def overlap_ids():
     test = pd.read_csv(ROOT / "data" / "seed" / "test.csv")
     seen = set().union(*train["prompt"].map(text_keys))
     ids = sorted(test[test["prompt"].map(lambda p: bool(text_keys(p) & seen))]["id"])
-    (ROOT / "data" / "seed" / "test_overlap_ids.txt").write_text("\n".join(ids))
+    (ROOT / "data" / "seed" / "test_overlap_ids.txt").write_text("\n".join(ids), newline="\n")
     return set(ids)
 
 
