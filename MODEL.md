@@ -4,7 +4,7 @@
 
 Students and freshers get job and internship postings on portals, college groups, Telegram and WhatsApp. Some of them are scams: a "registration fee" before joining, a famous company name with a personal Gmail address, direct joining without an interview. A student who trusts one loses money, documents or weeks of a placement season.
 
-A general language model does not help here. Asked to check the postings in our held-out set, the untrained base model caught 1 fraudulent posting out of 108.
+The base model does not help here without training. Asked to check the postings in our held-out set, the untrained Qwen3.5-2B caught 1 fraudulent posting out of 108.
 
 ## What we built
 
@@ -21,7 +21,7 @@ The API turns this into `allow`, `flag` or `block` with a risk score from 0 to 1
 
 ## Results on postings the model never saw
 
-242 held-out postings (108 fraudulent, 134 legitimate). Held-out postings whose text also appears in a training posting are left out of the score.
+300 postings were held out. The 58 whose description text also appears in a training posting are not scored, which leaves 242 (108 fraudulent, 134 legitimate).
 
 | | Base model, untrained | Our trained model |
 |---|---|---|
@@ -30,6 +30,7 @@ The API turns this into `allow`, `flag` or `block` with a risk score from 0 to 1
 | Answers in the exact format | 93 of 242 | **242 of 242** |
 | Hand-written India cases (8 scams, 8 genuine incl. TCS, Amazon, a bank) | | **16 of 16** |
 | Postings written the way students get them: WhatsApp forwards, Telegram task offers, Hinglish, typos, government jobs with an exam fee (13 scams, 12 genuine) | | **25 of 25** |
+| The whole app (model + rule checks + policy) on those 41 hand-written postings | | **41 of 41** |
 
 How the 242 postings fall into the three API verdicts (risk score 50+ = flag, 80+ = block):
 
@@ -38,7 +39,7 @@ How the 242 postings fall into the three API verdicts (risk score 50+ = flag, 80
 | Fraudulent (108) | 8 | 25 | 75 |
 | Legitimate (134) | 112 | 14 | 8 |
 
-Every number is reproduced by `python scripts/score.py kaggle/out-prob-test-r6/answers.csv`; the answers of each run are in `kaggle/out-*/answers.csv`.
+The numbers on the 242 held-out postings are reproduced by `pip install pandas` and `python scripts/score.py kaggle/out-prob-test-r6/answers.csv`; the answers of each scored run are in `kaggle/out-*/answers.csv`, and the answers on the hand-written postings in `kaggle/out-real-user-r6` and `kaggle/out-e2e-final-v4`.
 
 ## How the dataset was made with Adaption
 
@@ -46,13 +47,13 @@ Every number is reproduced by `python scripts/score.py kaggle/out-prob-test-r6/a
 |---|---|---|
 | Public postings with a checked label only (EMSCAD, CC0) turned into full answers with reasons grounded in each posting | Adaptive Data | 446 fraudulent + 3,516 legitimate rows kept after format and label checks |
 | India-style postings as students see them (fee by UPI, task schemes, paid certificates, genuine startups, banks, NGOs) | Invent a Dataset | 274 fraudulent + 326 legitimate rows |
-| Both verdicts balanced | | 7,684 training rows, 3,842 per verdict |
+| Both verdicts balanced: 4,562 different postings, the real fraudulent ones repeated until both verdicts are equal | | 7,684 training rows, 3,842 per verdict |
 
-Rows are kept only when the answer has the exact format, the verdict equals the checked label and the risk fits the verdict. Duplicate postings are removed before the split, so no held-out posting is in training.
+Rows are kept only when the answer has the exact format, the verdict equals the checked label and the risk fits the verdict. Duplicate postings are removed before the split.
 
 ## How the model was trained
 
-Adaption AutoScientist, six runs. The runs below were scored on the same held-out postings, and what each score showed decided the next run:
+Adaption AutoScientist, six runs (five on Qwen3.5-2B, one on Qwen3.5-4B). The runs below were scored on the same held-out postings to compare them:
 
 | Run | Change | Fraud caught | Legitimate marked fraudulent | Accuracy |
 |---|---|---|---|---|

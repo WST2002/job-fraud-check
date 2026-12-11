@@ -1,0 +1,11 @@
+transformers
+peft
+accelerate
+safetensors
+torchvision
+pillow
+pydantic
+httpx
+slowapi
+python-dotenv
+fastapi

@@ -72,7 +72,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
-      LLM_MOCK: "1" # no LLM keys in CI; the router returns canned replies
+      LLM_MOCK: "1" # no model API in CI; the model client answers from its local fallback
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.0 # exact tag: setup-uv publishes no floating major tags

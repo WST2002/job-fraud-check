@@ -1,6 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
 
-// Dedicated ports so e2e never reuses a dev server that has real LLM keys loaded.
+// Dedicated ports so e2e never reuses a dev server that is connected to the real model API.
 const API_PORT = Number(process.env.E2E_API_PORT ?? 8788);
 const UI_PORT = Number(process.env.E2E_UI_PORT ?? 3100);
 const API_URL = `http://localhost:${API_PORT}`;

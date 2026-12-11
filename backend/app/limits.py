@@ -11,5 +11,5 @@ limiter = Limiter(key_func=get_remote_address)
 
 
 def rate_limit() -> str:
-    """Per-IP limit on LLM routes, read per request so tests and deployments can tune it."""
+    """Per-IP limit on the analyze routes, read per request so tests and deployments can tune it."""
     return os.environ.get("RATE_LIMIT", "20/minute")
