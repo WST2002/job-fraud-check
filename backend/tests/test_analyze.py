@@ -69,6 +69,22 @@ def test_analyze_allows_bank_po_sample_with_official_fee(client):
     assert all(r["code"] != "FEE_ASK" for r in data["reasons"])
 
 
+def test_analyze_allows_delivery_job_in_person_onboarding_docs(client):
+    delivery = (
+        "Delivery Partner — Blinkit / Dark Store Operations (Mumbai).\n"
+        "Earn Rs. 22,000 - 28,000/month plus per-order incentives and weekly payouts.\n"
+        "Requirements: Own two-wheeler with valid driving licence and vehicle registration.\n"
+        "How to join: Visit our hub with licence, RC and Aadhaar for onboarding and background "
+        "verification."
+    )
+    resp = client.post("/analyze", json={"text": delivery})
+    assert resp.status_code == 200
+    data = resp.json()["data"]
+    assert data["verdict"] == "allow"
+    assert data["risk"]["level"] == "low"
+    assert all(r["code"] != "PII_PRE_OFFER" for r in data["reasons"])
+
+
 def test_analyze_blocks_prompt_injection(client):
     resp = client.post(
         "/analyze",

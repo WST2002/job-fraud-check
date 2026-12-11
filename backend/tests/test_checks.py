@@ -124,6 +124,52 @@ class TestBehavioralRedFlags:
         assert reasons == []
         assert tel.status == "pass"
 
+    def test_ignores_bank_account_mention_in_product_description(self):
+        text = (
+            "iOS Developer at Moni. Anyone with a UK bank account and mobile phone "
+            "can download the app and transfer money abroad."
+        )
+        reasons, tel = checks.check_behavioral_red_flags(text)
+        assert reasons == []
+        assert tel.status == "pass"
+
+    @pytest.mark.parametrize(
+        "text",
+        [
+            (
+                "Delivery Executive opening. Visit our hub with licence, "
+                "RC and Aadhaar for onboarding."
+            ),
+            (
+                "Selected candidates should bring original Aadhaar and PAN card "
+                "at the time of joining at our Pune office."
+            ),
+            (
+                "Walk-in at our Bengaluru branch and carry Aadhaar and driving "
+                "licence after selection."
+            ),
+        ],
+    )
+    def test_allows_in_person_onboarding_document_checks(self, text: str):
+        reasons, tel = checks.check_behavioral_red_flags(text)
+        assert all(r.code != "PII_PRE_OFFER" for r in reasons)
+        assert tel.status == "pass"
+
+    @pytest.mark.parametrize(
+        "text",
+        [
+            (
+                "Reply or upload scanned copies of your Aadhaar and bank account "
+                "details immediately for onboarding."
+            ),
+            "Share your Aadhaar, PAN card and OTP on WhatsApp with HR before joining.",
+        ],
+    )
+    def test_flags_remote_pii_demands_even_when_onboarding_mentioned(self, text: str):
+        reasons, tel = checks.check_behavioral_red_flags(text)
+        assert any(r.code == "PII_PRE_OFFER" for r in reasons)
+        assert tel.status == "suspicious"
+
 
 class TestRdapDomainAge:
     """Tests for parallel RDAP domain-age checks."""
