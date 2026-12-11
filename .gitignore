@@ -29,3 +29,4 @@ kaggle/api-cpu-*/run.py
 coverage.xml
 htmlcov/
 .notes/
+kaggle/e2e-*/run.py
