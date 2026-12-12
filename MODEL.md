@@ -39,7 +39,7 @@ How the 242 postings fall into the three API verdicts (risk score 50+ = flag, 80
 | Fraudulent (108) | 8 | 25 | 75 |
 | Legitimate (134) | 112 | 14 | 8 |
 
-The numbers on the 242 held-out postings are reproduced by `pip install pandas` and `python scripts/score.py kaggle/out-prob-test-r6/answers.csv`; the answers of each scored run are in `kaggle/out-*/answers.csv`, and the answers on the hand-written postings in `kaggle/out-real-user-r6` and `kaggle/out-e2e-final-v4`.
+The accuracy, fraud-caught, false-alarm and format numbers on the 242 held-out postings are reproduced by `pip install pandas` and `python scripts/score.py kaggle/out-prob-test-r6/answers.csv`; the answers of each scored run are in `kaggle/out-*/answers.csv`, and the answers on the hand-written postings in `kaggle/out-real-user-r6` and `kaggle/out-e2e-final-v4`.
 
 ## How the dataset was made with Adaption
 
