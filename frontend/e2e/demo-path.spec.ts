@@ -40,12 +40,12 @@ test("exhaustive demo path: scam + legit samples, User & Developer modes, valida
   await page.getByRole("button", { name: /RAW_JSON_PAYLOAD/ }).click();
   await expectNoSeriousA11yViolations(page);
 
-  // 4. Return to User Mode via footer and verify legitimate Bank PO notification passes
+  // 4. Return to User Mode via footer: with no model API the rule checks alone never show a safe verdict
   await page.getByRole("button", { name: "[ESC] User Mode" }).click();
   await page
     .getByRole("button", { name: "Legitimate Bank PO Notification (Official Portal Fee)" })
     .click();
   await page.getByRole("button", { name: "Analyze Posting" }).click();
-  await expect(page.getByRole("heading", { name: "No Red Flags Found" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Not Checked by the Model Yet" })).toBeVisible();
   await expectNoSeriousA11yViolations(page);
 });
