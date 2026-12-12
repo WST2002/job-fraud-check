@@ -57,6 +57,8 @@ serve/     FastAPI: the trained model (base model + our adapter)
 
 ## Run it
 
+You need Python 3.12, [uv](https://docs.astral.sh/uv/) and Node.js. The commands are written for bash (Git Bash on Windows).
+
 Model API. Download `adapter-run6.zip` from the [adapter-run6 release](https://github.com/WST2002/job-fraud-check/releases/tag/adapter-run6) and unzip it into `serve/adapter/`. The first start downloads the base model (about 4 GB). One check takes about 5 seconds on a GPU and about 50 seconds on a 2-core CPU.
 
 ```
@@ -81,11 +83,13 @@ npm install
 NEXT_PUBLIC_API_URL=http://localhost:8787 npm run dev
 ```
 
-Open http://localhost:3000, load a sample posting or paste your own, and press Analyze Posting.
+Open http://localhost:3000, load a sample posting or paste your own, and press Analyze Posting. If the model API is not running, the app says so and shows the rule checks only.
+
+The built-in sample postings use made-up domains, so their registration age is preset in `backend/app/services/rdap.py`; any other domain is looked up live.
 
 ## Limits
 
-The training and test postings are in English and Hinglish; other Indian languages are not covered yet. The app reads only the pasted text, so `flag` means "check before you apply" and a person takes the final decision: on the held-out set 22 of 134 genuine postings were marked for review.
+The training and test postings are in English and Hinglish; other Indian languages are not covered yet. The app sees only the pasted text and the registration date of the domains in it, so `flag` means "check before you apply" and a person takes the final decision: on the held-out set 22 of 134 genuine postings were not passed (14 flagged for review, 8 blocked).
 
 ## Team
 

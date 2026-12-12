@@ -70,6 +70,18 @@ const VERDICT_CONFIG: Record<
   },
 };
 
+const RULES_ONLY_CONFIG: (typeof VERDICT_CONFIG)["allow"] = {
+  badge: "RULE CHECKS ONLY",
+  title: "Not Checked by the Model Yet",
+  summary:
+    "The trained model could not be reached, so only the rule checks ran and they found nothing. Do not treat this as a safe result.",
+  containerClass: "border-slate-300 bg-slate-100 text-slate-950",
+  badgeClass: "bg-slate-700 text-white",
+  barClass: "bg-slate-600",
+  scoreClass: "text-slate-900",
+  Icon: Info,
+};
+
 function getReasonIcon(reason: Reason) {
   switch (reason.code) {
     case "FEE_ASK":
@@ -193,7 +205,8 @@ export function EzModeView({ text, result }: Props) {
     );
   }
 
-  const cfg = VERDICT_CONFIG[result.verdict];
+  const rulesOnlyPass = Boolean(result.telemetry?.model_fallback) && result.verdict === "allow";
+  const cfg = rulesOnlyPass ? RULES_ONLY_CONFIG : VERDICT_CONFIG[result.verdict];
   const VerdictIcon = cfg.Icon;
   const score = Math.max(0, Math.min(100, result.risk.score));
   const highlightedSpans: EzSpan[] = result.reasons.flatMap((r) =>

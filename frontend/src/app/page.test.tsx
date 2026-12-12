@@ -86,6 +86,34 @@ describe("Home page", () => {
     expect(screen.getByText("Policy: policy_fee_and_untrusted_domain")).toBeInTheDocument();
   });
 
+  it("never shows a safe verdict when only the rule checks ran", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn().mockResolvedValue({
+        status: 200,
+        json: async () => ({
+          success: true,
+          data: {
+            ...MOCK_ANALYSIS,
+            verdict: "allow",
+            risk: { score: 18, level: "low" },
+            reasons: [],
+          },
+          error: null,
+        }),
+      }),
+    );
+    render(<Home />);
+    await userEvent.type(
+      screen.getByRole("textbox", { name: "Case description" }),
+      "Probationary Officer recruitment, apply on the official portal",
+    );
+    await userEvent.click(screen.getByRole("button", { name: "Analyze Posting" }));
+
+    expect(await screen.findByText("Not Checked by the Model Yet")).toBeInTheDocument();
+    expect(screen.queryByText("No Red Flags Found")).not.toBeInTheDocument();
+  });
+
   it("rejects short gibberish input without showing a safe verdict", async () => {
     render(<Home />);
     await userEvent.type(screen.getByRole("textbox", { name: "Case description" }), "hello");
