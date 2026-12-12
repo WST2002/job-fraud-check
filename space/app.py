@@ -149,6 +149,9 @@ def analyze(text):
     result = asyncio.run(policy.analyze_posting(text))
     model_missing = bool(result.telemetry and result.telemetry.model_fallback)
     background, colour, headline = CARD[result.verdict]
+    not_a_posting = any(reason.label == NOT_A_POSTING["reasons"][0]["label"] for reason in result.reasons)
+    if not_a_posting and result.verdict == "flag":
+        headline = "This does not read like a job posting"
     if model_missing and result.verdict == "allow":
         background, colour, headline = "#eef0f4", "#3a4252", "Not checked by the model yet"
     card = (
@@ -172,6 +175,8 @@ def analyze(text):
     lines = []
     for reason in result.reasons:
         source = "trained model" if reason.source == "model" else "rule check" if reason.source == "rule" else reason.source
+        if reason.label == NOT_A_POSTING["reasons"][0]["label"]:
+            source = "input check"
         lines.append(f"- **{html.escape(reason.label)}** ({source}): {html.escape(reason.detail)}")
     if not lines:
         lines.append("The rule checks found nothing. The trained model has not read this posting yet." if model_missing else "No suspicious patterns were found.")
