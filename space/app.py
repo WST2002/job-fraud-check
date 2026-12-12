@@ -1,6 +1,7 @@
 """Job Fraud Check demo: the trained model and the rule checks behind one page."""
 import asyncio
 import html
+import json
 import os
 import re
 import sys
@@ -106,6 +107,9 @@ async def score_posting(text):
         return model_client._parse_hosted_payload(payload, (time.perf_counter() - began) * 1000)
     except Exception as error:
         print("model call failed:", repr(error), flush=True)
+        if text in SAVED_ANSWERS:
+            served_saved.add(text)
+            return model_client._parse_hosted_payload(SAVED_ANSWERS[text], (time.perf_counter() - began) * 1000)
         return model_client._heuristic_fallback(text, (time.perf_counter() - began) * 1000)
 
 
@@ -117,6 +121,10 @@ CARD = {
     "allow": ("#e3f6ec", "#0b6b43", "No red flags found"),
 }
 SAMPLE_TITLES = [sample["title"] for sample in SAMPLES]
+with open(os.path.join(HERE, "sample_answers.json"), encoding="utf-8") as saved_file:
+    ANSWERS_BY_TITLE = json.load(saved_file)
+SAVED_ANSWERS = {sample["input"].strip(): ANSWERS_BY_TITLE[sample["title"]] for sample in SAMPLES if sample["title"] in ANSWERS_BY_TITLE}
+served_saved = set()
 
 
 def highlighted(text, reasons):
@@ -150,6 +158,12 @@ def analyze(text):
         + ("" if model_missing and result.verdict == "allow" else f'<div style="font-size:16px">Risk score <b>{result.risk.score}</b> / 100</div>')
         + "</div>"
     )
+    if text in served_saved:
+        served_saved.discard(text)
+        card += (
+            '<p style="margin-top:10px"><b>Saved answer of the trained model for this sample.</b> The free GPU limit of this visitor is used up, '
+            "so the model's earlier answer for this built-in sample is shown. To run the model live on any text, sign in to Hugging Face (free) and press Analyze Posting again.</p>"
+        )
     if model_missing:
         card += (
             '<p style="margin-top:10px"><b>The trained model could not answer right now</b> (the free GPU queue or the daily GPU quota of this visitor). '
@@ -171,7 +185,7 @@ def load_sample(title):
 with gr.Blocks(title="Job Fraud Check") as demo:
     gr.Markdown(
         "# Job Fraud Check\n"
-        "Paste a job or internship posting, an offer message or a recruiter email. You get one answer (allow, flag or block), "
+        "Pick a sample posting below or paste a job or internship posting, an offer message or a recruiter email, then press Analyze Posting. You get one answer (allow, flag or block), "
         "a risk score from 0 to 100, and the reasons with the suspicious phrases highlighted.\n\n"
         "Two layers check every posting: a model trained with Adaption (Qwen3.5-2B, dataset made with Adaptive Data and "
         "Invent a Dataset, trained with AutoScientist) and rule checks for fee or UPI asks, lookalike domains, free email "
@@ -184,11 +198,11 @@ with gr.Blocks(title="Job Fraud Check") as demo:
             button = gr.Button("Analyze Posting", variant="primary")
         with gr.Column():
             verdict = gr.HTML()
-            phrases = gr.HighlightedText(label="Highlighted phrases", combine_adjacent=False, show_legend=False, color_map={"suspicious": "red"})
+            phrases = gr.HighlightedText(label="Highlighted phrases", elem_id="phrases", combine_adjacent=False, show_legend=False, color_map={"suspicious": "red"})
             findings = gr.Markdown()
     sample.input(load_sample, sample, posting)
     button.click(analyze, posting, [verdict, phrases, findings])
     gr.api(check_posting, api_name="check")
     gr.Markdown("Team Stackwolfs · AI BuildFest 2026 · Problem statement 1: fraudulent job and internship posting detection")
 
-demo.launch()
+demo.launch(css="#phrases * { word-break: normal !important; overflow-wrap: anywhere !important; }")
