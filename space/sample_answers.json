@@ -1,0 +1,124 @@
+{
+ "Infosys Internship Scam (UPI Fee + Lookalike Domain)": {
+  "verdict": "block",
+  "risk": {
+   "score": 100,
+   "level": "high"
+  },
+  "reasons": [
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The posting claims no interview is required for a direct joining offer, which contradicts standard hiring practices."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "It demands an upfront payment of Rs. 2,500 as a refundable security deposit via UPI before the candidate can start."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The contact email uses a generic Gmail address instead of an official company domain for critical onboarding steps."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The selection process bypasses the normal interview and verification stages typical for corporate internships."
+   }
+  ]
+ },
+ "Cognizant Lookalike (Homoglyph + Early PII Ask)": {
+  "verdict": "block",
+  "risk": {
+   "score": 92,
+   "level": "high"
+  },
+  "reasons": [
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The posting requests sensitive personal documents like Aadhaar, PAN, and bank details via a simple reply message."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "It uses urgent language about pre-validation delays to pressure applicants to act fast."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The application link contains encoding errors like \"cоgnizant\" and directs users to a generic careers page instead of a secure portal.",
+    "spans": [
+     {
+      "start": 1000,
+      "end": 1009
+     }
+    ]
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The compensation and joining window details are presented as final facts before the actual hiring process."
+   }
+  ]
+ },
+ "Legitimate Campus Offer (Razorpay + Anti-Fraud Disclaimer)": {
+  "verdict": "allow",
+  "risk": {
+   "score": 0,
+   "level": "low"
+  },
+  "reasons": [
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The posting explicitly states that Razorpay never asks for registration fees, security deposits, or payment at any stage of recruitment."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "It directs candidates to apply through an official careers portal and a specific university email address rather than personal contact details."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The role description lists specific technical duties and a clear selection process involving standard interview rounds."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The compensation details are realistic for a campus internship and include standard benefits like relocation support and meal benefits."
+   }
+  ]
+ },
+ "Legitimate Bank PO Notification (Official Portal Fee)": {
+  "verdict": "allow",
+  "risk": {
+   "score": 0,
+   "level": "low"
+  },
+  "reasons": [
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The posting directs candidates to the official State Bank of India careers portal for registration."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The selection process is clearly defined with specific phases including a preliminary test and psychometric test."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The pay scale and allowances are explicitly listed with specific figures and applicable scales."
+   },
+   {
+    "code": "model",
+    "label": "Model finding",
+    "detail": "The application fee instruction mandates payment only through the official portal, rejecting offline transfers."
+   }
+  ]
+ }
+}
